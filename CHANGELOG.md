@@ -4,6 +4,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
+- Figma · tokens `layout/column-width` et `layout/content/*` (xs · s · m · l · xl · 2xl · fill · full) : largeurs de composants en nombre de colonnes, inspirées d'AVENIR.
 - Structure initiale du design system.
 - Tokens importés du fichier Figma « Lib » (2026-12-04) : 4 collections, 235 variables, 11 styles de texte, 4 styles d'effet.
 - Fiches Button et Icon ; fondations (thèmes, couleur, typographie, espacement, élévation, iconographie, grille).
@@ -13,6 +14,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 - Figma · icône `Icône/Placeholder` (30:28, Lucide « square-dashed ») : icône neutre par défaut des composants.
 - button.md : valeurs résolues (4 combinaisons), contrastes WCAG, règles pour la génération par IA, alternatives Chip/Badge, règle de remplacement du label et de l'icône par défaut, 4 écarts constatés.
 ### Modifié
+- Figma · grille desktop : `layout/margin` 80 → 108, `layout/container` 1280 → 1224 (colonnes rondes de 80 px). Les écrans liés à ces variables s'élargissent de marge.
+- Script d'export : prise en compte des nouvelles variables Responsive.
 - Figma · specs du Button : description, légende d'anatomie (anneau de focus), nouvelle section « États » (tokens par état et par type).
 - Figma · Button : taille par défaut **M** (ordre des lignes M, S, L).
 - Figma · Button : icône par défaut `Icône/Plus` → `Icône/Placeholder` ; couleurs d'icône reliées par variante (`color/icon/on-action`, `default`, `brand`).

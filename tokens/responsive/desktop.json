@@ -16,7 +16,7 @@
       }
     },
     "container": {
-      "$value": "1280px",
+      "$value": "1224px",
       "$type": "dimension",
       "$extensions": {
         "com.figma": {
@@ -44,7 +44,7 @@
       }
     },
     "margin": {
-      "$value": "{space.80}",
+      "$value": "108px",
       "$type": "dimension",
       "$extensions": {
         "com.figma": {
@@ -70,6 +70,143 @@
             "GAP"
           ],
           "codeSyntax": "var(--layout-gutter)"
+        }
+      }
+    },
+    "column-width": {
+      "$value": "80px",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:38:2",
+          "collection": "Responsive",
+          "mode": "Desktop",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--layout-column-width)"
+        }
+      }
+    },
+    "content": {
+      "xs": {
+        "$value": "184px",
+        "$type": "dimension",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:38:3",
+            "collection": "Responsive",
+            "mode": "Desktop",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ],
+            "codeSyntax": "var(--layout-content-xs)"
+          }
+        }
+      },
+      "s": {
+        "$value": "288px",
+        "$type": "dimension",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:38:4",
+            "collection": "Responsive",
+            "mode": "Desktop",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ],
+            "codeSyntax": "var(--layout-content-s)"
+          }
+        }
+      },
+      "m": {
+        "$value": "392px",
+        "$type": "dimension",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:38:5",
+            "collection": "Responsive",
+            "mode": "Desktop",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ],
+            "codeSyntax": "var(--layout-content-m)"
+          }
+        }
+      },
+      "l": {
+        "$value": "600px",
+        "$type": "dimension",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:38:6",
+            "collection": "Responsive",
+            "mode": "Desktop",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ],
+            "codeSyntax": "var(--layout-content-l)"
+          }
+        }
+      },
+      "xl": {
+        "$value": "808px",
+        "$type": "dimension",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:38:7",
+            "collection": "Responsive",
+            "mode": "Desktop",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ],
+            "codeSyntax": "var(--layout-content-xl)"
+          }
+        }
+      },
+      "2xl": {
+        "$value": "1016px",
+        "$type": "dimension",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:38:8",
+            "collection": "Responsive",
+            "mode": "Desktop",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ],
+            "codeSyntax": "var(--layout-content-2xl)"
+          }
+        }
+      },
+      "fill": {
+        "$value": "{layout.container}",
+        "$type": "dimension",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:38:9",
+            "collection": "Responsive",
+            "mode": "Desktop",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ],
+            "codeSyntax": "var(--layout-content-fill)"
+          }
+        }
+      },
+      "full": {
+        "$value": "{layout.breakpoint}",
+        "$type": "dimension",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:38:10",
+            "collection": "Responsive",
+            "mode": "Desktop",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ],
+            "codeSyntax": "var(--layout-content-full)"
+          }
         }
       }
     }

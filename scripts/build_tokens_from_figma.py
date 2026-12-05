@@ -1,6 +1,6 @@
 """Génère les tokens DTCG (tokens/**) à partir d'un instantané des variables Figma.
 
-Instantané : fichier Figma « Lib » (BmWPsJmZW8QbQfTTrdgGy2), lu le 2026-12-04 (color/bg/subtle-pressed ajouté le même jour).
+Instantané : fichier Figma « Lib » (BmWPsJmZW8QbQfTTrdgGy2), lu le 2026-12-04 (color/bg/subtle-pressed ajouté le même jour) ; grille et layout/content/* mis à jour le 2026-12-05.
 Les ID de variables Figma sont séquentiels dans l'ordre de déclaration ci-dessous.
 Pour resynchroniser : relire les variables via le MCP Figma et mettre à jour les données.
 
@@ -85,9 +85,9 @@ color/bg/subtle-pressed|FRAME_FILL,SHAPE_FILL|brand/200|brand/900|VariableID:26:
 # valeur : nombre brut ou alias vers un primitif
 RESPONSIVE = """
 layout/breakpoint|WIDTH_HEIGHT|1440|375
-layout/container|WIDTH_HEIGHT|1280|343
+layout/container|WIDTH_HEIGHT|1224|343
 layout/columns||12|4
-layout/margin|GAP|space/80|space/16
+layout/margin|GAP|108|space/16
 layout/gutter|GAP|space/24|space/16
 space/3xs|GAP|space/2|space/2
 space/2xs|GAP|space/4|space/4
@@ -137,6 +137,15 @@ font/family/mono|FONT_FAMILY|font-family/ibm-plex-mono|font-family/ibm-plex-mono
 font/weight/regular|FONT_WEIGHT|font-weight/400|font-weight/400
 font/weight/semibold|FONT_WEIGHT|font-weight/600|font-weight/600
 font/weight/bold|FONT_WEIGHT|font-weight/700|font-weight/700
+layout/column-width|WIDTH_HEIGHT|80|73.75|VariableID:38:2
+layout/content/xs|WIDTH_HEIGHT|184|163.5|VariableID:38:3
+layout/content/s|WIDTH_HEIGHT|288|layout/container|VariableID:38:4
+layout/content/m|WIDTH_HEIGHT|392|layout/container|VariableID:38:5
+layout/content/l|WIDTH_HEIGHT|600|layout/container|VariableID:38:6
+layout/content/xl|WIDTH_HEIGHT|808|layout/container|VariableID:38:7
+layout/content/2xl|WIDTH_HEIGHT|1016|layout/container|VariableID:38:8
+layout/content/fill|WIDTH_HEIGHT|layout/container|layout/container|VariableID:38:9
+layout/content/full|WIDTH_HEIGHT|layout/breakpoint|layout/breakpoint|VariableID:38:10
 """
 
 # ---------------------------------------------------------------- Espace (Client | Pet sitter)
@@ -261,9 +270,9 @@ def build():
 
     resp = Collection("Responsive", "VariableCollectionId:3:171", (3, 172), ["Desktop", "Mobile"])
     for line in RESPONSIVE.strip().splitlines():
-        name, scopes, desk, mob = line.split("|")
+        name, scopes, desk, mob, *vid = line.split("|")
         resp.add(name, typ_of(name), [value_of(name, desk), value_of(name, mob)],
-                 [s for s in scopes.split(",") if s])
+                 [s for s in scopes.split(",") if s], vid[0] if vid else None)
     assert resp.next == 225, resp.next
     out["responsive/desktop.json"] = resp.docs["Desktop"]
     out["responsive/mobile.json"] = resp.docs["Mobile"]

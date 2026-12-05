@@ -11,10 +11,35 @@ zeroheight:
 
 # Grille & layout
 
+Inspiré du DS AVENIR : **les largeurs de composants sont exprimées en nombre de colonnes**, et changent seules selon le mode Responsive. Le designer choisit un device (mode de la frame), pas une taille de composant.
+
+## Grille
 | Token | Desktop | Mobile |
 |---|---|---|
 | `layout/breakpoint` | 1440 | 375 |
-| `layout/container` | 1280 | 343 |
+| `layout/margin` | 108 | 16 |
+| `layout/container` | 1224 | 343 |
 | `layout/columns` | 12 | 4 |
-| `layout/margin` | 80 | 16 |
 | `layout/gutter` | 24 | 16 |
+| `layout/column-width` | 80 | 73,75 |
+
+Desktop : 12 colonnes de 80 px → toutes les largeurs tombent sur des valeurs rondes.
+
+## Largeurs de contenu
+| Token | Desktop | Mobile |
+|---|---|---|
+| `layout/content/xs` | 184 (2 col.) | 163,5 (2 col., demi-largeur) |
+| `layout/content/s` | 288 (3 col.) | 343 (pleine largeur) |
+| `layout/content/m` | 392 (4 col.) | 343 |
+| `layout/content/l` | 600 (6 col.) | 343 |
+| `layout/content/xl` | 808 (8 col.) | 343 |
+| `layout/content/2xl` | 1016 (10 col.) | 343 |
+| `layout/content/fill` | 1224 (= `layout/container`) | 343 |
+| `layout/content/full` | 1440 (= `layout/breakpoint`) | 375 |
+
+Formule desktop : `n × column-width + (n − 1) × gutter`.
+
+## Règles d'usage
+- Lier la **largeur** d'un composant ou d'un bloc à `layout/content/*`, jamais à une valeur fixe.
+- Laisser les composants en mode **Auto** : ils héritent du mode Responsive de la frame parente. Changer le mode d'une **frame**, pas d'un composant.
+- En mobile, tout passe en pleine largeur sauf `xs` (deux par ligne).
