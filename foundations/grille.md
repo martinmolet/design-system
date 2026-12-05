@@ -43,3 +43,12 @@ Formule desktop : `n × column-width + (n − 1) × gutter`.
 - Lier la **largeur** d'un composant ou d'un bloc à `layout/content/*`, jamais à une valeur fixe.
 - Laisser les composants en mode **Auto** : ils héritent du mode Responsive de la frame parente. Changer le mode d'une **frame**, pas d'un composant.
 - En mobile, tout passe en pleine largeur sauf `xs` (deux par ligne).
+
+## Variables de device
+| Token | Desktop | Mobile | Usage |
+|---|---|---|---|
+| `device/name` | Desktop | Mobile | À relier à une propriété de variante « Device » |
+| `device/desktop-only` | true | false | Visibilité d'un calque desktop |
+| `device/mobile-only` | false | true | Visibilité d'un calque mobile |
+
+Exemple : le [Header](../components/header/header.md) affiche sa navigation via `device/desktop-only`.

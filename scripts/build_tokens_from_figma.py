@@ -146,6 +146,9 @@ layout/content/xl|WIDTH_HEIGHT|808|layout/container|VariableID:38:7
 layout/content/2xl|WIDTH_HEIGHT|1016|layout/container|VariableID:38:8
 layout/content/fill|WIDTH_HEIGHT|layout/container|layout/container|VariableID:38:9
 layout/content/full|WIDTH_HEIGHT|layout/breakpoint|layout/breakpoint|VariableID:38:10
+device/name||Desktop|Mobile|VariableID:42:2
+device/desktop-only||true|false|VariableID:42:3
+device/mobile-only||false|true|VariableID:42:4
 """
 
 # ---------------------------------------------------------------- Espace (Client | Pet sitter)
@@ -234,10 +237,19 @@ def typ_of(name):
         return "fontWeight"
     if name == "layout/columns":
         return "number"
+    if name == "device/name":
+        return "string"
+    if name.startswith("device/"):
+        return "boolean"
     return "dimension"
 
 
 def value_of(name, raw):
+    t0 = typ_of(name)
+    if t0 == "string":
+        return raw
+    if t0 == "boolean":
+        return raw == "true"
     if not raw[0].isdigit():
         return ref(raw)
     t = typ_of(name)

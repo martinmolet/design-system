@@ -950,5 +950,46 @@
         }
       }
     }
+  },
+  "device": {
+    "name": {
+      "$value": "Desktop",
+      "$type": "string",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:42:2",
+          "collection": "Responsive",
+          "mode": "Desktop",
+          "scopes": [],
+          "codeSyntax": "var(--device-name)"
+        }
+      }
+    },
+    "desktop-only": {
+      "$value": true,
+      "$type": "boolean",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:42:3",
+          "collection": "Responsive",
+          "mode": "Desktop",
+          "scopes": [],
+          "codeSyntax": "var(--device-desktop-only)"
+        }
+      }
+    },
+    "mobile-only": {
+      "$value": false,
+      "$type": "boolean",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:42:4",
+          "collection": "Responsive",
+          "mode": "Desktop",
+          "scopes": [],
+          "codeSyntax": "var(--device-mobile-only)"
+        }
+      }
+    }
   }
 }

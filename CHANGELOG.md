@@ -4,6 +4,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
+- Figma · composant **Header** (page Header, 2 variantes) et sous-composant `_Header/Lien` : adaptation desktop / mobile entièrement pilotée par les variables. Fiche `components/header/header.md`.
+- Figma · variables `device/name`, `device/desktop-only`, `device/mobile-only` (collection Responsive).
 - Figma · tokens `layout/column-width` et `layout/content/*` (xs · s · m · l · xl · 2xl · fill · full) : largeurs de composants en nombre de colonnes, inspirées d'AVENIR.
 - Structure initiale du design system.
 - Tokens importés du fichier Figma « Lib » (2026-12-04) : 4 collections, 235 variables, 11 styles de texte, 4 styles d'effet.
