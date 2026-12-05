@@ -1,0 +1,36 @@
+{
+  "name": "Design System — Pet sitting",
+  "version": "0.1.0",
+  "figma": {
+    "libraryFileKey": "BmWPsJmZW8QbQfTTrdgGy2",
+    "libraryUrl": "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib",
+    "role": "Source de vérité",
+    "pages": {
+      "Icônes": "0:1",
+      "Button": "16:2",
+      "Composants": "5:2",
+      "Écrans · Client": "5:3",
+      "Écrans · Pet sitter": "5:4"
+    },
+    "variableCollections": {
+      "Primitives": ["Valeur"],
+      "Espace": ["Client", "Pet sitter"],
+      "Sémantique": ["Clair", "Sombre"],
+      "Responsive": ["Desktop", "Mobile"]
+    },
+    "lastSync": "2026-12-04",
+    "codeConnect": false
+  },
+  "zeroheight": {
+    "status": "plus tard",
+    "styleguideUrl": "https://REMPLACER.zeroheight.com/styleguide/",
+    "styleguideId": "REMPLACER",
+    "tokenSync": "tokens/"
+  },
+  "tokens": {
+    "format": "W3C DTCG",
+    "source": "figma",
+    "manifest": "tokens/manifest.json",
+    "generator": "scripts/build_tokens_from_figma.py"
+  }
+}

@@ -1,0 +1,26 @@
+# Changelog
+
+Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [SemVer](https://semver.org/lang/fr/).
+
+## [Non publié]
+### Ajouté
+- Structure initiale du design system.
+- Tokens importés du fichier Figma « Lib » (2026-12-04) : 4 collections, 235 variables, 11 styles de texte, 4 styles d'effet.
+- Fiches Button et Icon ; fondations (thèmes, couleur, typographie, espacement, élévation, iconographie, grille).
+- Script `scripts/build_tokens_from_figma.py`.
+- Figma · Button : états **Pressed** et **Focus** (18 variantes, 45 au total).
+- Figma · token `color/bg/subtle-pressed` (Clair `brand/200`, Sombre `brand/900`).
+- Figma · icône `Icône/Placeholder` (30:28, Lucide « square-dashed ») : icône neutre par défaut des composants.
+- button.md : valeurs résolues (4 combinaisons), contrastes WCAG, règles pour la génération par IA, alternatives Chip/Badge, règle de remplacement du label et de l'icône par défaut, 4 écarts constatés.
+### Modifié
+- Figma · specs du Button : description, légende d'anatomie (anneau de focus), nouvelle section « États » (tokens par état et par type).
+- Figma · Button : taille par défaut **M** (ordre des lignes M, S, L).
+- Figma · Button : icône par défaut `Icône/Plus` → `Icône/Placeholder` ; couleurs d'icône reliées par variante (`color/icon/on-action`, `default`, `brand`).
+- Figma · Button : propriétés `Label`, `Icône gauche` et `Icône` reliées sur les 18 variantes Pressed et Focus (elles ne l'étaient pas).
+- button.md 0.3.0 : tokens Disabled corrigés par type (Secondary = contour `color/border/default`, Ghost = ni fond ni contour) ; ajout de `color/border/default` et `color/icon/*` au frontmatter.
+- Figma · bloc Specs « Button » (14:30) mis à jour : 45 variantes, défauts M / Label / Placeholder, états Pressed et Focus, écarts constatés. Lien `figma.spec` de button.md pointé dessus.
+- Template de fiche : noms de tokens avec `/` (`color/action/primary`) au lieu de points.
+- icon.md et integrations/figma.md : 29 icônes, 45 variantes de Button.
+### Retiré
+- Figma · cadre « Button — Spécification » (16:3) supprimé ; lien `figma.spec` retiré de button.md.
+- Fondation Motion (reportée). Documentation zeroheight reportée.

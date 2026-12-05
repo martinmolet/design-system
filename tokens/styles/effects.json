@@ -1,0 +1,64 @@
+{
+  "elevation": {
+    "1": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#1e16402e",
+        "offsetX": "0px",
+        "offsetY": "1px",
+        "blur": "3px",
+        "spread": "0px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "styleName": "Elevation/1"
+        }
+      }
+    },
+    "2": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#1e16402e",
+        "offsetX": "0px",
+        "offsetY": "4px",
+        "blur": "10px",
+        "spread": "0px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "styleName": "Elevation/2"
+        }
+      }
+    },
+    "3": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#1e164038",
+        "offsetX": "0px",
+        "offsetY": "10px",
+        "blur": "24px",
+        "spread": "0px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "styleName": "Elevation/3"
+        }
+      }
+    },
+    "4": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#1e164047",
+        "offsetX": "0px",
+        "offsetY": "20px",
+        "blur": "48px",
+        "spread": "0px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "styleName": "Elevation/4"
+        }
+      }
+    }
+  }
+}

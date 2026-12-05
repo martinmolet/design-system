@@ -1,0 +1,57 @@
+{
+  "$description": "Correspondance collections/modes Figma → fichiers de tokens. Pour un thème donné, charger : primitives + 1 mode Espace + 1 mode Sémantique + 1 mode Responsive + styles.",
+  "source": {
+    "figmaFileKey": "BmWPsJmZW8QbQfTTrdgGy2",
+    "snapshot": "2026-12-04"
+  },
+  "resolutionOrder": [
+    "Primitives",
+    "Espace",
+    "Sémantique",
+    "Responsive",
+    "Styles"
+  ],
+  "collections": [
+    {
+      "name": "Primitives",
+      "figmaId": "VariableCollectionId:3:2",
+      "modes": {
+        "Valeur": "primitives/primitives.json"
+      }
+    },
+    {
+      "name": "Espace",
+      "figmaId": "VariableCollectionId:4:2",
+      "role": "Thème de marque par espace utilisateur",
+      "modes": {
+        "Client": "espace/client.json",
+        "Pet sitter": "espace/pet-sitter.json"
+      }
+    },
+    {
+      "name": "Sémantique",
+      "figmaId": "VariableCollectionId:3:128",
+      "role": "Couleurs d'usage, clair/sombre",
+      "modes": {
+        "Clair": "semantique/clair.json",
+        "Sombre": "semantique/sombre.json"
+      }
+    },
+    {
+      "name": "Responsive",
+      "figmaId": "VariableCollectionId:3:171",
+      "role": "Espacements, tailles, typo selon le support",
+      "modes": {
+        "Desktop": "responsive/desktop.json",
+        "Mobile": "responsive/mobile.json"
+      }
+    },
+    {
+      "name": "Styles",
+      "files": [
+        "styles/typography.json",
+        "styles/effects.json"
+      ]
+    }
+  ]
+}

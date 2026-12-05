@@ -1,0 +1,694 @@
+{
+  "color": {
+    "bg": {
+      "canvas": {
+        "$value": "{color.ink.950}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:129",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-canvas)"
+          }
+        }
+      },
+      "surface": {
+        "$value": "{color.ink.900}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:130",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-surface)"
+          }
+        }
+      },
+      "surface-raised": {
+        "$value": "{color.ink.800}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:131",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-surface-raised)"
+          }
+        }
+      },
+      "subtle": {
+        "$value": "{brand.950}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:132",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-subtle)"
+          }
+        }
+      },
+      "inverse": {
+        "$value": "{color.ink.50}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:133",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-inverse)"
+          }
+        }
+      },
+      "brand": {
+        "$value": "{brand.600}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:134",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-brand)"
+          }
+        }
+      },
+      "accent": {
+        "$value": "{accent.400}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:135",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-accent)"
+          }
+        }
+      },
+      "highlight": {
+        "$value": "{color.yellow.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:136",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-highlight)"
+          }
+        }
+      },
+      "subtle-pressed": {
+        "$value": "{brand.900}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:26:8",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-bg-subtle-pressed)"
+          }
+        }
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.ink.50}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:137",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-default)"
+          }
+        }
+      },
+      "subtle": {
+        "$value": "{color.ink.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:138",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-subtle)"
+          }
+        }
+      },
+      "muted": {
+        "$value": "{color.ink.400}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:139",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-muted)"
+          }
+        }
+      },
+      "inverse": {
+        "$value": "{color.ink.900}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:140",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-inverse)"
+          }
+        }
+      },
+      "brand": {
+        "$value": "{brand.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:141",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-brand)"
+          }
+        }
+      },
+      "on-action": {
+        "$value": "{color.ink.950}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:142",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-on-action)"
+          }
+        }
+      },
+      "on-accent": {
+        "$value": "{color.ink.900}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:143",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-on-accent)"
+          }
+        }
+      },
+      "disabled": {
+        "$value": "{color.ink.600}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:144",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-disabled)"
+          }
+        }
+      },
+      "link": {
+        "$value": "{brand.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:145",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "TEXT_FILL"
+            ],
+            "codeSyntax": "var(--color-text-link)"
+          }
+        }
+      }
+    },
+    "action": {
+      "primary": {
+        "$value": "{brand.400}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:146",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-action-primary)"
+          }
+        }
+      },
+      "primary-hover": {
+        "$value": "{brand.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:147",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-action-primary-hover)"
+          }
+        }
+      },
+      "primary-pressed": {
+        "$value": "{brand.200}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:148",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-action-primary-pressed)"
+          }
+        }
+      },
+      "secondary": {
+        "$value": "{color.ink.50}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:149",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-action-secondary)"
+          }
+        }
+      },
+      "secondary-hover": {
+        "$value": "{color.ink.200}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:150",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-action-secondary-hover)"
+          }
+        }
+      },
+      "accent": {
+        "$value": "{accent.400}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:151",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-action-accent)"
+          }
+        }
+      },
+      "accent-hover": {
+        "$value": "{accent.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:152",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-action-accent-hover)"
+          }
+        }
+      },
+      "disabled": {
+        "$value": "{color.ink.800}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:153",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-action-disabled)"
+          }
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.ink.700}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:154",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-border-default)"
+          }
+        }
+      },
+      "subtle": {
+        "$value": "{color.ink.800}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:155",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-border-subtle)"
+          }
+        }
+      },
+      "strong": {
+        "$value": "{color.ink.100}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:156",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-border-strong)"
+          }
+        }
+      },
+      "brand": {
+        "$value": "{brand.400}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:157",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-border-brand)"
+          }
+        }
+      },
+      "focus": {
+        "$value": "{brand.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:158",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-border-focus)"
+          }
+        }
+      }
+    },
+    "icon": {
+      "default": {
+        "$value": "{color.ink.50}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:159",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-icon-default)"
+          }
+        }
+      },
+      "subtle": {
+        "$value": "{color.ink.400}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:160",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-icon-subtle)"
+          }
+        }
+      },
+      "brand": {
+        "$value": "{brand.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:161",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-icon-brand)"
+          }
+        }
+      },
+      "on-action": {
+        "$value": "{color.ink.950}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:162",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-icon-on-action)"
+          }
+        }
+      }
+    },
+    "feedback": {
+      "success": {
+        "$value": "{color.mint.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:163",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-feedback-success)"
+          }
+        }
+      },
+      "success-bg": {
+        "$value": "{color.mint.900}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:164",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-feedback-success-bg)"
+          }
+        }
+      },
+      "warning": {
+        "$value": "{color.yellow.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:165",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-feedback-warning)"
+          }
+        }
+      },
+      "warning-bg": {
+        "$value": "{color.yellow.900}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:166",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-feedback-warning-bg)"
+          }
+        }
+      },
+      "error": {
+        "$value": "{color.red.400}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:167",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-feedback-error)"
+          }
+        }
+      },
+      "error-bg": {
+        "$value": "{color.red.900}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:168",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-feedback-error-bg)"
+          }
+        }
+      },
+      "info": {
+        "$value": "{brand.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:169",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "codeSyntax": "var(--color-feedback-info)"
+          }
+        }
+      },
+      "info-bg": {
+        "$value": "{brand.900}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:3:170",
+            "collection": "Sémantique",
+            "mode": "Sombre",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-feedback-info-bg)"
+          }
+        }
+      }
+    }
+  }
+}
