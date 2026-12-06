@@ -4,6 +4,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
+- Figma · pattern **Template/Page** (page PATERNS) : Header et Footer exposés, slot natif « Contenu » vide. Fiche `patterns/page/page.md` et bloc Figma Specs.
 - Figma · composant **Footer** (page Footer) : 4 slots natifs (Colonnes, Liens légaux, Réseaux, Stores) et sous-composants `_Footer/Colonne`, `_Footer/Lien`, `_Footer/Réseau`, `_Footer/Store`. Colonnes en `layout/content/s` qui s'empilent seules en mobile. Fiche `components/footer/footer.md` et bloc Figma Specs.
 - Figma · composant **Header** (page Header, 2 variantes) et sous-composant `_Header/Lien` : adaptation desktop / mobile entièrement pilotée par les variables. Fiche `components/header/header.md` et bloc Figma Specs (43:38).
 - Figma · variables `device/name`, `device/desktop-only`, `device/mobile-only` (collection Responsive).
