@@ -37,9 +37,9 @@ related: [Checkbox]
 
 
 ## Aperçu
-Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
 
-<iframe class="figma-embed" title="Switch dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-5847&embed-host=truffe-ds" allowfullscreen></iframe>
+![Switch dans tous les modes](/figma/switch.png)
 
 ## Quand l'utiliser
 - ✅ Activer un réglage (Visible dans les recherches, acceptation automatique, service proposé).

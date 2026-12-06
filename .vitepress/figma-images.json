@@ -1,0 +1,12 @@
+{
+  "fileKey": "BmWPsJmZW8QbQfTTrdgGy2",
+  "scale": 1,
+  "images": {
+    "avatar": "63:246", "badge": "61:321", "breadcrumb": "63:428", "button": "63:579",
+    "calendar": "64:277", "callout": "63:1825", "card": "61:240", "checkbox": "63:2557",
+    "chip": "63:2847", "field": "63:3044", "footer": "64:1488", "header": "42:93",
+    "ligne-de-detail": "63:4921", "legende": "63:4695", "note": "63:5004",
+    "pastille-icone": "63:5128", "section-header": "63:5623", "slider": "63:5726",
+    "switch": "63:5847", "tabs": "63:6175", "page": "64:3817"
+  }
+}

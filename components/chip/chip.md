@@ -35,9 +35,9 @@ related: [Badge, Tabs]
 
 
 ## Aperçu
-Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
 
-<iframe class="figma-embed" title="Chip dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-2847&embed-host=truffe-ds" allowfullscreen></iframe>
+![Chip dans tous les modes](/figma/chip.png)
 
 ## Quand l'utiliser
 - ✅ Filtrer des résultats (type de service, note minimum). Plusieurs Chips peuvent être sélectionnés.

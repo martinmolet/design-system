@@ -43,9 +43,9 @@ related: [Header, Icon]
 
 
 ## Aperçu
-Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
 
-<iframe class="figma-embed" title="Footer dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=64-1488&embed-host=truffe-ds" allowfullscreen></iframe>
+![Footer dans tous les modes](/figma/footer.png)
 
 ## Principe d'automatisation
 | Ce qui change | Piloté par | Desktop | Mobile |

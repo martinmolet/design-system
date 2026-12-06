@@ -34,9 +34,9 @@ related: [Légende]
 
 
 ## Aperçu
-Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
 
-<iframe class="figma-embed" title="Calendar dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=64-277&embed-host=truffe-ds" allowfullscreen></iframe>
+![Calendar dans tous les modes](/figma/calendar.png)
 
 ## Quand l'utiliser
 - ✅ Choisir des jours (client) ou gérer ses disponibilités (pet sitter).

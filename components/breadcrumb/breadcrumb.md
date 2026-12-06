@@ -27,9 +27,9 @@ related: [Header]
 
 
 ## Aperçu
-Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
 
-<iframe class="figma-embed" title="Breadcrumb dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-428&embed-host=truffe-ds" allowfullscreen></iframe>
+![Breadcrumb dans tous les modes](/figma/breadcrumb.png)
 
 ## Quand l'utiliser
 - ✅ Pages de détail (fiche pet sitter depuis la recherche).

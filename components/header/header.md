@@ -50,9 +50,9 @@ related: [Icon, _Header/Lien]
 
 
 ## Aperçu
-Instances réelles du composant (variantes du composant), en direct depuis Figma.
+Les variantes du composant. Image mise à jour depuis Figma à chaque publication du site.
 
-<iframe class="figma-embed" title="Header dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=42-93&embed-host=truffe-ds" allowfullscreen></iframe>
+![Header dans tous les modes](/figma/header.png)
 
 ## Principe d'automatisation (hérité d'AVENIR)
 Le composant ne choisit rien : ce sont les variables qui décident.

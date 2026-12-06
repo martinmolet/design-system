@@ -32,9 +32,9 @@ related: [Chip, Callout]
 
 
 ## Aperçu
-Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
 
-<iframe class="figma-embed" title="Badge dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=61-321&embed-host=truffe-ds" allowfullscreen></iframe>
+![Badge dans tous les modes](/figma/badge.png)
 
 ## Quand l'utiliser
 - ✅ Afficher un statut (Confirmée, Expire demain) ou une caractéristique (Vérifiée, Jardin clos).

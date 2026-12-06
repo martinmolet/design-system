@@ -4,7 +4,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
-- **Site de documentation** pour les humains (VitePress, publié sur GitHub Pages à chaque commit) : généré depuis les mêmes fiches que celles lues par l'IA. Page d'accueil, guide « Construire un écran », recherche, navigation Fondations / Composants / Patterns. Pilote : aperçu Figma en direct (embed) sur la fiche Card.
+- **Site de documentation** pour les humains (VitePress, publié sur GitHub Pages à chaque commit) : généré depuis les mêmes fiches que celles lues par l'IA. Page d'accueil, guide « Construire un écran », recherche, navigation Fondations / Composants / Patterns. Chaque fiche affiche une image du composant dans tous les modes, exportée depuis Figma (API images, jeton `FIGMA_TOKEN` en secret GitHub) à chaque publication : uniquement le composant, sans l'interface Figma.
 - `Rules/06-construction-ecrans.md` : instructions de construction pour les product designers (partir de Template/Page, composants du DS uniquement avec table besoin → composant, tokens uniquement, composant local prêt pour le DS et responsive). CLAUDE.md : sections « Construire un écran » et « Gouvernance ».
 - Figma · 17 composants génériques pour les maquettes test, chacun sur sa page avec bloc Figma Specs et fiche `components/<nom>/` : Avatar, Badge, Breadcrumb (slot Niveaux), Calendar (+ `_Calendar/Jour`), Callout, Card (slot Contenu), Checkbox, Chip, Field, Légende, Ligne de détail, Note, Pastille icône, Section header (slot Action), Slider, Switch, Tabs (slot Onglets).
 - Figma · tokens Responsive `avatar/size-s|m|l` et `switch/track-width|track-height|thumb`.

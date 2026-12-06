@@ -15,9 +15,9 @@ zeroheight:
 
 
 ## Aperçu
-Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
 
-<iframe class="figma-embed" title="Template/Page dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=64-3817&embed-host=truffe-ds" allowfullscreen></iframe>
+![Template/Page dans tous les modes](/figma/page.png)
 
 ## Problème résolu
 Chaque nouvel écran repartait de zéro pour placer le [Header](../../components/header/header.md), le [Footer](../../components/footer/footer.md) et les marges.
