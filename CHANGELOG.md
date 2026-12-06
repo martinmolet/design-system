@@ -4,6 +4,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
+- `Rules/06-construction-ecrans.md` : instructions de construction pour les product designers (partir de Template/Page, composants du DS uniquement avec table besoin → composant, tokens uniquement, composant local prêt pour le DS et responsive). CLAUDE.md : sections « Construire un écran » et « Gouvernance ».
 - Figma · 17 composants génériques pour les maquettes test, chacun sur sa page avec bloc Figma Specs et fiche `components/<nom>/` : Avatar, Badge, Breadcrumb (slot Niveaux), Calendar (+ `_Calendar/Jour`), Callout, Card (slot Contenu), Checkbox, Chip, Field, Légende, Ligne de détail, Note, Pastille icône, Section header (slot Action), Slider, Switch, Tabs (slot Onglets).
 - Figma · tokens Responsive `avatar/size-s|m|l` et `switch/track-width|track-height|thumb`.
 - Figma · pattern **Template/Page** (page PATERNS) : Header et Footer exposés, slot natif « Contenu » vide. Fiche `patterns/page/page.md` et bloc Figma Specs.

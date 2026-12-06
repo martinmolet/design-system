@@ -11,3 +11,4 @@ Les fichiers sont lus dans l'ordre numérique.
 | `03-composants.md` | Création et usage des composants |
 | `04-accessibilite.md` | Exigences WCAG |
 | `05-contenu.md` | Voix, ton, microcopie |
+| `06-construction-ecrans.md` | Construire un écran : template, composants du DS, tokens, composant local |
