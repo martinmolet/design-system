@@ -33,8 +33,8 @@ related: [Chip, Callout]
 ## Quand l'utiliser
 - ✅ Afficher un statut (Confirmée, Expire demain) ou une caractéristique (Vérifiée, Jardin clos).
 ## Quand ne pas l'utiliser
-- ❌ Filtre cliquable → Chip.
-- ❌ Message long → Callout.
+- ❌ Filtre cliquable → [Chip](../chip/chip.md).
+- ❌ Message long → [Callout](../callout/callout.md).
 
 ## Anatomie
 1. Pilule `radius/full`, padding `space/xs` / `space/2xs`.
@@ -46,12 +46,12 @@ related: [Chip, Callout]
 | `Ton` | VARIANT | Neutre · Marque · Succès · Attention · Erreur · Info | Neutre |
 | `Label` | TEXT | — | Label |
 | `Icône gauche` | BOOLEAN | true · false | false |
-| `Icône` | INSTANCE_SWAP | — | Placeholder |
+| `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 
 ## Usage
 - Choisir le Ton selon le sens : Succès, Attention, Erreur, Info, Marque, Neutre.
-- Remplacer « Label » et, si l'icône est affichée, le Placeholder.
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Remplacer « Label » et, si l'icône est affichée, le [Placeholder](../icon/icon.md).
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Le ton ne doit pas être la seule information : le libellé doit être explicite.

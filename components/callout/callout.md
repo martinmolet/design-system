@@ -35,7 +35,7 @@ related: [Badge]
 ## Quand l'utiliser
 - ✅ Astuce, information, confirmation ou alerte contextuelle.
 ## Quand ne pas l'utiliser
-- ❌ Étiquette courte → Badge.
+- ❌ Étiquette courte → [Badge](../badge/badge.md).
 
 ## Anatomie
 1. Fond `color/feedback/*-bg` ou `color/bg/subtle`, `radius/m`, padding `space/m`.
@@ -48,12 +48,12 @@ related: [Badge]
 | `Titre` | TEXT | — | Titre |
 | `Afficher titre` | BOOLEAN | true · false | true |
 | `Texte` | TEXT | — | Texte |
-| `Icône` | INSTANCE_SWAP | — | Placeholder |
+| `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 
 ## Usage
 - Largeur `layout/content/m` par défaut, ou remplissage.
-- Remplacer « Titre », « Texte » et l'icône Placeholder.
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Remplacer « Titre », « Texte » et l'icône [Placeholder](../icon/icon.md).
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Erreur ou Attention : `role="alert"` si le message apparaît dynamiquement.

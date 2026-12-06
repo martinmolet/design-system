@@ -32,7 +32,7 @@ related: [Chip]
 ## Quand l'utiliser
 - ✅ Filtrer une liste (En attente, Acceptées, Refusées) ou choisir un statut (Disponible, Indisponible).
 ## Quand ne pas l'utiliser
-- ❌ Filtres multiples → Chip.
+- ❌ Filtres multiples → [Chip](../chip/chip.md).
 
 ## Anatomie
 1. Conteneur `color/bg/subtle`, `radius/full`, padding `space/3xs`.
@@ -52,7 +52,7 @@ related: [Chip]
 ## Usage
 - Ajouter autant de _Tabs/Onglet que nécessaire dans le slot (composant recommandé).
 - Un seul onglet en State=Selected. Remplacer « Label ».
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Rôles tablist / tab, `aria-selected`, flèches clavier.

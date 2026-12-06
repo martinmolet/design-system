@@ -30,10 +30,10 @@ related: [Avatar, Card]
 > Icône dans un carré coloré pour illustrer un service, une statistique ou une rubrique.
 
 ## Quand l'utiliser
-- ✅ En tête d'une Card de service ou de statistique.
+- ✅ En tête d'une [Card](../card/card.md) de service ou de statistique.
 ## Quand ne pas l'utiliser
-- ❌ Représenter une personne → Avatar.
-- ❌ Bouton icône cliquable → Button.
+- ❌ Représenter une personne → [Avatar](../avatar/avatar.md).
+- ❌ Bouton icône cliquable → [Button](../button/button.md).
 
 ## Anatomie
 1. Carré `control/height-s` (M) ou `control/height-m` (L), `radius/m`.
@@ -44,11 +44,11 @@ related: [Avatar, Card]
 |---|---|---|---|
 | `Ton` | VARIANT | Marque · Neutre | Marque |
 | `Size` | VARIANT | M · L | M |
-| `Icône` | INSTANCE_SWAP | — | Placeholder |
+| `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 
 ## Usage
-- Remplacer l'icône Placeholder via la propriété Icône.
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Remplacer l'icône [Placeholder](../icon/icon.md) via la propriété Icône.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Décorative : `aria-hidden` si le texte voisin suffit.

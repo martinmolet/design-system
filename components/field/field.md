@@ -43,7 +43,7 @@ related: [Slider]
 ## Quand l'utiliser
 - ✅ Saisie dans un formulaire ou une barre de recherche (Service, Dates, Lieu, Présentation).
 ## Quand ne pas l'utiliser
-- ❌ Choix parmi peu d'options visibles → Chip ou Tabs.
+- ❌ Choix parmi peu d'options visibles → [Chip](../chip/chip.md) ou [Tabs](../tabs/tabs.md).
 
 ## Anatomie
 1. Label (style Label).
@@ -60,12 +60,12 @@ related: [Slider]
 | `Aide` | TEXT | — | Aide |
 | `Afficher aide` | BOOLEAN | true · false | true |
 | `Icône gauche` | BOOLEAN | true · false | true |
-| `Icône` | INSTANCE_SWAP | — | Placeholder |
+| `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 
 ## Usage
 - Largeur `layout/content/s` par défaut ; passer en remplissage dans une colonne.
-- Remplacer « Label », « Valeur », « Aide » et l'icône Placeholder (ou désactiver `Icône gauche`).
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Remplacer « Label », « Valeur », « Aide » et l'icône [Placeholder](../icon/icon.md) (ou désactiver `Icône gauche`).
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Label relié au champ (`for`/`id`).

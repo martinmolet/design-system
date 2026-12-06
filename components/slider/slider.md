@@ -33,7 +33,7 @@ related: [Field]
 ## Quand l'utiliser
 - ✅ Choisir une fourchette (prix par prestation).
 ## Quand ne pas l'utiliser
-- ❌ Valeur précise → Field.
+- ❌ Valeur précise → [Field](../field/field.md).
 
 ## Anatomie
 1. Piste `space/2xs` de haut, plage `color/action/primary`.
@@ -50,7 +50,7 @@ related: [Field]
 ## Usage
 - Largeur `layout/content/s` par défaut, ou remplissage.
 - Ajuster la position des poignées avec la largeur des calques Avant, Plage, Après.
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Chaque poignée : rôle slider, valeurs `aria-valuemin|max|now`, pilotable au clavier.

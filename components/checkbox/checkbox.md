@@ -38,7 +38,7 @@ related: [Switch]
 ## Quand l'utiliser
 - ✅ Options d'un filtre, préférences d'un profil (Ce que j'accepte).
 ## Quand ne pas l'utiliser
-- ❌ Réglage à effet immédiat → Switch.
+- ❌ Réglage à effet immédiat → [Switch](../switch/switch.md).
 
 ## Anatomie
 1. Case `icon/size-m`, `radius/s`, contour `border/width-strong`.
@@ -55,7 +55,7 @@ related: [Switch]
 
 ## Usage
 - Remplacer « Label ».
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Tout le libellé est cliquable.

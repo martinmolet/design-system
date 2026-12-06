@@ -29,11 +29,11 @@ related: [Button]
 ## Quand l'utiliser
 - ✅ En tête d'une section de page (Pet sitters recommandés + Tout voir).
 ## Quand ne pas l'utiliser
-- ❌ Titre de page → Header (mobile) ou titre de page dans le contenu.
+- ❌ Titre de page → [Header](../header/header.md) (mobile) ou titre de page dans le contenu.
 
 ## Anatomie
 1. Titre (Heading/H2), Description (Body/Regular, masquable).
-2. Slot Action : Button recommandé (Ghost par défaut).
+2. Slot Action : [Button](../button/button.md) recommandé (Ghost par défaut).
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
@@ -41,12 +41,12 @@ related: [Button]
 | `Titre` | TEXT | — | Titre |
 | `Description` | TEXT | — | Description |
 | `Afficher description` | BOOLEAN | true · false | true |
-| `Action` | SLOT | — | Button recommandé |
+| `Action` | SLOT | — | [Button](../button/button.md) recommandé |
 
 ## Usage
 - Largeur `layout/content/fill`.
 - Vider le slot Action s'il n'y a pas d'action. Remplacer « Titre » et « Description ».
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Titre en `h2` dans la hiérarchie de la page.

@@ -36,8 +36,8 @@ related: [Badge, Tabs]
 ## Quand l'utiliser
 - ✅ Filtrer des résultats (type de service, note minimum). Plusieurs Chips peuvent être sélectionnés.
 ## Quand ne pas l'utiliser
-- ❌ Statut non cliquable → Badge.
-- ❌ Choix exclusif entre vues → Tabs.
+- ❌ Statut non cliquable → [Badge](../badge/badge.md).
+- ❌ Choix exclusif entre vues → [Tabs](../tabs/tabs.md).
 
 ## Anatomie
 1. Hauteur `control/height-s`, padding `space/m`, pilule `radius/full`.
@@ -51,7 +51,7 @@ related: [Badge, Tabs]
 
 ## Usage
 - Selected : fond `color/action/primary`. Remplacer « Label ».
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Rôle checkbox ou bouton à bascule (`aria-pressed`).

@@ -58,8 +58,8 @@ Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit a
 ## Quand ne pas l'utiliser
 - ❌ Deux `Primary` côte à côte → passer l'un en `Secondary`.
 - ❌ Pour naviguer vers une autre page dans un texte → utiliser un lien (`color/text/link`).
-- ❌ Pour filtrer ou sélectionner une option → utiliser un **Chip** (composant à venir).
-- ❌ Pour afficher un statut non cliquable → utiliser un **Badge** (composant à venir).
+- ❌ Pour filtrer ou sélectionner une option → utiliser un **[Chip](../chip/chip.md)**.
+- ❌ Pour afficher un statut non cliquable → utiliser un **[Badge](../badge/badge.md)**.
 
 ## Anatomie
 1. **Icône** (optionnelle) — instance de la page Icônes, `icon/size-s` (S, M) ou `icon/size-m` (L), couleur `color/icon/*` assortie au texte (voir « Tokens par type »).
@@ -76,7 +76,7 @@ Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit a
 | `Icône gauche` | BOOLEAN | `true` · `false` | `false` | `iconLeft` (présence) |
 | `Icône` | INSTANCE_SWAP | composants de la page Icônes | `Placeholder` | `iconLeft` |
 
-**Valeurs par défaut neutres.** Le label « Label » et l'icône `Icône/Placeholder` (carré pointillé) sont des valeurs de remplissage : **ils doivent toujours être remplacés** à l'usage. Un bouton livré avec « Label » ou le Placeholder est une erreur.
+**Valeurs par défaut neutres.** Le label « Label » et l'icône `Icône/Placeholder` (carré pointillé) sont des valeurs de remplissage : **ils doivent toujours être remplacés** à l'usage. Un bouton livré avec « Label » ou le [Placeholder](../icon/icon.md) est une erreur.
 
 ## Tokens par taille
 | Size | Hauteur | Padding horizontal | Gap | Icône | Style texte |
@@ -150,7 +150,7 @@ Les états Disabled (≈ 2:1) sont exemptés par WCAG (composant inactif).
 
 ## Règles pour la génération par IA
 1. N'utiliser que les valeurs de propriétés listées ci-dessus, avec leurs noms Figma exacts.
-2. Toujours remplacer « Label » par un vrai libellé (verbe à l'infinitif) et le Placeholder par une icône métier, ou désactiver `Icône gauche`.
+2. Toujours remplacer « Label » par un vrai libellé (verbe à l'infinitif) et le [Placeholder](../icon/icon.md) par une icône métier, ou désactiver `Icône gauche`.
 3. Un seul `Primary` par écran ; les autres actions en `Secondary` ou `Ghost`.
 4. Taille par défaut `M`. `S` uniquement dans une zone dense et jamais comme seule action tactile sur mobile (cible trop petite). `L` pour l'action finale d'un parcours.
 5. Ne jamais surcharger une couleur, un rayon ou un padding : changer de `Type` ou de `Size`.

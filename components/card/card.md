@@ -45,7 +45,7 @@ related: [Avatar, Badge, Note, Ligne de détail, Pastille icône]
 ## Usage
 - Largeur `layout/content/s` par défaut : choisir une autre largeur `layout/content/*` ou le remplissage selon la grille.
 - Remplir le slot avec des composants du DS en auto-layout.
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Si toute la carte est cliquable, un seul lien principal dans la carte.

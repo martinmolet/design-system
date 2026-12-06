@@ -7,6 +7,14 @@ Un dossier par composant, en kebab-case (`button/`). Copier `_template/` pour en
 | `<nom>.md` | Fiche : usage, anatomie, propriétés, tokens, états, accessibilité, liens Figma/zeroheight |
 | `<nom>.figma.ts` | (à venir) mapping Figma Code Connect |
 
+## Dans Figma
+Chaque composant a sa page (ordre alphabétique) avec :
+- la grille des variantes et ses étiquettes ;
+- **Exposition · tous les modes** : toutes les variantes dans les 8 combinaisons Clair / Sombre × Client / Pet sitter × Desktop / Mobile (le fichier Lib n'étant pas modifiable par les utilisateurs, ce rendu sert de référence visuelle) ;
+- un **bloc Figma Specs** : visuel d'anatomie, visuel « États et modes », propriétés, tokens, accessibilité, écarts, et liens vers les composants cités.
+
+Les visuels des specs sont des captures : **les ré-exporter après toute modification du composant.**
+
 ## Index
 | Composant | Niveau | Statut | Figma | zeroheight |
 |---|---|---|---|---|

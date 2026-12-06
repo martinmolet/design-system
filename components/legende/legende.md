@@ -34,9 +34,9 @@ related: [Calendar]
 > Pastille et libellé expliquant un code couleur.
 
 ## Quand l'utiliser
-- ✅ Sous un Calendar, pour expliquer les états des jours.
+- ✅ Sous un [Calendar](../calendar/calendar.md), pour expliquer les états des jours.
 ## Quand ne pas l'utiliser
-- ❌ Statut d'un élément → Badge.
+- ❌ Statut d'un élément → [Badge](../badge/badge.md).
 
 ## Anatomie
 1. Pastille `icon/size-s`, `radius/s`, couleurs identiques à _Calendar/Jour.
@@ -50,7 +50,7 @@ related: [Calendar]
 
 ## Usage
 - Une Légende par état utilisé dans le calendrier. Remplacer « Label ».
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Les états du calendrier doivent aussi être lisibles sans couleur (libellé, `aria-label`).

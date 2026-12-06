@@ -32,7 +32,7 @@ related: [Header, Card]
 ## Quand l'utiliser
 - ✅ Identifier un client, un pet sitter ou un animal (liste, carte, profil, message).
 ## Quand ne pas l'utiliser
-- ❌ Illustrer un service ou une rubrique → Pastille icône.
+- ❌ Illustrer un service ou une rubrique → [Pastille icône](../pastille-icone/pastille-icone.md).
 
 ## Anatomie
 1. Cercle `color/bg/accent`, taille `avatar/size-s|m|l` (32, 48, 64).
@@ -47,7 +47,7 @@ related: [Header, Card]
 
 ## Usage
 - Remplacer « AB » par les vraies initiales (2 lettres).
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Si l'avatar est seul, fournir un texte alternatif (nom de la personne).

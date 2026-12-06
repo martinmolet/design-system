@@ -44,7 +44,7 @@ related: [Card]
 ## Usage
 - Empiler des lignes Default puis une ligne Total.
 - Largeur `layout/content/s` par défaut, ou remplissage.
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - En code, préférer une liste de définitions (`dl`).

@@ -35,7 +35,7 @@ related: [Légende]
 ## Quand l'utiliser
 - ✅ Choisir des jours (client) ou gérer ses disponibilités (pet sitter).
 ## Quand ne pas l'utiliser
-- ❌ Simple date → Field.
+- ❌ Simple date → [Field](../field/field.md).
 
 ## Anatomie
 1. En-tête : Mois (Heading/H3), boutons Précédent / Suivant (`control/height-s`).
@@ -55,12 +55,12 @@ related: [Légende]
 
 ## Usage
 - Changer l'État et le numéro de chaque jour (Sélectionné, Période, Disponible…). Remplacer « Mois ».
-- Associer une Légende par état utilisé.
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Associer une [Légende](../legende/legende.md) par état utilisé.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Grille `role="grid"`, navigation clavier, état de chaque jour annoncé (pas seulement la couleur).
 
 ## Écarts constatés
-1. Boutons Précédent / Suivant non basés sur Button (pas de variante icône seule).
+1. Boutons Précédent / Suivant non basés sur [Button](../button/button.md) (pas de variante icône seule).
 2. Nombre de semaines fixe (5).

@@ -14,26 +14,26 @@ zeroheight:
 # Template/Page
 
 ## Problème résolu
-Chaque nouvel écran repartait de zéro pour placer le Header, le Footer et les marges.
+Chaque nouvel écran repartait de zéro pour placer le [Header](../../components/header/header.md), le [Footer](../../components/footer/footer.md) et les marges.
 
 ## Solution
-Un composant **Template/Page** (page Figma « PATERNS ») : Header en haut, **slot natif « Contenu » vide** au milieu, Footer en bas. Un seul template pour desktop et mobile.
+Un composant **Template/Page** (page Figma « PATTERNS ») : [Header](../../components/header/header.md) en haut, **slot natif « Contenu » vide** au milieu, [Footer](../../components/footer/footer.md) en bas. Un seul template pour desktop et mobile.
 
 | Zone | Construction | Tokens |
 |---|---|---|
-| Header | instance **exposée** du [Header](../../components/header/header.md) | — |
+| [Header](../../components/header/header.md) | instance **exposée** du [Header](../../components/header/header.md) | — |
 | Contenu | slot natif, vide par défaut | marges `layout/margin`, padding vertical `space/section`, espacement `space/2xl` |
-| Footer | instance **exposée** du [Footer](../../components/footer/footer.md) | — |
+| [Footer](../../components/footer/footer.md) | instance **exposée** du [Footer](../../components/footer/footer.md) | — |
 | Fond / largeur | — | `color/bg/canvas` / `layout/content/full` |
 
 ## Utilisation
 1. Créer une frame d'écran et choisir son mode Responsive (Desktop ou Mobile). Laisser le template en mode Auto.
 2. Poser une instance de `Template/Page` dans la frame.
-3. Régler le Header et le Footer depuis le panneau du template (propriétés exposées).
+3. Régler le [Header](../../components/header/header.md) et le [Footer](../../components/footer/footer.md) depuis le panneau du template (propriétés exposées).
 4. Remplir le slot `Contenu` à la main avec des composants du DS.
 
 ## Composants utilisés
-Header, Footer.
+[Header](../../components/header/header.md), [Footer](../../components/footer/footer.md).
 
 ## À faire / À éviter
 - ✅ Ne poser dans `Contenu` que des composants du DS ou des blocs en auto-layout.

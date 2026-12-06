@@ -70,14 +70,14 @@ related: [Header, Icon]
 1. Sélectionner le slot dans l'instance du Footer.
 2. Ajouter un élément : le composant recommandé (*preferred instance*) est proposé en premier.
 3. Retirer ou réordonner librement.
-4. Remplacer tous les textes neutres (« Titre », « Label », « Texte légal ») et l'icône Placeholder.
+4. Remplacer tous les textes neutres (« Titre », « Label », « Texte légal ») et l'icône [Placeholder](../icon/icon.md).
 
 ## Sous-composants
 | Composant | Propriétés | Usage |
 |---|---|---|
 | `_Footer/Colonne` | `Titre` (TEXT), `Liens` (SLOT, `_Footer/Lien` recommandé) | Colonne de liens, largeur `layout/content/s` |
 | `_Footer/Lien` | `Label` (TEXT) | Lien texte, `Body/Regular`, `color/text/subtle` |
-| `_Footer/Réseau` | `Icône` (INSTANCE_SWAP, Placeholder) | Bouton icône, `control/touch-target` |
+| `_Footer/Réseau` | `Icône` (INSTANCE_SWAP, [Placeholder](../icon/icon.md)) | Bouton icône, `control/touch-target` |
 | `_Footer/Store` | `Label` (TEXT) | Emplacement de badge de store |
 
 ## Accessibilité
@@ -86,5 +86,5 @@ related: [Header, Icon]
 
 ## Écarts constatés
 1. **Pas d'état Hover ni Focus** sur `_Footer/Lien` (version simplifiée pour le cours). À ajouter pour respecter Rules/04.
-2. **Icônes de réseaux** : la bibliothèque Lucide n'a pas de logos de marques ; Placeholder en attendant.
+2. **Icônes de réseaux** : la bibliothèque Lucide n'a pas de logos de marques ; [Placeholder](../icon/icon.md) en attendant.
 3. **Badges stores** : à remplacer par les badges officiels d'Apple et de Google.

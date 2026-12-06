@@ -41,7 +41,7 @@ related: [Avatar, Card]
 
 ## Usage
 - Remplacer « 0,0 » et « Détail » (ex. « (48 avis) »).
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Texte alternatif complet : « Note 4,9 sur 5, 48 avis ».

@@ -28,7 +28,7 @@ related: [Header]
 ## Quand l'utiliser
 - ✅ Pages de détail (fiche pet sitter depuis la recherche).
 ## Quand ne pas l'utiliser
-- ❌ Navigation principale → Header.
+- ❌ Navigation principale → [Header](../header/header.md).
 
 ## Anatomie
 1. Slot Niveaux : instances de _Breadcrumb/Niveau (Caption, séparateur Icône/Chevron droite).
@@ -46,7 +46,7 @@ related: [Header]
 
 ## Usage
 - Ajouter les niveaux dans le slot ; le dernier en State=Courant. Remplacer « Label ».
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - `nav` avec `aria-label="Fil d'Ariane"`, dernier niveau `aria-current="page"`.

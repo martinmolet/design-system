@@ -38,7 +38,7 @@ related: [Checkbox]
 ## Quand l'utiliser
 - ✅ Activer un réglage (Visible dans les recherches, acceptation automatique, service proposé).
 ## Quand ne pas l'utiliser
-- ❌ Choix à valider par un bouton → Checkbox.
+- ❌ Choix à valider par un bouton → [Checkbox](../checkbox/checkbox.md).
 
 ## Anatomie
 1. Piste `switch/track-width` × `switch/track-height`, pastille `switch/thumb`.
@@ -56,7 +56,7 @@ related: [Checkbox]
 
 ## Usage
 - Remplacer « Label » et « Description », ou masquer les textes.
-- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+- Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Rôle switch, `aria-checked`.
