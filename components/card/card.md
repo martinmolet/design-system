@@ -29,7 +29,7 @@ related: [Avatar, Badge, Note, Ligne de détail, Pastille icône]
 > Conteneur générique, contenu libre par slot natif.
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Les 3 styles dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Visuels issus du fichier Figma [VisuelsLib](https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib?node-id=4-345), mis à jour à chaque publication du site.
 
 ![Card dans tous les modes](/figma/card.png)
 
@@ -37,9 +37,17 @@ Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Somb
 - ✅ Service, profil, statistique, demande, avis, panneau latéral.
 
 ## Anatomie
+![Anatomie annotée de la Card](/figma/card-anatomie.png)
+
 1. Fond `color/bg/surface-raised` (Élevée : Elevation/1, Contour : `color/border/subtle`) ou `color/bg/subtle` (Plate).
 2. `radius/l`, padding `space/l`, espacement `space/m`.
 3. Slot Contenu, vide par défaut.
+
+## À faire / À éviter
+![À faire et à éviter avec la Card](/figma/card-a-faire.png)
+
+## En situation
+![Card en situation sur l'accueil Client](/figma/card-en-situation.png)
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |

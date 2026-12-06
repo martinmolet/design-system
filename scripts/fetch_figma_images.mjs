@@ -22,17 +22,25 @@ if (!token) {
   process.exit(0)
 }
 
-const ids = Object.values(cfg.images).join(',')
-const url = `https://api.figma.com/v1/images/${cfg.fileKey}?ids=${encodeURIComponent(ids)}&format=png&scale=${cfg.scale}`
-const res = await fetch(url, { headers: { 'X-Figma-Token': token } })
-if (!res.ok) throw new Error(`API Figma : ${res.status} ${await res.text()}`)
-const { images, err } = await res.json()
-if (err) throw new Error(`API Figma : ${err}`)
-
-for (const [slug, id] of Object.entries(cfg.images)) {
-  const src = images[id]
-  if (!src) { console.warn(`Pas d'image pour ${slug} (${id})`); continue }
-  const img = await fetch(src)
-  fs.writeFileSync(path.join(outDir, `${slug}.png`), Buffer.from(await img.arrayBuffer()))
-  console.log(`✓ ${slug}`)
+// Une image = un nœud. Valeur simple : nœud de la Lib ; objet { file, id } : nœud d'un autre fichier (ex. VisuelsLib).
+const byFile = {}
+for (const [slug, v] of Object.entries(cfg.images)) {
+  const file = typeof v === 'string' ? cfg.fileKey : cfg.files[v.file]
+  const id = typeof v === 'string' ? v : v.id
+  ;(byFile[file] ||= []).push([slug, id])
+}
+for (const [file, list] of Object.entries(byFile)) {
+  const ids = list.map(([, id]) => id).join(',')
+  const url = `https://api.figma.com/v1/images/${file}?ids=${encodeURIComponent(ids)}&format=png&scale=${cfg.scale}`
+  const res = await fetch(url, { headers: { 'X-Figma-Token': token } })
+  if (!res.ok) throw new Error(`API Figma : ${res.status} ${await res.text()}`)
+  const { images, err } = await res.json()
+  if (err) throw new Error(`API Figma : ${err}`)
+  for (const [slug, id] of list) {
+    const src = images[id]
+    if (!src) { console.warn(`Pas d'image pour ${slug} (${id})`); continue }
+    const img = await fetch(src)
+    fs.writeFileSync(path.join(outDir, `${slug}.png`), Buffer.from(await img.arrayBuffer()))
+    console.log(`✓ ${slug}`)
+  }
 }
