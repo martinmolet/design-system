@@ -1,0 +1,61 @@
+---
+name: Tabs
+type: component
+level: molécule
+status: beta
+version: 0.1.0
+figma:
+  node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-269"
+  spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=58-763"   # bloc Figma Specs
+  componentKey: "a952fb8eb7d8982964c3b70c62bde9796acd00b7"
+zeroheight:
+  page: ""
+code:
+  path: ""
+tokens:
+  - color/bg/subtle
+  - color/bg/surface-raised
+  - color/text/default
+  - color/text/subtle
+  - control/height-s
+  - radius/full
+  - space/3xs
+  - space/2xs
+  - space/m
+related: [Chip]
+---
+
+# Tabs
+
+> Onglets ou sélecteur segmenté, contenu par slot natif.
+
+## Quand l'utiliser
+- ✅ Filtrer une liste (En attente, Acceptées, Refusées) ou choisir un statut (Disponible, Indisponible).
+## Quand ne pas l'utiliser
+- ❌ Filtres multiples → Chip.
+
+## Anatomie
+1. Conteneur `color/bg/subtle`, `radius/full`, padding `space/3xs`.
+2. Slot Onglets : instances de _Tabs/Onglet.
+
+## Propriétés
+| Propriété Figma | Type | Valeurs | Défaut |
+|---|---|---|---|
+| `Onglets` | SLOT | — | _Tabs/Onglet recommandé |
+
+### Sous-composant `_Tabs/Onglet`
+| Propriété | Type | Valeurs | Défaut |
+|---|---|---|---|
+| `State` | VARIANT | Default · Selected | Default |
+| `Label` | TEXT | — | Label |
+
+## Usage
+- Ajouter autant de _Tabs/Onglet que nécessaire dans le slot (composant recommandé).
+- Un seul onglet en State=Selected. Remplacer « Label ».
+- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+
+## Accessibilité
+- Rôles tablist / tab, `aria-selected`, flèches clavier.
+
+## Écarts constatés
+1. Pas d'état Hover ni Focus sur _Tabs/Onglet.

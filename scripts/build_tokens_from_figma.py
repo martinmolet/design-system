@@ -149,6 +149,12 @@ layout/content/full|WIDTH_HEIGHT|layout/breakpoint|layout/breakpoint|VariableID:
 device/name||Desktop|Mobile|VariableID:42:2
 device/desktop-only||true|false|VariableID:42:3
 device/mobile-only||false|true|VariableID:42:4
+avatar/size-s|WIDTH_HEIGHT|size/32|size/32|VariableID:54:2
+avatar/size-m|WIDTH_HEIGHT|size/48|size/48|VariableID:54:3
+avatar/size-l|WIDTH_HEIGHT|size/64|size/64|VariableID:54:4
+switch/track-width|WIDTH_HEIGHT|size/44|size/44|VariableID:54:5
+switch/track-height|WIDTH_HEIGHT|size/24|size/24|VariableID:54:6
+switch/thumb|WIDTH_HEIGHT|size/20|size/20|VariableID:54:7
 """
 
 # ---------------------------------------------------------------- Espace (Client | Pet sitter)

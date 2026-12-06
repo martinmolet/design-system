@@ -991,5 +991,99 @@
         }
       }
     }
+  },
+  "avatar": {
+    "size-s": {
+      "$value": "{size.32}",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:54:2",
+          "collection": "Responsive",
+          "mode": "Mobile",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--avatar-size-s)"
+        }
+      }
+    },
+    "size-m": {
+      "$value": "{size.48}",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:54:3",
+          "collection": "Responsive",
+          "mode": "Mobile",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--avatar-size-m)"
+        }
+      }
+    },
+    "size-l": {
+      "$value": "{size.64}",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:54:4",
+          "collection": "Responsive",
+          "mode": "Mobile",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--avatar-size-l)"
+        }
+      }
+    }
+  },
+  "switch": {
+    "track-width": {
+      "$value": "{size.44}",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:54:5",
+          "collection": "Responsive",
+          "mode": "Mobile",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--switch-track-width)"
+        }
+      }
+    },
+    "track-height": {
+      "$value": "{size.24}",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:54:6",
+          "collection": "Responsive",
+          "mode": "Mobile",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--switch-track-height)"
+        }
+      }
+    },
+    "thumb": {
+      "$value": "{size.20}",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:54:7",
+          "collection": "Responsive",
+          "mode": "Mobile",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--switch-thumb)"
+        }
+      }
+    }
   }
 }

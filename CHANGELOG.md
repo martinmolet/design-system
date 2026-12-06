@@ -4,6 +4,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
+- Figma · 17 composants génériques pour les maquettes test, chacun sur sa page avec bloc Figma Specs et fiche `components/<nom>/` : Avatar, Badge, Breadcrumb (slot Niveaux), Calendar (+ `_Calendar/Jour`), Callout, Card (slot Contenu), Checkbox, Chip, Field, Légende, Ligne de détail, Note, Pastille icône, Section header (slot Action), Slider, Switch, Tabs (slot Onglets).
+- Figma · tokens Responsive `avatar/size-s|m|l` et `switch/track-width|track-height|thumb`.
 - Figma · pattern **Template/Page** (page PATERNS) : Header et Footer exposés, slot natif « Contenu » vide. Fiche `patterns/page/page.md` et bloc Figma Specs.
 - Figma · composant **Footer** (page Footer) : 4 slots natifs (Colonnes, Liens légaux, Réseaux, Stores) et sous-composants `_Footer/Colonne`, `_Footer/Lien`, `_Footer/Réseau`, `_Footer/Store`. Colonnes en `layout/content/s` qui s'empilent seules en mobile. Fiche `components/footer/footer.md` et bloc Figma Specs.
 - Figma · composant **Header** (page Header, 2 variantes) et sous-composant `_Header/Lien` : adaptation desktop / mobile entièrement pilotée par les variables. Fiche `components/header/header.md` et bloc Figma Specs (43:38).

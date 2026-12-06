@@ -1,0 +1,75 @@
+---
+name: Field
+type: component
+level: molécule
+status: beta
+version: 0.1.0
+figma:
+  node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-251"
+  spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=58-656"   # bloc Figma Specs
+  componentKey: "a3c66655d095c28480c3587b218c257d6caa8214"
+zeroheight:
+  page: ""
+code:
+  path: ""
+tokens:
+  - layout/content/s
+  - control/height-m
+  - color/bg/surface-raised
+  - color/bg/subtle
+  - color/border/default
+  - color/border/focus
+  - color/feedback/error
+  - color/icon/subtle
+  - color/icon/default
+  - color/text/default
+  - color/text/subtle
+  - color/text/disabled
+  - border/width-default
+  - border/width-strong
+  - icon/size-s
+  - radius/m
+  - space/2xs
+  - space/xs
+  - space/s
+  - space/m
+related: [Slider]
+---
+
+# Field
+
+> Champ de formulaire : texte, liste déroulante ou zone de texte.
+
+## Quand l'utiliser
+- ✅ Saisie dans un formulaire ou une barre de recherche (Service, Dates, Lieu, Présentation).
+## Quand ne pas l'utiliser
+- ❌ Choix parmi peu d'options visibles → Chip ou Tabs.
+
+## Anatomie
+1. Label (style Label).
+2. Champ : hauteur `control/height-m`, `radius/m`, padding `space/m`, icône gauche optionnelle, Valeur, chevron (Select).
+3. Pied : Aide (Caption) et compteur (Zone de texte).
+
+## Propriétés
+| Propriété Figma | Type | Valeurs | Défaut |
+|---|---|---|---|
+| `Type` | VARIANT | Texte · Select · Zone de texte | Texte |
+| `State` | VARIANT | Default · Focus · Error · Disabled | Default |
+| `Label` | TEXT | — | Label |
+| `Valeur` | TEXT | — | Valeur |
+| `Aide` | TEXT | — | Aide |
+| `Afficher aide` | BOOLEAN | true · false | true |
+| `Icône gauche` | BOOLEAN | true · false | true |
+| `Icône` | INSTANCE_SWAP | — | Placeholder |
+
+## Usage
+- Largeur `layout/content/s` par défaut ; passer en remplissage dans une colonne.
+- Remplacer « Label », « Valeur », « Aide » et l'icône Placeholder (ou désactiver `Icône gauche`).
+- Valeurs par défaut neutres (« Label », « Titre », Placeholder…) : **toujours les remplacer**.
+
+## Accessibilité
+- Label relié au champ (`for`/`id`).
+- Error : message explicite dans l'aide, pas seulement la couleur.
+
+## Écarts constatés
+1. Compteur « 0 / 0 » non exposé en propriété (texte modifiable dans le calque).
