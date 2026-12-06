@@ -58,7 +58,7 @@ related: [Slider]
 | `Label` | TEXT | — | Label |
 | `Valeur` | TEXT | — | Valeur |
 | `Aide` | TEXT | — | Aide |
-| `Afficher aide` | BOOLEAN | true · false | true |
+| `Afficher aide` | BOOLEAN | true · false | true (masque tout le pied, aide et compteur, sans laisser d'espace) |
 | `Icône gauche` | BOOLEAN | true · false | true |
 | `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 

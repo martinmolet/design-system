@@ -21,6 +21,11 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 - Figma · icône `Icône/Placeholder` (30:28, Lucide « square-dashed ») : icône neutre par défaut des composants.
 - button.md : valeurs résolues (4 combinaisons), contrastes WCAG, règles pour la génération par IA, alternatives Chip/Badge, règle de remplacement du label et de l'icône par défaut, 4 écarts constatés.
 ### Modifié
+- Corrections issues du test « product designer » (2026-12-06) :
+  - Card, Callout, Field, Ligne de détail, Section header, Slider : hauteur ajustée au contenu (elle était fixe et coupait le contenu) ; Chip et `_Tabs/Onglet` : largeur ajustée au contenu.
+  - Section header, Callout, Field (Label), `_Footer/Colonne` (Titre) : les textes passent à la ligne.
+  - Field : `Afficher aide` masque tout le pied, sans espace résiduel.
+  - `_Footer/Store` : nouvelle propriété `Icône` (échange d'instance) pour remplacer le Placeholder.
 - Figma · chaque page composant (et le Template/Page) reçoit une **Exposition · tous les modes** (8 combinaisons de modes). Blocs Specs : visuel d'anatomie, section « États et modes » renvoyant vers l'exposition en instances réelles (pas de capture, pour éviter le doublon), liens vers les composants cités hors de la page.
 - Fiches `.md` : liens croisés vers les autres fiches.
 - Figma · Header : la navigation devient un **slot natif** « Navigation » (composant recommandé `_Header/Lien`), autant de liens que nécessaire ; propriétés `Lien 4` et `Lien 5` retirées. Usage documenté dans la description du composant, le bloc Specs et header.md (0.2.0).

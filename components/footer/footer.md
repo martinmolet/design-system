@@ -78,7 +78,7 @@ related: [Header, Icon]
 | `_Footer/Colonne` | `Titre` (TEXT), `Liens` (SLOT, `_Footer/Lien` recommandé) | Colonne de liens, largeur `layout/content/s` |
 | `_Footer/Lien` | `Label` (TEXT) | Lien texte, `Body/Regular`, `color/text/subtle` |
 | `_Footer/Réseau` | `Icône` (INSTANCE_SWAP, [Placeholder](../icon/icon.md)) | Bouton icône, `control/touch-target` |
-| `_Footer/Store` | `Label` (TEXT) | Emplacement de badge de store |
+| `_Footer/Store` | `Label` (TEXT), `Icône` (INSTANCE_SWAP, Placeholder) | Emplacement de badge de store |
 
 ## Accessibilité
 - Élément `<footer>` ; colonnes et liens légaux dans des `<nav>` avec libellé.
