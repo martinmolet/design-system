@@ -20,7 +20,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 - Figma · icône `Icône/Placeholder` (30:28, Lucide « square-dashed ») : icône neutre par défaut des composants.
 - button.md : valeurs résolues (4 combinaisons), contrastes WCAG, règles pour la génération par IA, alternatives Chip/Badge, règle de remplacement du label et de l'icône par défaut, 4 écarts constatés.
 ### Modifié
-- Figma · chaque page composant (et le Template/Page) reçoit une **Exposition · tous les modes** (8 combinaisons de modes). Blocs Specs : visuel d'anatomie, section « États et modes » avec visuel, liens vers les composants cités hors de la page.
+- Figma · chaque page composant (et le Template/Page) reçoit une **Exposition · tous les modes** (8 combinaisons de modes). Blocs Specs : visuel d'anatomie, section « États et modes » renvoyant vers l'exposition en instances réelles (pas de capture, pour éviter le doublon), liens vers les composants cités hors de la page.
 - Fiches `.md` : liens croisés vers les autres fiches.
 - Figma · Header : la navigation devient un **slot natif** « Navigation » (composant recommandé `_Header/Lien`), autant de liens que nécessaire ; propriétés `Lien 4` et `Lien 5` retirées. Usage documenté dans la description du composant, le bloc Specs et header.md (0.2.0).
 - Figma · grille desktop : `layout/margin` 80 → 108, `layout/container` 1280 → 1224 (colonnes rondes de 80 px). Les écrans liés à ces variables s'élargissent de marge.
