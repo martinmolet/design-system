@@ -35,9 +35,9 @@ related: [Calendar]
 
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Légende dans tous les modes](/figma/legende.png)
+![Légende](/figma/legende.png)
 
 ## Quand l'utiliser
 - ✅ Sous un [Calendar](../calendar/calendar.md), pour expliquer les états des jours.

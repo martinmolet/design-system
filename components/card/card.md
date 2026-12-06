@@ -29,9 +29,9 @@ related: [Avatar, Badge, Note, Ligne de détail, Pastille icône]
 > Conteneur générique, contenu libre par slot natif.
 
 ## Aperçu
-Les 3 styles dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Visuels issus du fichier Figma [VisuelsLib](https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib?node-id=4-345), mis à jour à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Card dans tous les modes](/figma/card.png)
+![Card](/figma/card.png)
 
 ## Quand l'utiliser
 - ✅ Service, profil, statistique, demande, avis, panneau latéral.

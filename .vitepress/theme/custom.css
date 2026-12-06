@@ -18,10 +18,15 @@
   margin: 16px 0;
 }
 
-/* Images des composants exportées depuis Figma */
+/* Images des composants exportées depuis Figma : taille réelle, sur fond clair */
 .vp-doc img[src*="/figma/"] {
-  width: 100%;
+  display: block;
+  max-width: 100%;
+  width: auto;
+  margin: 16px 0;
+  padding: 32px;
+  background: #f3eeff;
   border: 1px solid var(--vp-c-divider);
   border-radius: 12px;
-  margin: 16px 0;
+  box-sizing: border-box;
 }

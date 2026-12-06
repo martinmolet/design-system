@@ -29,9 +29,9 @@ related: [Card]
 
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Ligne de détail dans tous les modes](/figma/ligne-de-detail.png)
+![Ligne de détail](/figma/ligne-de-detail.png)
 
 ## Quand l'utiliser
 - ✅ Détail d'un prix, récapitulatif de réservation.

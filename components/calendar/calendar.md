@@ -34,9 +34,9 @@ related: [Légende]
 
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Calendar dans tous les modes](/figma/calendar.png)
+![Calendar](/figma/calendar.png)
 
 ## Quand l'utiliser
 - ✅ Choisir des jours (client) ou gérer ses disponibilités (pet sitter).

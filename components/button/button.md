@@ -50,9 +50,9 @@ related: [Icon]
 
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Button dans tous les modes](/figma/button.png)
+![Button](/figma/button.png)
 
 Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit automatiquement les modes **Desktop / Mobile**, **Clair / Sombre** et **Client / Pet sitter**, sans rien redessiner.
 

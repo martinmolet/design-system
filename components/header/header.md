@@ -50,9 +50,9 @@ related: [Icon, _Header/Lien]
 
 
 ## Aperçu
-Les variantes du composant. Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Header dans tous les modes](/figma/header.png)
+![Header](/figma/header.png)
 
 ## Principe d'automatisation (hérité d'AVENIR)
 Le composant ne choisit rien : ce sont les variables qui décident.

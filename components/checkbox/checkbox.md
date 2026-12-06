@@ -37,9 +37,9 @@ related: [Switch]
 
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Checkbox dans tous les modes](/figma/checkbox.png)
+![Checkbox](/figma/checkbox.png)
 
 ## Quand l'utiliser
 - ✅ Options d'un filtre, préférences d'un profil (Ce que j'accepte).

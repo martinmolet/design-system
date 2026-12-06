@@ -27,9 +27,9 @@ related: [Avatar, Card]
 
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Note dans tous les modes](/figma/note.png)
+![Note](/figma/note.png)
 
 ## Quand l'utiliser
 - ✅ Afficher la note d'un pet sitter avec le nombre d'avis.

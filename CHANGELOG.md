@@ -4,7 +4,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
-- **Fichier Figma VisuelsLib** (source de tous les visuels, construits avec des instances de la Lib publiée). Pilote Card : anatomie annotée, 8 combinaisons de modes, à faire / à éviter, en situation. Le site affiche ces visuels.
+- **Fichier Figma VisuelsLib** (source de tous les visuels, construits avec des instances de la Lib publiée). Pilote Card : aperçu, anatomie annotée, 8 combinaisons de modes, à faire / à éviter, en situation. Le site affiche l'aperçu (composant seul, configuration par défaut), l'anatomie, à faire / à éviter et en situation ; les 8 modes restent dans VisuelsLib.
 - Lib · pilote Card : en-tête de page (nom, niveau, statut, phrase d'usage, liens Documentation / GitHub / Visuels), description du composant avec lien vers la doc, spec allégée renvoyant vers VisuelsLib ; exposition des modes retirée de la Lib.
 - **Site de documentation** pour les humains (VitePress, publié sur GitHub Pages à chaque commit) : généré depuis les mêmes fiches que celles lues par l'IA. Page d'accueil, guide « Construire un écran », recherche, navigation Fondations / Composants / Patterns. Chaque fiche affiche une image du composant dans tous les modes, exportée depuis Figma (API images, jeton en secret GitHub `FIGMA`) à chaque publication : uniquement le composant, sans l'interface Figma.
 - `Rules/06-construction-ecrans.md` : instructions de construction pour les product designers (partir de Template/Page, composants du DS uniquement avec table besoin → composant, tokens uniquement, composant local prêt pour le DS et responsive). CLAUDE.md : sections « Construire un écran » et « Gouvernance ».

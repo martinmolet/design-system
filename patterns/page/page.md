@@ -15,9 +15,9 @@ zeroheight:
 
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Template/Page dans tous les modes](/figma/page.png)
+![Template/Page](/figma/page.png)
 
 ## Problème résolu
 Chaque nouvel écran repartait de zéro pour placer le [Header](../../components/header/header.md), le [Footer](../../components/footer/footer.md) et les marges.

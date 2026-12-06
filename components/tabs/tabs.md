@@ -31,9 +31,9 @@ related: [Chip]
 
 
 ## Aperçu
-Toutes les variantes du composant dans les 8 combinaisons de modes (Clair / Sombre × Client / Pet sitter × Desktop / Mobile). Image mise à jour depuis Figma à chaque publication du site.
+Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
 
-![Tabs dans tous les modes](/figma/tabs.png)
+![Tabs](/figma/tabs.png)
 
 ## Quand l'utiliser
 - ✅ Filtrer une liste (En attente, Acceptées, Refusées) ou choisir un statut (Disponible, Indisponible).
