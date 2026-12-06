@@ -1,5 +1,7 @@
 # Design System — Pet sitting
 
+**Documentation en ligne : https://martinmolet.github.io/design-system/**
+
 Source de vérité textuelle du design system, lisible par les humains **et** par l'IA.
 **Le fichier Figma [Lib](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib) fait foi.** Ce dépôt en est le miroir documenté. La publication dans **zeroheight** viendra plus tard.
 

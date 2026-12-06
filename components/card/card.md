@@ -28,6 +28,15 @@ related: [Avatar, Badge, Note, Ligne de détail, Pastille icône]
 
 > Conteneur générique, contenu libre par slot natif.
 
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Card dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=61-240&embed-host=truffe-ds" allowfullscreen></iframe>
+
+::: info Accès
+L'aperçu s'affiche si vous avez accès au fichier Figma « Lib ».
+:::
+
 ## Quand l'utiliser
 - ✅ Service, profil, statistique, demande, avis, panneau latéral.
 
