@@ -3,7 +3,7 @@ name: Header
 type: component
 level: organisme
 status: beta
-version: 0.1.0
+version: 0.2.0
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=42-93"
   spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=43-38"   # bloc Figma Specs
@@ -71,7 +71,7 @@ Le composant ne choisit rien : ce sont les variables qui décident.
 ## Anatomie
 1. **Titre mobile** — `Retour` (Icône/Chevron gauche) + `Titre` (style `Heading/H3`). Mobile, variante `Titre` uniquement.
 2. **Logo** — marque (cercle `color/bg/brand`, Icône/Patte), nom (`Heading/H3`), **Badge Pro** optionnel (`Overline`, `color/bg/highlight`).
-3. **Navigation** — 5 instances de `_Header/Lien` (desktop uniquement).
+3. **Navigation** — slot natif Figma (desktop uniquement), 5 instances de `_Header/Lien` par défaut.
 4. **Espace** — calque flexible, mobile uniquement.
 5. **Actions** — `Notifications` (Icône/Notification) et `Avatar` (`control/touch-target`, `color/bg/accent`).
 
@@ -84,11 +84,20 @@ Le composant ne choisit rien : ce sont les variables qui décident.
 | `Badge Pro` | BOOLEAN | `true` · `false` | `false` |
 | `Notifications` | BOOLEAN | `true` · `false` | `true` |
 | `Avatar` | BOOLEAN | `true` · `false` | `true` |
-| `Lien 4` · `Lien 5` | BOOLEAN | `true` · `false` | `true` |
+| `Navigation` | SLOT | instances de `_Header/Lien` (composant recommandé) | 5 liens |
 
 `Contenu mobile` n'a d'effet qu'en mobile : en desktop, les deux variantes affichent logo + navigation.
 
 Les libellés des liens (« Label ») se modifient directement dans chaque instance de `_Header/Lien`. **Ils doivent toujours être remplacés.**
+
+## Utiliser le slot Navigation
+La navigation est un **slot natif Figma** : on y met autant de liens que nécessaire.
+1. Sélectionner le slot `Navigation` dans l'instance du Header.
+2. Ajouter un lien : `_Header/Lien` est proposé en premier (composant recommandé, *preferred instance*).
+3. Retirer ou réordonner les liens directement dans le slot.
+4. Remplacer chaque « Label » et passer le lien de la page courante en `State=Actif`. **Un seul lien Actif.**
+
+Le slot est masqué en mobile (`device/desktop-only`).
 
 ## Sous-composant `_Header/Lien`
 | Propriété | Valeurs | Défaut |
