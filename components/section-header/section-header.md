@@ -26,6 +26,12 @@ related: [Button]
 
 > Titre de section avec description et action optionnelles.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Section header dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-5623&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ En tête d'une section de page (Pet sitters recommandés + Tout voir).
 ## Quand ne pas l'utiliser

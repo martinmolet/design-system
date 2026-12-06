@@ -35,6 +35,12 @@ related: [Checkbox]
 
 > Interrupteur on/off à effet immédiat.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Switch dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-5847&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Activer un réglage (Visible dans les recherches, acceptation automatique, service proposé).
 ## Quand ne pas l'utiliser

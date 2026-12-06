@@ -29,6 +29,12 @@ related: [Avatar, Card]
 
 > Icône dans un carré coloré pour illustrer un service, une statistique ou une rubrique.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Pastille icône dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-5128&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ En tête d'une [Card](../card/card.md) de service ou de statistique.
 ## Quand ne pas l'utiliser

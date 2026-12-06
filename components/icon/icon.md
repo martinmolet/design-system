@@ -14,6 +14,12 @@ tokens: [color/icon/default, color/icon/subtle, color/icon/brand, color/icon/on-
 
 > Icônes **Lucide**, 24 px, trait lié à `color/icon/default`. Composants Figma nommés `Icône/<Nom>`.
 
+
+## Aperçu
+La page Icônes de la librairie, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Icon dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=0-1&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Tailles
 `icon/size-s` (16 / 20 mobile) · `icon/size-m` (24) · `icon/size-l` (32)
 

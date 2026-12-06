@@ -27,6 +27,12 @@ related: [Card]
 
 > Ligne libellé / valeur alignés aux deux bords.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Ligne de détail dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-4921&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Détail d'un prix, récapitulatif de réservation.
 

@@ -48,6 +48,12 @@ related: [Icon, _Header/Lien]
 
 > En-tête de toutes les pages. **Un seul composant pour desktop et mobile** : il s'adapte tout seul au mode Responsive de la frame qui le contient.
 
+
+## Aperçu
+Instances réelles du composant (variantes du composant), en direct depuis Figma.
+
+<iframe class="figma-embed" title="Header dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=42-93&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Principe d'automatisation (hérité d'AVENIR)
 Le composant ne choisit rien : ce sont les variables qui décident.
 

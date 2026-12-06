@@ -33,6 +33,12 @@ related: [Calendar]
 
 > Pastille et libellé expliquant un code couleur.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Légende dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-4695&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Sous un [Calendar](../calendar/calendar.md), pour expliquer les états des jours.
 ## Quand ne pas l'utiliser

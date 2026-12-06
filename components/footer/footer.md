@@ -41,6 +41,12 @@ related: [Header, Icon]
 
 > Pied de page de toutes les pages. **Un seul composant pour desktop et mobile**, sans variante : tout le contenu passe par des **slots natifs**.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Footer dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=64-1488&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Principe d'automatisation
 | Ce qui change | Piloté par | Desktop | Mobile |
 |---|---|---|---|

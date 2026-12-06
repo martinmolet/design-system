@@ -48,6 +48,12 @@ related: [Icon]
 
 > Déclenche une action. **Un seul `Primary` par écran.**
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Button dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-579&embed-host=truffe-ds" allowfullscreen></iframe>
+
 Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit automatiquement les modes **Desktop / Mobile**, **Clair / Sombre** et **Client / Pet sitter**, sans rien redessiner.
 
 ## Quand l'utiliser

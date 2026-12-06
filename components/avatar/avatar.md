@@ -29,6 +29,12 @@ related: [Header, Card]
 
 > Représente une personne ou un animal par ses initiales ou une icône.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Avatar dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-246&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Identifier un client, un pet sitter ou un animal (liste, carte, profil, message).
 ## Quand ne pas l'utiliser

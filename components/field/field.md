@@ -40,6 +40,12 @@ related: [Slider]
 
 > Champ de formulaire : texte, liste déroulante ou zone de texte.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Field dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-3044&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Saisie dans un formulaire ou une barre de recherche (Service, Dates, Lieu, Présentation).
 ## Quand ne pas l'utiliser

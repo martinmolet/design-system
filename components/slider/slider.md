@@ -30,6 +30,12 @@ related: [Field]
 
 > Curseur de plage à deux poignées (min et max).
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Slider dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-5726&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Choisir une fourchette (prix par prestation).
 ## Quand ne pas l'utiliser

@@ -32,6 +32,12 @@ related: [Légende]
 
 > Calendrier mensuel avec états de jours.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Calendar dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=64-277&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Choisir des jours (client) ou gérer ses disponibilités (pet sitter).
 ## Quand ne pas l'utiliser

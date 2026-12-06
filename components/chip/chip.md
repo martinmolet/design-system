@@ -33,6 +33,12 @@ related: [Badge, Tabs]
 
 > Option de filtre cliquable et sélectionnable.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Chip dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-2847&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Filtrer des résultats (type de service, note minimum). Plusieurs Chips peuvent être sélectionnés.
 ## Quand ne pas l'utiliser

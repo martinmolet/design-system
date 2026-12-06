@@ -32,6 +32,12 @@ related: [Badge]
 
 > Encart de message ou d'astuce dans la page.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Callout dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-1825&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Astuce, information, confirmation ou alerte contextuelle.
 ## Quand ne pas l'utiliser

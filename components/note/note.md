@@ -25,6 +25,12 @@ related: [Avatar, Card]
 
 > Note moyenne : étoile, valeur et détail.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Note dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-5004&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Afficher la note d'un pet sitter avec le nombre d'avis.
 

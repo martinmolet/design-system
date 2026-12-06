@@ -25,6 +25,12 @@ related: [Header]
 
 > Fil d'Ariane : situe la page dans l'arborescence.
 
+
+## Aperçu
+Instances réelles du composant dans les 8 combinaisons de modes, en direct depuis Figma.
+
+<iframe class="figma-embed" title="Breadcrumb dans tous les modes" src="https://embed.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=63-428&embed-host=truffe-ds" allowfullscreen></iframe>
+
 ## Quand l'utiliser
 - ✅ Pages de détail (fiche pet sitter depuis la recherche).
 ## Quand ne pas l'utiliser
