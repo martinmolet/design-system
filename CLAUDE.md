@@ -15,4 +15,4 @@ Lire `Rules/` dans l'ordre numérique, en commençant par `Rules/README.md` (qui
 ## Conventions
 - Documentation en français ; noms de tokens et de propriétés identiques à Figma.
 - Chaque fiche commence par un frontmatter YAML (modèle : `components/_template/component.md`).
-- Toute modification notable s'inscrit dans `CHANGELOG.md`.
+- Toute modification notable s'inscrit dans `CHANGELOG.md` en une ligne, du point de vue de qui utilise le DS ; le détail va dans le message de commit.
