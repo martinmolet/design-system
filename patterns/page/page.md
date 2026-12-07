@@ -28,6 +28,7 @@ Un composant **Template/Page** (page Figma « PATTERNS ») : [Header](../../comp
 | Contenu | slot natif, vide par défaut | marges `layout/margin`, padding vertical `space/section`, espacement `space/2xl` |
 | [Footer](../../components/footer/footer.md) | instance **exposée** du [Footer](../../components/footer/footer.md) | — |
 | Fond / largeur | — | `color/bg/canvas` / `layout/content/full` |
+| Grille | style **`Grille/Colonnes`** | `layout/columns`, `layout/margin`, `layout/gutter` (12 col. desktop, 4 col. mobile) |
 
 ## Anatomie
 ![Anatomie annotée : Template/Page](/figma/page-anatomie.png)

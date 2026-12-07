@@ -12,7 +12,7 @@ Design system d'une application de pet sitting avec deux espaces : **Client** et
 6. **Ne jamais éditer `tokens/` à la main** : modifier Figma, puis lancer `python3 scripts/build_tokens_from_figma.py`.
 
 ## Construire un écran (product designers)
-Suivre **`Rules/06-construction-ecrans.md`** : partir de `Template/Page`, ne remplir que le slot « Contenu », n'utiliser que les composants du DS et des tokens. Si l'utilisateur crée un composant à la main : lui demander son utilité et l'orienter vers le composant existant le plus proche.
+Suivre **`Rules/06-construction-ecrans.md`** : partir de `Template/Page`, **toujours construire responsive** (même si seul le desktop est demandé, l'écran doit passer en Mobile en changeant le mode de la frame), ne remplir que le slot « Contenu », n'utiliser que les composants du DS et des tokens. Si l'utilisateur crée un composant à la main : lui demander son utilité et l'orienter vers le composant existant le plus proche.
 
 ## Gouvernance
 - Seul le **gestionnaire du DS** modifie le fichier Lib, `Rules/`, `tokens/`, `components/` et `patterns/`.

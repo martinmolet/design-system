@@ -4,6 +4,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
+- Figma · style de grille **`Grille/Colonnes`**, dynamique : colonnes, marges et gouttières liées à `layout/columns`, `layout/margin`, `layout/gutter` (12 col. desktop, 4 col. mobile). Appliqué à `Template/Page`. Documenté dans Grille & layout.
+- `Rules/06` : nouvelle section « Toujours construire responsive, même si seul le desktop est demandé » (auto-layout, `layout/content/*` ou Fill, `space/*`, styles de texte, wrap, test en mode Mobile avant de livrer) et points de checklist. CLAUDE.md mis à jour.
 - **Fondations visuelles sur le site**, calculées depuis `tokens/` (aucune valeur saisie à la main) : nuanciers des primitives et des palettes d'espace, tableaux des tokens de couleur avec une colonne par combinaison de modes (Clair / Sombre × Client / Pet sitter), échelle typographique rendue, barres d'espacement, rayons, bordures, hauteurs de contrôle, grille desktop / mobile et largeurs `layout/content/*`, ombres d'élévation, tailles et catalogue d'icônes (SVG exportés de la Lib au build). Résumés texte conservés dans des blocs repliables pour les agents IA.
 - Lib Figma · en-tête de page sur toutes les pages composants, Icônes et PATTERNS (niveau, statut, phrase d'usage, liens Documentation / GitHub / Visuels).
 ### Retiré
