@@ -3,6 +3,8 @@
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [SemVer](https://semver.org/lang/fr/).
 
 ## [Non publié]
+### Modifié
+- Instructions IA allégées : `CLAUDE.md` devient un sommaire (lecture de `Rules/`, ce qui ne se devine pas dans le dépôt, conventions) ; chaque règle n'est plus écrite qu'une fois, dans `Rules/`, avec sa raison ; majuscules et insistance retirées. La gouvernance passe dans `Rules/README.md` (« Qui modifie quoi ») ; `Rules/06` est resserré en 4 sections, les tokens renvoient à `Rules/01`.
 ### Ajouté
 - Figma · style de grille **`Grille/Colonnes`**, dynamique : colonnes, marges et gouttières liées à `layout/columns`, `layout/margin`, `layout/gutter` (12 col. desktop, 4 col. mobile). Appliqué à `Template/Page`. Documenté dans Grille & layout.
 - `Rules/06` : nouvelle section « Toujours construire responsive, même si seul le desktop est demandé » (auto-layout, `layout/content/*` ou Fill, `space/*`, styles de texte, wrap, test en mode Mobile avant de livrer) et points de checklist. CLAUDE.md mis à jour.

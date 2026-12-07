@@ -1,38 +1,32 @@
 # Construction d'écrans (product designers)
 
-Règles pour toute personne, ou toute IA, qui construit un écran ou un parcours avec le DS. Le fichier Figma « Lib » n'est **pas modifiable** par les product designers : on utilise ce qu'il contient, on ne le change pas.
+Pour toute personne, ou toute IA, qui construit un écran ou un parcours avec le DS. On utilise la Lib sans la modifier (voir [qui modifie quoi](README.md)).
 
-## 1. Toujours partir du template
-- Chaque nouvelle page commence par une instance de **`Template/Page`** (page Figma « PATTERNS »). Voir [la fiche](../patterns/page/page.md).
-- On ne modifie que le **slot « Contenu »**. Header et Footer se règlent par leurs propriétés exposées, jamais en détachant le template.
-- Le mode **Responsive** (Desktop / Mobile), **Sémantique** (Clair / Sombre) et **Espace** (Client / Pet sitter) se choisit sur la **frame de l'écran**, pas sur les composants (laissés en mode Auto).
+## 1. Partir du template
+Chaque nouvelle page commence par une instance de `Template/Page` (page Figma « PATTERNS », voir [la fiche](../patterns/page/page.md)). Header, Footer, marges et grille y sont déjà réglés : on ne remplit que le slot « Contenu », et Header et Footer se règlent par leurs propriétés exposées.
 
-✅ Frame « Recherche · Mobile » en mode Mobile + `Template/Page` + contenu dans le slot.
+Les modes Responsive (Desktop / Mobile), Sémantique (Clair / Sombre) et Espace (Client / Pet sitter) se choisissent sur la frame de l'écran ; les composants restent en mode Auto et suivent.
+
+✅ Frame « Recherche · Mobile » en mode Mobile, `Template/Page`, contenu dans le slot.
 ❌ Header et Footer recopiés à la main, marges retapées, template détaché.
 
-## 2. Toujours construire responsive, même si seul le desktop est demandé
-Une demande « fais-moi le desktop » ne veut **pas** dire « desktop uniquement » : l'écran doit pouvoir passer en **Mobile** en changeant seulement le mode Responsive de la frame, **sans rien redessiner**.
-- **Auto-layout partout**, aucune position absolue, aucun groupe.
-- Chaque largeur de bloc liée à `layout/content/*` ou en **remplissage** (Fill) ; jamais une largeur fixe tapée.
-- Espacements, paddings et gaps liés à `space/*` ; hauteurs à `control/*` ; textes avec les **styles de texte** (leurs tailles suivent `font/*`).
-- Rangées de cartes ou de colonnes : auto-layout **avec retour à la ligne** (wrap), pour qu'elles s'empilent seules en mobile.
+## 2. Construire pour le mobile, même quand seul le desktop est demandé
+L'équipe dérive la version mobile en passant la frame en mode Mobile. Un écran construit seulement pour le desktop est donc à refaire : il doit passer en mobile sans rien redessiner.
+- Auto-layout partout, sans position absolue ni groupe.
+- Largeurs en `layout/content/*` ou en remplissage ; espacements en `space/*` ; hauteurs en `control/*` ; textes avec les styles de texte (leurs tailles suivent `font/*`).
+- Rangées de cartes ou de colonnes en auto-layout avec retour à la ligne, pour qu'elles s'empilent en mobile.
 - Éléments propres à un device : visibilité liée à `device/desktop-only` ou `device/mobile-only`.
-- Grille : laisser le style **`Grille/Colonnes`** de `Template/Page` (12 colonnes desktop, 4 en mobile) et aligner les blocs dessus.
-- **Avant de livrer, tester** : dupliquer la frame, la passer en mode Mobile et vérifier que rien ne déborde ni ne se chevauche. Si c'est le cas, corriger la construction (pas la version mobile à la main).
+- Aligner les blocs sur le style de grille `Grille/Colonnes` du template (12 colonnes en desktop, 4 en mobile).
+- Avant de livrer, dupliquer la frame et la passer en Mobile. Si quelque chose déborde, corriger la construction plutôt que la version mobile.
 
 ✅ Rangée de 4 Card en `layout/content/s`, auto-layout horizontal avec retour à la ligne : 4 par ligne en desktop, empilées en mobile.
-❌ Cartes de 288 px tapées à la main, padding de 108 px saisi en dur : l'écran ne change pas en mobile.
+❌ Cartes de 288 px et padding de 108 px saisis à la main : l'écran ne change pas en mobile.
 
-## 3. Uniquement des composants du DS
-- Construire le contenu **exclusivement** avec les composants listés dans [`components/README.md`](../components/README.md) et les patterns de [`patterns/`](../patterns/README.md).
-- **Ne rien inventer** : pas de nouveau bouton, badge, carte ou champ « maison ».
-- Les zones de contenu libre passent par les **slots** prévus (Card › Contenu, Tabs › Onglets, Section header › Action…).
-- Toujours remplacer les valeurs neutres : « Label », « Titre », « AB », icône Placeholder.
+## 3. Composants du DS et tokens
+Le contenu se construit avec les composants de [`components/`](../components/README.md) et les patterns de [`patterns/`](../patterns/README.md), et les valeurs avec les tokens ([01-tokens](01-tokens.md)). Les zones de contenu libre passent par les slots prévus (Card › Contenu, Tabs › Onglets, Section header › Action…). Les valeurs neutres (« Label », « Titre », « AB », icône Placeholder) sont des emplacements à remplacer.
 
 ### Si un product designer crée un composant à la main
-L'IA (ou la personne qui relit) doit :
-1. **Demander son utilité** : quel besoin, dans quel contexte, quelle information ou action ?
-2. **Orienter vers l'existant** le plus proche :
+L'IA, ou la personne qui relit, demande d'abord son utilité (quel besoin, quel contexte, quelle information ou action), puis oriente vers l'existant le plus proche :
 
 | Besoin exprimé | Composant du DS |
 |---|---|
@@ -51,33 +45,13 @@ L'IA (ou la personne qui relit) doit :
 | Choisir des dates | [Calendar](../components/calendar/calendar.md) + [Légende](../components/legende/legende.md) |
 | Situer la page | [Breadcrumb](../components/breadcrumb/breadcrumb.md) |
 
-3. **Si rien ne convient** : le besoin devient une **demande d'évolution** adressée au gestionnaire du DS (besoin, contexte, maquette). En attendant, le composant local suit la section 5.
+Si rien ne convient, le besoin devient une demande d'évolution (besoin, contexte, maquette). En attendant, un composant local est possible (section 4).
 
-## 4. Tokens uniquement, zéro valeur en dur
-- Couleurs : `color/*` uniquement. **Aucune couleur en dur** (hexa, RGB, opacité bricolée).
-- Espacements, rayons, tailles : `space/*`, `radius/*`, `control/*`, `icon/*`, `layout/*`.
-- Textes : styles de texte du DS (Heading/H1…, Body/…, Label, Caption…).
-- Largeurs de blocs : `layout/content/*` (en colonnes), jamais une largeur fixe.
+## 4. Composant local, en attendant le DS
+Il est construit pour pouvoir rejoindre le DS sans être refait : mêmes exigences que l'écran (sections 2 et 3), testé aussi en Clair / Sombre et Client / Pet sitter, états prévus (Default, Hover, Focus, Disabled, et Error pour une saisie), propriétés nommées comme dans le DS (`Type`, `Size`, `State`, `Label`…) avec des valeurs par défaut neutres. Son nom commence par `Local/` et il est signalé au gestionnaire du DS avec la demande d'évolution.
 
-✅ Fond de bloc `color/bg/surface-raised`, largeur `layout/content/l`.
-❌ `#F3EEFF`, largeur 600 px tapée, texte en Nunito 16 sans style.
-
-## 5. Si un composant local est construit (en attendant le DS)
-Il doit être **prêt à rejoindre le DS** :
-- **Auto-layout** partout, aucune position absolue.
-- **Tokens et styles** uniquement (section 4).
-- **Toutes les versions responsive anticipées** : un seul composant qui fonctionne en Desktop **et** en Mobile grâce aux variables (`layout/content/*`, `space/*`, `device/desktop-only`, `device/mobile-only`). Le tester dans les deux modes.
-- Tester aussi **Clair / Sombre** et **Client / Pet sitter**.
-- **États** prévus : Default, Hover, Focus, Disabled (et Error si saisie).
-- **Propriétés** nommées comme dans le DS (`Type`, `Size`, `State`, `Label`…), **valeurs par défaut neutres**, slots si le contenu varie.
-- Préfixer son nom par `Local/` et le signaler au gestionnaire du DS avec la demande d'évolution.
-
-## Checklist avant de partager un écran
-- [ ] L'écran part de `Template/Page`.
-- [ ] Le mode Responsive est réglé sur la frame.
-- [ ] L'écran a été testé en mode **Mobile** (même si seul le desktop était demandé) : rien ne déborde, rien n'est à refaire.
-- [ ] Largeurs en `layout/content/*` ou Fill, espacements en `space/*`, textes en styles.
-- [ ] Uniquement des composants du DS (ou `Local/` signalés).
-- [ ] Aucune couleur ni valeur en dur.
-- [ ] Plus aucun « Label », « Titre » ou Placeholder.
-- [ ] Un seul Button `Primary` par écran.
+## Avant de partager un écran
+- [ ] Il part de `Template/Page`, modes réglés sur la frame.
+- [ ] Il passe en Mobile sans rien redessiner.
+- [ ] Composants du DS (ou `Local/` signalés) et tokens uniquement.
+- [ ] Plus aucun « Label », « Titre » ou Placeholder ; un seul Button `Primary`.
