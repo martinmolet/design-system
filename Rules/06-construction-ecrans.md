@@ -3,21 +3,21 @@
 Pour toute personne, ou toute IA, qui construit un écran ou un parcours avec le DS. On utilise la Lib sans la modifier (voir [qui modifie quoi](README.md)).
 
 ## 1. Partir du template
-Chaque nouvelle page commence par une instance de `Template/Page` (page Figma « PATTERNS », voir [la fiche](../patterns/page/page.md)). Header, Footer, marges et grille y sont déjà réglés : on ne remplit que le slot « Contenu », et Header et Footer se règlent par leurs propriétés exposées.
+Chaque écran est une instance de `Template/Page` (page Figma « PATTERNS », voir [la fiche](../patterns/page/page.md)) posée directement sur le canevas : l'instance est l'écran, sans frame autour. Header, Footer, marges et grille y sont déjà réglés : on ne remplit que le slot « Contenu », et Header et Footer se règlent par leurs propriétés exposées.
 
-Les modes Responsive (Desktop / Mobile), Sémantique (Clair / Sombre) et Espace (Client / Pet sitter) se choisissent sur la frame de l'écran ; les composants restent en mode Auto et suivent.
+Les modes Responsive (Desktop / Mobile), Sémantique (Clair / Sombre) et Espace (Client / Pet sitter) se choisissent sur cette instance ; tout ce qu'elle contient reste en mode Auto et suit. Une frame autour n'apporte rien et double l'endroit où régler les modes.
 
-✅ Frame « Recherche · Mobile » en mode Mobile, `Template/Page`, contenu dans le slot.
-❌ Header et Footer recopiés à la main, marges retapées, template détaché.
+✅ Instance `Template/Page` renommée « Recherche · Mobile », en mode Mobile, contenu dans le slot.
+❌ Frame vide créée pour accueillir le template ; Header et Footer recopiés à la main ; template détaché.
 
 ## 2. Anticiper l'autre format sans le livrer
-On livre ce qui est demandé, et seulement ça : des écrans desktop si la demande porte sur le desktop, des écrans mobiles si elle porte sur le mobile, sans ajouter l'autre format. Mais l'équipe obtient l'autre version en changeant le mode Responsive de la frame ; chaque écran est donc construit pour que ce changement de mode suffise le jour où l'autre format est demandé, dans un sens comme dans l'autre.
+On livre ce qui est demandé, et seulement ça : des écrans desktop si la demande porte sur le desktop, des écrans mobiles si elle porte sur le mobile, sans ajouter l'autre format. Mais l'équipe obtient l'autre version en changeant le mode Responsive de l'écran ; chaque écran est donc construit pour que ce changement de mode suffise le jour où l'autre format est demandé, dans un sens comme dans l'autre.
 - Auto-layout partout, sans position absolue ni groupe.
 - Largeurs en `layout/content/*` ou en remplissage ; espacements en `space/*` ; hauteurs en `control/*` ; textes avec les styles de texte (leurs tailles suivent `font/*`).
 - Rangées de cartes ou de colonnes en auto-layout avec retour à la ligne : empilées en mobile, côte à côte en desktop.
 - Éléments propres à un device : visibilité liée à `device/desktop-only` ou `device/mobile-only`.
 - Aligner les blocs sur le style de grille `Grille/Colonnes` du template (12 colonnes en desktop, 4 en mobile).
-- Pour vérifier, passer la frame dans l'autre mode puis la remettre (ou utiliser une copie supprimée ensuite). Si quelque chose déborde ou reste étroit, corriger la construction. Cette vérification ne laisse pas d'écran supplémentaire dans le fichier.
+- Pour vérifier, passer l'écran dans l'autre mode puis le remettre (ou utiliser une copie supprimée ensuite). Si quelque chose déborde ou reste étroit, corriger la construction. Cette vérification ne laisse pas d'écran supplémentaire dans le fichier.
 
 ✅ Rangée de 4 Card en `layout/content/s`, auto-layout horizontal avec retour à la ligne : 4 par ligne en desktop, empilées en mobile.
 ❌ Cartes de 288 px et padding de 108 px saisis à la main : l'écran ne change pas en mobile.
@@ -53,7 +53,7 @@ Si rien ne convient, le besoin devient une demande d'évolution (besoin, context
 Il est construit pour pouvoir rejoindre le DS sans être refait : mêmes exigences que l'écran (sections 2 et 3), testé aussi en Clair / Sombre et Client / Pet sitter, états prévus (Default, Hover, Focus, Disabled, et Error pour une saisie), propriétés nommées comme dans le DS (`Type`, `Size`, `State`, `Label`…) avec des valeurs par défaut neutres. Son nom commence par `Local/` et il est signalé au gestionnaire du DS avec la demande d'évolution.
 
 ## Avant de partager un écran
-- [ ] Il part de `Template/Page`, modes réglés sur la frame.
+- [ ] C'est une instance de `Template/Page`, modes réglés sur l'instance.
 - [ ] Seuls les écrans demandés sont livrés, et ils passeraient dans l'autre format par un simple changement de mode.
 - [ ] Composants du DS (ou `Local/` signalés) et tokens uniquement.
 - [ ] Plus aucun « Label », « Titre » ou Placeholder ; un seul Button `Primary`.

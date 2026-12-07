@@ -2,7 +2,8 @@
 name: Icon
 type: component
 level: atome
-status: stable
+status: beta
+depuis: 0.1.0
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=0-1"
 zeroheight:

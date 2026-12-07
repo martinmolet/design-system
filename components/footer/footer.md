@@ -3,7 +3,7 @@ name: Footer
 type: component
 level: organisme
 status: beta
-version: 0.1.0
+depuis: 0.1.0
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=50-43"
   spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=50-709"   # bloc Figma Specs

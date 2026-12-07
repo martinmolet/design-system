@@ -3,7 +3,7 @@ name: Header
 type: component
 level: organisme
 status: beta
-version: 0.2.0
+depuis: 0.1.0
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=42-93"
   spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=43-38"   # bloc Figma Specs

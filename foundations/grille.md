@@ -11,14 +11,14 @@ zeroheight:
 
 # Grille & layout
 
-Inspiré du DS AVENIR : **les largeurs de composants sont exprimées en nombre de colonnes**, et changent seules selon le mode Responsive. Le designer choisit un device (mode de la frame), pas une taille de composant.
+Inspiré du DS AVENIR : **les largeurs de composants sont exprimées en nombre de colonnes**, et changent seules selon le mode Responsive. Le designer choisit un device (mode de l'écran), pas une taille de composant.
 
 ## Grille
 
 <GridPreview />
 
 ### Style de grille Figma · `Grille/Colonnes`
-Style de grille de la Lib, **dynamique** : nombre de colonnes, marges et gouttières sont liés à `layout/columns`, `layout/margin` et `layout/gutter`. Une frame en mode **Desktop** affiche 12 colonnes (marges 108, gouttière 24) ; en mode **Mobile**, 4 colonnes (16, 16). Il est appliqué à [`Template/Page`](../patterns/page/page.md) : afficher les grilles (Ctrl/Cmd + G) pour aligner les blocs. Il s'applique aussi à n'importe quelle frame d'écran. Exporté dans `tokens/styles/grids.json`.
+Style de grille de la Lib, **dynamique** : nombre de colonnes, marges et gouttières sont liés à `layout/columns`, `layout/margin` et `layout/gutter`. Un écran en mode **Desktop** affiche 12 colonnes (marges 108, gouttière 24) ; en mode **Mobile**, 4 colonnes (16, 16). Il est appliqué à [`Template/Page`](../patterns/page/page.md) : afficher les grilles (Ctrl/Cmd + G) pour aligner les blocs. Il s'applique aussi à n'importe quelle frame d'écran. Exporté dans `tokens/styles/grids.json`.
 
 ::: details Valeurs en texte (agents IA, lecture sur GitHub)
 | Token | Desktop | Mobile |
@@ -60,7 +60,7 @@ Formule desktop : `n × column-width + (n − 1) × gutter`.
 
 ## Règles d'usage
 - Lier la **largeur** d'un composant ou d'un bloc à `layout/content/*`, jamais à une valeur fixe.
-- Laisser les composants en mode **Auto** : ils héritent du mode Responsive de la frame parente. Changer le mode d'une **frame**, pas d'un composant.
+- Laisser les composants en mode **Auto** : ils héritent du mode Responsive de l'écran (l'instance `Template/Page`, ou la frame parente hors template). Changer le mode de l'écran, pas d'un composant.
 - En mobile, tout passe en pleine largeur sauf `xs` (deux par ligne).
 
 ## Variables de device

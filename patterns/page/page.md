@@ -2,6 +2,7 @@
 name: Template/Page
 type: pattern
 status: beta
+depuis: 0.1.0
 components: [Header, Footer]
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=51-310"
@@ -34,8 +35,8 @@ Un composant **Template/Page** (page Figma « PATTERNS ») : [Header](../../comp
 ![Anatomie annotée : Template/Page](/figma/page-anatomie.png)
 
 ## Utilisation
-1. Créer une frame d'écran et choisir son mode Responsive (Desktop ou Mobile). Laisser le template en mode Auto.
-2. Poser une instance de `Template/Page` dans la frame.
+1. Poser une instance de `Template/Page` directement sur le canevas et la renommer avec le nom de l'écran. Pas de frame autour.
+2. Régler ses modes sur l'instance : Responsive (Desktop ou Mobile), Sémantique, Espace.
 3. Régler le [Header](../../components/header/header.md) et le [Footer](../../components/footer/footer.md) depuis le panneau du template (propriétés exposées).
 4. Remplir le slot `Contenu` à la main avec des composants du DS.
 

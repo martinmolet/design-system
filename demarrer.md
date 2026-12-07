@@ -3,14 +3,13 @@
 Ce guide s'adresse aux product designers. La librairie Figma **« Lib »** n'est pas modifiable : on l'utilise telle quelle et on signale ce qui manque.
 
 ## 1. Partir du template
-1. Dans votre fichier, créez une frame d'écran.
+1. Posez une instance de [Template/Page](/patterns/page/page) directement sur le canevas et renommez-la avec le nom de l'écran. Pas besoin de frame autour : l'instance est l'écran.
 2. Choisissez ses **modes** dans le panneau de droite : Responsive (Desktop ou Mobile), Sémantique (Clair ou Sombre), Espace (Client ou Pet sitter).
-3. Posez une instance de [Template/Page](/patterns/page/page). Header et Footer sont déjà là.
-4. Réglez le Header et le Footer depuis le panneau du template (propriétés exposées).
-5. Construisez votre contenu **dans le slot « Contenu »**, avec des composants du DS.
+3. Réglez le Header et le Footer depuis le panneau du template (propriétés exposées).
+4. Construisez votre contenu **dans le slot « Contenu »**, avec des composants du DS.
 
 ::: tip Changer de support
-Pour la version mobile, dupliquez l'écran et passez la frame en mode **Mobile**. Les largeurs, marges et colonnes s'adaptent seules.
+Pour la version mobile, dupliquez l'écran et passez l'instance en mode **Mobile**. Les largeurs, marges et colonnes s'adaptent seules.
 :::
 
 ## 2. Choisir le bon composant
@@ -46,7 +45,7 @@ Si aucun composant ne répond à votre besoin :
 
 ## Checklist avant de partager
 - [ ] L'écran part de Template/Page.
-- [ ] Les modes sont réglés sur la frame.
+- [ ] Les modes sont réglés sur l'instance du template.
 - [ ] Uniquement des composants du DS (ou `Local/` signalés).
 - [ ] Aucune couleur ni valeur en dur.
 - [ ] Plus aucune valeur neutre.

@@ -3,7 +3,7 @@ name: Badge
 type: component
 level: atome
 status: beta
-version: 0.1.0
+depuis: 0.1.0
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-125"
   spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=58-65"   # bloc Figma Specs

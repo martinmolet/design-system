@@ -3,7 +3,7 @@ name: Switch
 type: component
 level: atome
 status: beta
-version: 0.1.0
+depuis: 0.1.0
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-80"
   spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=58-252"   # bloc Figma Specs

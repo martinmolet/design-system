@@ -2,7 +2,7 @@
 name: ComponentName            # PascalCase, identique au composant Figma
 type: component
 status: draft                  # draft | beta | stable | deprecated
-version: 0.1.0
+depuis: 0.1.0                  # version du DS où le composant est apparu ; son historique est dans CHANGELOG.md
 figma:
   node: ""                     # https://www.figma.com/design/<fileKey>/…?node-id=…
   componentKey: ""

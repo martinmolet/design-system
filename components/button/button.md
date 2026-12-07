@@ -3,7 +3,7 @@ name: Button
 type: component
 level: atome
 status: beta
-version: 0.3.0
+depuis: 0.1.0
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=16-139"
   spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=14-30"   # bloc Figma Specs
