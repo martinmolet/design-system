@@ -14,6 +14,10 @@ zeroheight:
 Inspiré du DS AVENIR : **les largeurs de composants sont exprimées en nombre de colonnes**, et changent seules selon le mode Responsive. Le designer choisit un device (mode de la frame), pas une taille de composant.
 
 ## Grille
+
+<GridPreview />
+
+::: details Valeurs en texte (agents IA, lecture sur GitHub)
 | Token | Desktop | Mobile |
 |---|---|---|
 | `layout/breakpoint` | 1440 | 375 |
@@ -23,9 +27,19 @@ Inspiré du DS AVENIR : **les largeurs de composants sont exprimées en nombre d
 | `layout/gutter` | 24 | 16 |
 | `layout/column-width` | 80 | 73,75 |
 
+
+:::
+
+<ResponsiveTokens prefix="layout" visual="none" exclude="layout.content" />
+
 Desktop : 12 colonnes de 80 px → toutes les largeurs tombent sur des valeurs rondes.
 
 ## Largeurs de contenu
+Chaque largeur posée sur la grille desktop ; à droite, sa valeur mobile.
+
+<GridPreview widths />
+
+::: details Valeurs en texte
 | Token | Desktop | Mobile |
 |---|---|---|
 | `layout/content/xs` | 184 (2 col.) | 163,5 (2 col., demi-largeur) |
@@ -36,6 +50,8 @@ Desktop : 12 colonnes de 80 px → toutes les largeurs tombent sur des valeurs r
 | `layout/content/2xl` | 1016 (10 col.) | 343 |
 | `layout/content/fill` | 1224 (= `layout/container`) | 343 |
 | `layout/content/full` | 1440 (= `layout/breakpoint`) | 375 |
+
+:::
 
 Formule desktop : `n × column-width + (n − 1) × gutter`.
 

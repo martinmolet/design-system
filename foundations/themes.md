@@ -20,10 +20,16 @@ Le système combine **trois axes indépendants**, chacun porté par une collecti
 | Support | `Responsive` | **Desktop** · **Mobile** | Espacements, hauteurs de contrôle, tailles de texte, grille |
 
 ## Espaces
+
+<Palette source="espace" />
+
+::: details Valeurs en texte
 | Token | Client | Pet sitter |
 |---|---|---|
 | `brand/*` | violet | mint (décalé d'un cran vers le foncé à partir de 500) |
 | `accent/*` | mint | yellow |
+
+:::
 
 ## Chaîne de résolution
 `Primitives` → `Espace` → `Sémantique` → `Responsive`.

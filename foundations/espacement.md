@@ -11,33 +11,28 @@ zeroheight:
 
 # Espacement, rayons & bordures
 
-## Espacements (`space/*`, collection Responsive)
-| Token | Desktop | Mobile |
-|---|---|---|
-| `space/3xs` | 2 | 2 |
-| `space/2xs` | 4 | 4 |
-| `space/xs` | 8 | 8 |
-| `space/s` | 12 | 8 |
-| `space/m` | 16 | 12 |
-| `space/l` | 24 | 16 |
-| `space/xl` | 32 | 24 |
-| `space/2xl` | 48 | 32 |
-| `space/3xl` | 64 | 40 |
-| `space/section` | 96 | 48 |
+## Espacements · `space/*`
+Collection `Responsive`. Les valeurs en couleur changent en mobile.
 
-## Rayons (`radius/*`)
-`none` 0 · `s` 4 · `m` 8 · `l` 16 · `xl` 28 (24 mobile) · `full` 999
+<ResponsiveTokens prefix="space" />
 
-## Bordures (`border/*`)
-`width-default` 1 · `width-strong` 2 · `width-heavy` 3
+## Rayons · `radius/*`
 
-## Contrôles
-| Token | Desktop | Mobile |
-|---|---|---|
-| `control/height-s` | 36 | 40 |
-| `control/height-m` | 44 | 48 |
-| `control/height-l` | 56 | 56 |
-| `control/touch-target` | 40 | 44 |
+<ResponsiveTokens prefix="radius" visual="radius" />
+
+## Bordures · `border/*`
+
+<ResponsiveTokens prefix="border" visual="border" />
+
+## Contrôles · `control/*`
+Hauteurs des boutons, champs et chips, et taille minimale d'une zone cliquable.
+
+<ResponsiveTokens prefix="control" visual="box" />
+
+## Tailles propres à un composant
+<ResponsiveTokens prefix="avatar" visual="square" />
+
+<ResponsiveTokens prefix="switch" visual="none" />
 
 ## À faire / À éviter
 - ✅ Utiliser les tokens en t-shirt (`space/m`) : ils s'adaptent au mobile.

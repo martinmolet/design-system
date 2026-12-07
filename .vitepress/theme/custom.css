@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Nunito+Sans:wght@400;600;700&family=Rubik:wght@600;700&display=swap');
+
 /* Couleur de marque Truffe (violet Client) */
 :root {
   --vp-c-brand-1: #6c4cf5;
@@ -25,3 +27,61 @@
   width: auto;
   margin: 16px 0;
 }
+
+
+/* ---------- Fondations : visuels calculés depuis tokens/ ---------- */
+.ds-scroll { overflow-x: auto; margin: 16px 0; }
+.vp-doc .ds-table { display: table; width: 100%; border-collapse: collapse; margin: 0; font-size: 13px; }
+.vp-doc .ds-table th, .vp-doc .ds-table td { padding: 8px 10px; vertical-align: middle; border: 1px solid var(--vp-c-divider); }
+.vp-doc .ds-table th { white-space: nowrap; font-size: 12px; }
+.ds-meta { font-size: 11px; color: var(--vp-c-text-2); font-family: var(--vp-font-family-mono); line-height: 1.5; }
+.ds-chips { display: flex; gap: 4px; margin-top: 4px; flex-wrap: wrap; }
+.ds-chip { font-size: 10px; padding: 0 6px; border-radius: 999px; background: var(--vp-c-default-soft); color: var(--vp-c-text-2); }
+.ds-swatch { min-width: 72px; height: 36px; border-radius: 8px; display: flex; align-items: flex-end; padding: 4px 8px; font: 11px var(--vp-font-family-mono); box-shadow: inset 0 0 0 1px rgba(30, 22, 64, .12); margin-bottom: 4px; }
+
+.ds-palettes { display: grid; gap: 16px; margin: 16px 0; }
+.ds-palette-title { margin-bottom: 6px; }
+.ds-ramp { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); border-radius: 10px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(30, 22, 64, .1); }
+.ds-step { min-width: 0; overflow: hidden; white-space: nowrap; min-height: 76px; padding: 8px 6px; display: flex; flex-direction: column; justify-content: flex-end; gap: 1px; font: 10px var(--vp-font-family-mono); }
+.ds-step strong { font-size: 12px; }
+.ds-step-alias { opacity: .75; font-size: 9px; }
+@media (max-width: 640px) { .ds-ramp { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); } }
+
+.ds-preview { width: 40%; min-width: 160px; }
+.ds-bar { height: 12px; min-width: 2px; border-radius: 3px; background: var(--vp-c-brand-1); }
+.ds-square { background: var(--vp-c-brand-soft); border: 1px solid var(--vp-c-brand-1); border-radius: 4px; }
+.ds-box { width: 120px; display: flex; align-items: center; justify-content: center; border-radius: 999px; background: var(--vp-c-brand-1); color: #fff; font-size: 12px; }
+.ds-radius { width: 64px; height: 64px; background: var(--vp-c-brand-soft); border: 2px solid var(--vp-c-brand-1); }
+.ds-border { width: 120px; height: 40px; border-style: solid; border-color: var(--vp-c-text-1); border-radius: 8px; }
+.ds-diff { font-weight: 600; color: var(--vp-c-brand-1); }
+
+.ds-type { margin: 16px 0; border-top: 1px solid var(--vp-c-divider); }
+.ds-type-row { display: grid; grid-template-columns: 200px 1fr; gap: 24px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--vp-c-divider); }
+.ds-type-sample { color: var(--vp-c-text-1); overflow-wrap: anywhere; }
+@media (max-width: 640px) { .ds-type-row { grid-template-columns: 1fr; gap: 8px; } }
+
+.ds-elev { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 32px; padding: 32px 24px; margin: 16px 0; border-radius: 12px; background: #f3eeff; }
+.ds-elev-card { background: #fff; color: #1e1640; border-radius: 16px; padding: 20px 16px; min-height: 110px; }
+.ds-elev-card .ds-meta { color: #6b6590; }
+
+.ds-grids { display: grid; grid-template-columns: 3fr 1fr; gap: 24px; margin: 16px 0; align-items: end; }
+.ds-grid { margin: 0; }
+.ds-grid-frame { display: grid; height: 140px; background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider); border-radius: 8px; }
+.ds-col { background: rgba(255, 92, 92, .14); border-inline: 1px solid rgba(255, 92, 92, .35); }
+.ds-grid figcaption { font-size: 12px; color: var(--vp-c-text-2); margin-top: 6px; }
+@media (max-width: 640px) { .ds-grids { grid-template-columns: 1fr; } }
+.ds-widths { display: grid; gap: 8px; margin: 16px 0; }
+.ds-width-row { display: grid; grid-template-columns: 160px 1fr 90px; gap: 12px; align-items: center; }
+.ds-width-track { position: relative; }
+.ds-width-cols { position: absolute; inset: 0; display: grid; }
+.ds-width-cols .ds-col { border-radius: 2px; }
+.ds-width-bar { position: relative; height: 24px; border-radius: 4px; background: var(--vp-c-brand-1); color: #fff; font-size: 11px; display: flex; align-items: center; padding-left: 8px; }
+
+.ds-icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; margin: 16px 0; }
+.ds-icon { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 8px 10px; border-radius: 10px; background: #f8f6ff; color: #1e1640; font-size: 12px; text-align: center; }
+.ds-icon-sizes { display: flex; gap: 32px; align-items: flex-end; flex-wrap: wrap; padding: 24px; margin: 16px 0; border-radius: 12px; background: #f8f6ff; color: #1e1640; }
+.ds-icon-size { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.ds-icon-size .ds-meta { color: #6b6590; }
+.vp-doc .ds-colors td:first-child { min-width: 150px; }
+.vp-doc .ds-colors td:first-child code { word-break: break-all; }
+.vp-doc .ds-colors th, .vp-doc .ds-colors td { padding: 6px 8px; }

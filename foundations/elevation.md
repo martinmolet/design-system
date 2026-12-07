@@ -13,6 +13,8 @@ zeroheight:
 
 Ombres portées teintées `color/ink/900` (#1e1640), styles d'effet Figma.
 
+<Elevation />
+
 | Style | Décalage Y | Flou | Opacité | Usage suggéré |
 |---|---|---|---|---|
 | `Elevation/1` | 1 | 3 | 18 % | Cartes au repos |

@@ -381,6 +381,151 @@
     "page-anatomie": {
       "file": "visuels",
       "id": "12:1785"
+    },
+    "icon-recherche": {
+      "id": "5:8",
+      "format": "svg",
+      "label": "Recherche"
+    },
+    "icon-calendrier": {
+      "id": "5:14",
+      "format": "svg",
+      "label": "Calendrier"
+    },
+    "icon-lieu": {
+      "id": "5:18",
+      "format": "svg",
+      "label": "Lieu"
+    },
+    "icon-etoile": {
+      "id": "5:21",
+      "format": "svg",
+      "label": "Étoile"
+    },
+    "icon-favori": {
+      "id": "5:24",
+      "format": "svg",
+      "label": "Favori"
+    },
+    "icon-check": {
+      "id": "5:27",
+      "format": "svg",
+      "label": "Check"
+    },
+    "icon-chevron-gauche": {
+      "id": "5:30",
+      "format": "svg",
+      "label": "Chevron gauche"
+    },
+    "icon-chevron-droite": {
+      "id": "5:33",
+      "format": "svg",
+      "label": "Chevron droite"
+    },
+    "icon-chevron-bas": {
+      "id": "5:36",
+      "format": "svg",
+      "label": "Chevron bas"
+    },
+    "icon-patte": {
+      "id": "5:42",
+      "format": "svg",
+      "label": "Patte"
+    },
+    "icon-maison": {
+      "id": "5:46",
+      "format": "svg",
+      "label": "Maison"
+    },
+    "icon-utilisateur": {
+      "id": "5:50",
+      "format": "svg",
+      "label": "Utilisateur"
+    },
+    "icon-notification": {
+      "id": "5:54",
+      "format": "svg",
+      "label": "Notification"
+    },
+    "icon-filtres": {
+      "id": "5:65",
+      "format": "svg",
+      "label": "Filtres"
+    },
+    "icon-horloge": {
+      "id": "5:69",
+      "format": "svg",
+      "label": "Horloge"
+    },
+    "icon-chien": {
+      "id": "5:76",
+      "format": "svg",
+      "label": "Chien"
+    },
+    "icon-message": {
+      "id": "5:79",
+      "format": "svg",
+      "label": "Message"
+    },
+    "icon-fermer": {
+      "id": "5:83",
+      "format": "svg",
+      "label": "Fermer"
+    },
+    "icon-plus": {
+      "id": "5:87",
+      "format": "svg",
+      "label": "Plus"
+    },
+    "icon-placeholder": {
+      "id": "30:28",
+      "format": "svg",
+      "label": "Placeholder"
+    },
+    "icon-reglages": {
+      "id": "5:91",
+      "format": "svg",
+      "label": "Réglages"
+    },
+    "icon-promenade": {
+      "id": "5:97",
+      "format": "svg",
+      "label": "Promenade"
+    },
+    "icon-nuit": {
+      "id": "5:100",
+      "format": "svg",
+      "label": "Nuit"
+    },
+    "icon-euro": {
+      "id": "5:105",
+      "format": "svg",
+      "label": "Euro"
+    },
+    "icon-demandes": {
+      "id": "5:109",
+      "format": "svg",
+      "label": "Demandes"
+    },
+    "icon-tableau-de-bord": {
+      "id": "5:115",
+      "format": "svg",
+      "label": "Tableau de bord"
+    },
+    "icon-verifie": {
+      "id": "5:119",
+      "format": "svg",
+      "label": "Vérifié"
+    },
+    "icon-menu": {
+      "id": "5:124",
+      "format": "svg",
+      "label": "Menu"
+    },
+    "icon-os": {
+      "id": "5:127",
+      "format": "svg",
+      "label": "Os"
     }
   },
   "files": {

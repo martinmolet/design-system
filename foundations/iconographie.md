@@ -11,5 +11,17 @@ zeroheight:
 
 # Iconographie
 
-Bibliothèque **Lucide**, 24 px, trait. Catalogue et règles : [components/icon/icon.md](../components/icon/icon.md).
-Tailles : `icon/size-s` (16 / 20 mobile), `icon/size-m` (24), `icon/size-l` (32).
+Bibliothèque **Lucide**, trait de 2 px, dessinée sur 24 px. Les composants Figma s'appellent `Icône/<Nom>` ; règles d'usage : [Icon](../components/icon/icon.md).
+
+## Tailles · `icon/size-*`
+<IconGrid sizes />
+
+<ResponsiveTokens prefix="icon" visual="square" />
+
+## Couleurs · `color/icon/*`
+<ColorTokens group="color.icon" />
+
+## Catalogue
+Images exportées de la page Icônes de la Lib à chaque génération du site.
+
+<IconGrid />

@@ -4,6 +4,10 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
+- **Fondations visuelles sur le site**, calculées depuis `tokens/` (aucune valeur saisie à la main) : nuanciers des primitives et des palettes d'espace, tableaux des tokens de couleur avec une colonne par combinaison de modes (Clair / Sombre × Client / Pet sitter), échelle typographique rendue, barres d'espacement, rayons, bordures, hauteurs de contrôle, grille desktop / mobile et largeurs `layout/content/*`, ombres d'élévation, tailles et catalogue d'icônes (SVG exportés de la Lib au build). Résumés texte conservés dans des blocs repliables pour les agents IA.
+- Lib Figma · en-tête de page sur toutes les pages composants, Icônes et PATTERNS (niveau, statut, phrase d'usage, liens Documentation / GitHub / Visuels).
+### Retiré
+- Lib Figma · expositions « tous les modes » (mises en situation), anciens titres de page et instances libres du Header : ces visuels vivent dans VisuelsLib.
 - **Documentation zeroheight** (styleguide « Truffe », en français) : Bienvenue, Règles, Fondations, 21 composants et le template de page, repris des fiches du dépôt. Chaque fiche composant affiche les visuels de VisuelsLib (aperçu, à faire / à éviter, en situation, anatomie annotée) et un encart « Source de vérité » qui renvoie vers la fiche GitHub et la Lib. Champs `zeroheight.page` renseignés, `ds.config.json` et `integrations/zeroheight.md` mis à jour.
 - **VisuelsLib** : pages des 20 composants et du template ; anatomie annotée avec repères reliés à leur élément par un trait. Cadres « Visuel · … » sans fond (aperçu, anatomie, à faire, à éviter, en situation) : une image = un visuel, les textes restent en texte.
 - Fiches : sections « À faire / À éviter » (une règle en texte + son visuel) et « En situation » (phrase + visuel) ; le site affiche les visuels sans fond.
