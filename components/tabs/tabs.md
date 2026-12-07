@@ -9,7 +9,7 @@ figma:
   spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=58-763"   # bloc Figma Specs
   componentKey: "a952fb8eb7d8982964c3b70c62bde9796acd00b7"
 zeroheight:
-  page: ""
+  page: "https://zeroheight.com/5030118b7/p/2317b2"
 code:
   path: ""
 tokens:

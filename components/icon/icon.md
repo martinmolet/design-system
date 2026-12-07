@@ -6,7 +6,7 @@ status: stable
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=0-1"
 zeroheight:
-  page: ""
+  page: "https://zeroheight.com/5030118b7/p/351b60"
 tokens: [color/icon/default, color/icon/subtle, color/icon/brand, color/icon/on-action, icon/size-s, icon/size-m, icon/size-l]
 ---
 

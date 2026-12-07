@@ -4,6 +4,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Ajouté
+- **Documentation zeroheight** (styleguide « Truffe », en français) : Bienvenue, Règles, Fondations, 21 composants et le template de page, repris des fiches du dépôt. Chaque fiche composant affiche les visuels de VisuelsLib (aperçu, à faire / à éviter, en situation, anatomie annotée) et un encart « Source de vérité » qui renvoie vers la fiche GitHub et la Lib. Champs `zeroheight.page` renseignés, `ds.config.json` et `integrations/zeroheight.md` mis à jour.
+- **VisuelsLib** : pages des 20 composants et du template ; anatomie annotée avec repères reliés à leur élément par un trait.
 - **Fichier Figma VisuelsLib** (source de tous les visuels, construits avec des instances de la Lib publiée). Pilote Card : aperçu, anatomie annotée, 8 combinaisons de modes, à faire / à éviter, en situation. Le site affiche l'aperçu (composant seul, configuration par défaut), l'anatomie, à faire / à éviter et en situation ; les 8 modes restent dans VisuelsLib.
 - Lib · pilote Card : en-tête de page (nom, niveau, statut, phrase d'usage, liens Documentation / GitHub / Visuels), description du composant avec lien vers la doc, spec allégée renvoyant vers VisuelsLib ; exposition des modes retirée de la Lib.
 - **Site de documentation** pour les humains (VitePress, publié sur GitHub Pages à chaque commit) : généré depuis les mêmes fiches que celles lues par l'IA. Page d'accueil, guide « Construire un écran », recherche, navigation Fondations / Composants / Patterns. Chaque fiche affiche une image du composant dans tous les modes, exportée depuis Figma (API images, jeton en secret GitHub `FIGMA`) à chaque publication : uniquement le composant, sans l'interface Figma.

@@ -3,7 +3,7 @@
 **Documentation en ligne : https://martinmolet.github.io/design-system/**
 
 Source de vérité textuelle du design system, lisible par les humains **et** par l'IA.
-**Le fichier Figma [Lib](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib) fait foi.** Ce dépôt en est le miroir documenté. La publication dans **zeroheight** viendra plus tard.
+**Le fichier Figma [Lib](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib) fait foi.** Ce dépôt en est le miroir documenté. Les fiches sont publiées dans **[zeroheight](https://zeroheight.com/5030118b7/)**, avec les visuels du fichier Figma VisuelsLib.
 
 ## Arborescence
 
@@ -39,5 +39,5 @@ Figma « Lib » (variables, styles, composants)   ← source de vérité
 Ce dépôt (miroir texte, lu par l'IA)
    │  tokens/ → Token Management · fiches .md → pages
    ▼
-zeroheight (documentation publiée — plus tard)
+zeroheight (documentation publiée, visuels synchronisés depuis VisuelsLib)
 ```

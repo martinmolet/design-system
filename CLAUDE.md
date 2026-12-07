@@ -22,7 +22,7 @@ Suivre **`Rules/06-construction-ecrans.md`** : partir de `Template/Page`, ne rem
 1. `Rules/`
 2. Figma « Lib »
 3. `tokens/`, puis `components/` et `patterns/`
-4. zeroheight (pas encore en place)
+4. zeroheight (documentation publiée, reprise des fiches : https://zeroheight.com/5030118b7/). Lisible via le MCP zeroheight.
 
 ## Conventions
 - Documentation en français. Noms de tokens et de propriétés identiques à Figma.
