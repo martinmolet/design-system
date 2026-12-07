@@ -10,17 +10,18 @@ Les modes Responsive (Desktop / Mobile), Sémantique (Clair / Sombre) et Espace 
 ✅ Frame « Recherche · Mobile » en mode Mobile, `Template/Page`, contenu dans le slot.
 ❌ Header et Footer recopiés à la main, marges retapées, template détaché.
 
-## 2. Construire pour le mobile, même quand seul le desktop est demandé
-L'équipe dérive la version mobile en passant la frame en mode Mobile. Un écran construit seulement pour le desktop est donc à refaire : il doit passer en mobile sans rien redessiner.
+## 2. Anticiper le mobile sans le livrer
+On livre ce qui est demandé, et seulement ça : si la demande porte sur le desktop, on livre des écrans desktop, sans ajouter d'écrans mobiles. Mais l'équipe obtient la version mobile en passant la frame en mode Mobile ; l'écran desktop est donc construit pour que ce changement de mode suffise le jour où le mobile est demandé.
 - Auto-layout partout, sans position absolue ni groupe.
 - Largeurs en `layout/content/*` ou en remplissage ; espacements en `space/*` ; hauteurs en `control/*` ; textes avec les styles de texte (leurs tailles suivent `font/*`).
 - Rangées de cartes ou de colonnes en auto-layout avec retour à la ligne, pour qu'elles s'empilent en mobile.
 - Éléments propres à un device : visibilité liée à `device/desktop-only` ou `device/mobile-only`.
 - Aligner les blocs sur le style de grille `Grille/Colonnes` du template (12 colonnes en desktop, 4 en mobile).
-- Avant de livrer, dupliquer la frame et la passer en Mobile. Si quelque chose déborde, corriger la construction plutôt que la version mobile.
+- Pour vérifier, passer la frame en mode Mobile puis la remettre en Desktop (ou utiliser une copie supprimée ensuite). Si quelque chose déborde, corriger la construction. Cette vérification ne laisse pas d'écran mobile dans le fichier.
 
 ✅ Rangée de 4 Card en `layout/content/s`, auto-layout horizontal avec retour à la ligne : 4 par ligne en desktop, empilées en mobile.
 ❌ Cartes de 288 px et padding de 108 px saisis à la main : l'écran ne change pas en mobile.
+❌ Demande « écrans desktop » livrée avec des écrans mobiles en plus.
 
 ## 3. Composants du DS et tokens
 Le contenu se construit avec les composants de [`components/`](../components/README.md) et les patterns de [`patterns/`](../patterns/README.md), et les valeurs avec les tokens ([01-tokens](01-tokens.md)). Les zones de contenu libre passent par les slots prévus (Card › Contenu, Tabs › Onglets, Section header › Action…). Les valeurs neutres (« Label », « Titre », « AB », icône Placeholder) sont des emplacements à remplacer.
@@ -52,6 +53,6 @@ Il est construit pour pouvoir rejoindre le DS sans être refait : mêmes exigenc
 
 ## Avant de partager un écran
 - [ ] Il part de `Template/Page`, modes réglés sur la frame.
-- [ ] Il passe en Mobile sans rien redessiner.
+- [ ] Seuls les écrans demandés sont livrés, et ils passeraient en Mobile par un simple changement de mode.
 - [ ] Composants du DS (ou `Local/` signalés) et tokens uniquement.
 - [ ] Plus aucun « Label », « Titre » ou Placeholder ; un seul Button `Primary`.
