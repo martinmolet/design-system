@@ -8,36 +8,36 @@ Un dossier par composant, en kebab-case (`button/`). Copier `_template/` pour en
 | `<nom>.figma.ts` | (à venir) mapping Figma Code Connect |
 
 ## Dans Figma
-Chaque composant a sa page (ordre alphabétique) avec :
-- la grille des variantes et ses étiquettes ;
-- **Exposition · tous les modes** : toutes les variantes en **instances réelles** dans les 8 combinaisons Clair / Sombre × Client / Pet sitter × Desktop / Mobile (le fichier Lib n'étant pas modifiable par les utilisateurs, c'est la référence visuelle, inspectable) ;
-- un **bloc Figma Specs** : visuel d'anatomie, propriétés, tokens, accessibilité, écarts, liens vers les composants cités, et un lien vers l'exposition (pas de capture de l'exposition dans la spec).
+Chaque composant a sa page dans la Lib (ordre alphabétique) avec :
+- un **en-tête** : niveau, statut, phrase d'usage, liens Documentation / GitHub / Visuels ;
+- la grille des variantes et leurs étiquettes ;
+- un **bloc Figma Specs** : propriétés, tokens, accessibilité, écarts.
 
-Le visuel d'anatomie est une capture : **le ré-exporter après toute modification du composant.**
+La description de chaque composant renvoie vers sa page de documentation. Les visuels (aperçu, anatomie annotée, modes, à faire / à éviter, en situation) sont dans le fichier [VisuelsLib](https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib) et s'affichent sur le site et dans zeroheight.
 
 ## Index
 | Composant | Niveau | Statut | Figma | zeroheight |
 |---|---|---|---|---|
-| [Avatar](avatar/avatar.md) | atome | beta | [54:27](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-27) | — |
-| [Badge](badge/badge.md) | atome | beta | [54:125](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-125) | — |
-| [Breadcrumb](breadcrumb/breadcrumb.md) | molécule | beta | [56:288](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-288) | — |
-| [Button](button/button.md) | atome | beta | [16:139](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=16-139) | — |
-| [Calendar](calendar/calendar.md) | organisme | beta | [57:210](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-210) | — |
-| [Callout](callout/callout.md) | molécule | beta | [57:134](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-134) | — |
-| [Card](card/card.md) | molécule | beta | [57:183](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-183) | — |
-| [Checkbox](checkbox/checkbox.md) | atome | beta | [55:35](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-35) | — |
-| [Chip](chip/chip.md) | atome | beta | [54:142](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-142) | — |
-| [Field](field/field.md) | molécule | beta | [56:251](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-251) | — |
-| [Footer](footer/footer.md) | organisme | beta | [50:43](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=50-43) | — |
-| [Header](header/header.md) | organisme | beta | [42:93](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=42-93) | — |
-| [Icon](icon/icon.md) | atome | stable | [page Icônes](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=0-1) | — |
-| [Légende](legende/legende.md) | atome | beta | [57:38](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-38) | — |
-| [Ligne de détail](ligne-de-detail/ligne-de-detail.md) | molécule | beta | [57:9](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-9) | — |
-| [Note](note/note.md) | atome | beta | [55:151](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-151) | — |
-| [Pastille icône](pastille-icone/pastille-icone.md) | atome | beta | [55:144](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-144) | — |
-| [Section header](section-header/section-header.md) | molécule | beta | [57:142](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-142) | — |
-| [Slider](slider/slider.md) | atome | beta | [55:157](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-157) | — |
-| [Switch](switch/switch.md) | atome | beta | [55:80](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-80) | — |
-| [Tabs](tabs/tabs.md) | molécule | beta | [56:269](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-269) | — |
+| [Avatar](avatar/avatar.md) | atome | beta | [54:27](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-27) | [page](https://zeroheight.com/5030118b7/p/98f509) |
+| [Badge](badge/badge.md) | atome | beta | [54:125](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-125) | [page](https://zeroheight.com/5030118b7/p/666bf5) |
+| [Breadcrumb](breadcrumb/breadcrumb.md) | molécule | beta | [56:288](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-288) | [page](https://zeroheight.com/5030118b7/p/92ddc1) |
+| [Button](button/button.md) | atome | beta | [16:139](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=16-139) | [page](https://zeroheight.com/5030118b7/p/61973c) |
+| [Calendar](calendar/calendar.md) | organisme | beta | [57:210](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-210) | [page](https://zeroheight.com/5030118b7/p/0692f1) |
+| [Callout](callout/callout.md) | molécule | beta | [57:134](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-134) | [page](https://zeroheight.com/5030118b7/p/738c79) |
+| [Card](card/card.md) | molécule | beta | [57:183](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-183) | [page](https://zeroheight.com/5030118b7/p/43fd44) |
+| [Checkbox](checkbox/checkbox.md) | atome | beta | [55:35](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-35) | [page](https://zeroheight.com/5030118b7/p/929af8) |
+| [Chip](chip/chip.md) | atome | beta | [54:142](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-142) | [page](https://zeroheight.com/5030118b7/p/90e283) |
+| [Field](field/field.md) | molécule | beta | [56:251](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-251) | [page](https://zeroheight.com/5030118b7/p/14c8e3) |
+| [Footer](footer/footer.md) | organisme | beta | [50:43](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=50-43) | [page](https://zeroheight.com/5030118b7/p/47e825) |
+| [Header](header/header.md) | organisme | beta | [42:93](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=42-93) | [page](https://zeroheight.com/5030118b7/p/60a424) |
+| [Icon](icon/icon.md) | atome | stable | [page Icônes](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=0-1) | [page](https://zeroheight.com/5030118b7/p/351b60) |
+| [Légende](legende/legende.md) | atome | beta | [57:38](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-38) | [page](https://zeroheight.com/5030118b7/p/68b40f) |
+| [Ligne de détail](ligne-de-detail/ligne-de-detail.md) | molécule | beta | [57:9](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-9) | [page](https://zeroheight.com/5030118b7/p/636e51) |
+| [Note](note/note.md) | atome | beta | [55:151](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-151) | [page](https://zeroheight.com/5030118b7/p/80c653) |
+| [Pastille icône](pastille-icone/pastille-icone.md) | atome | beta | [55:144](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-144) | [page](https://zeroheight.com/5030118b7/p/67de72) |
+| [Section header](section-header/section-header.md) | molécule | beta | [57:142](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-142) | [page](https://zeroheight.com/5030118b7/p/182d10) |
+| [Slider](slider/slider.md) | atome | beta | [55:157](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-157) | [page](https://zeroheight.com/5030118b7/p/636322) |
+| [Switch](switch/switch.md) | atome | beta | [55:80](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-80) | [page](https://zeroheight.com/5030118b7/p/850bdd) |
+| [Tabs](tabs/tabs.md) | molécule | beta | [56:269](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-269) | [page](https://zeroheight.com/5030118b7/p/2317b2) |
 
 Sous-composants (préfixe `_`) : documentés dans la fiche de leur composant parent.

@@ -6,6 +6,13 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 
 ## [Non publié]
 
+### Ajouté
+- 2026-12-07 · Style de grille exporté dans `tokens/styles/grids.json`.
+- 2026-12-07 · Lien vers la documentation dans la description de chaque composant Figma (58 composants et icônes).
+
+### Modifié
+- 2026-12-07 · README, accueil du site, `ds.config.json` et `integrations/figma.md` mis à jour (nom Truffe, 21 composants, pages Figma, VisuelsLib).
+
 ## [0.1.0] - 2026-12-07
 
 ### Ajouté

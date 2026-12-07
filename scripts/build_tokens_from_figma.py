@@ -197,6 +197,11 @@ EFFECTS = [  # nom, y, flou, opacité
     ("Elevation/3", 10, 24, 0.22), ("Elevation/4", 20, 48, 0.28),
 ]
 
+GRIDS = [  # nom, type, alignement, variables liées (colonnes, marge, gouttière), clé Figma
+    ("Grille/Colonnes", "columns", "stretch", "layout/columns", "layout/margin", "layout/gutter",
+     "e2900737ad31bbcdbe3ca7ea72c001f47b373f58"),
+]
+
 # ================================================================= Génération
 def css_var(name):
     return "var(--" + name.replace("/", "-") + ")"
@@ -328,6 +333,17 @@ def build():
         })
     out["styles/effects.json"] = shadows
 
+    # Grilles : pas de type DTCG standard ; les valeurs suivent le mode Responsive par les variables liées.
+    grids = {}
+    for name, pattern, align, count, offset, gutter, key in GRIDS:
+        put(grids, name.lower(), {
+            "$type": "grid",
+            "$value": {"pattern": pattern, "alignment": align,
+                       "count": ref(count), "offset": ref(offset), "gutter": ref(gutter)},
+            "$extensions": {"com.figma": {"styleName": name, "styleKey": key}},
+        })
+    out["styles/grids.json"] = grids
+
     manifest = {
         "$description": "Correspondance collections/modes Figma → fichiers de tokens. "
                         "Pour un thème donné, charger : primitives + 1 mode Espace + 1 mode Sémantique + 1 mode Responsive + styles.",
@@ -341,7 +357,7 @@ def build():
              "modes": {"Clair": "semantique/clair.json", "Sombre": "semantique/sombre.json"}},
             {"name": "Responsive", "figmaId": resp.cid, "role": "Espacements, tailles, typo selon le support",
              "modes": {"Desktop": "responsive/desktop.json", "Mobile": "responsive/mobile.json"}},
-            {"name": "Styles", "files": ["styles/typography.json", "styles/effects.json"]},
+            {"name": "Styles", "files": ["styles/typography.json", "styles/effects.json", "styles/grids.json"]},
         ],
     }
     out["manifest.json"] = manifest

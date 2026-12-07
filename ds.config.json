@@ -1,25 +1,64 @@
 {
-  "name": "Design System — Pet sitting",
+  "name": "Truffe · Design system",
   "version": "0.1.0",
   "figma": {
     "libraryFileKey": "BmWPsJmZW8QbQfTTrdgGy2",
     "libraryUrl": "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib",
     "role": "Source de vérité",
     "pages": {
+      "Welcome": "49:2057",
       "Icônes": "0:1",
+      "Avatar": "54:8",
+      "Badge": "54:34",
+      "Breadcrumb": "56:277",
       "Button": "16:2",
-      "Composants": "5:2",
+      "Calendar": "57:188",
+      "Callout": "57:48",
+      "Card": "57:176",
+      "Checkbox": "55:2",
+      "Chip": "54:133",
+      "Field": "56:2",
+      "Footer": "50:2",
+      "Header": "42:5",
+      "Ligne de détail": "57:2",
+      "Légende": "57:13",
+      "Note": "55:150",
+      "Pastille icône": "55:87",
+      "Section header": "57:141",
+      "Slider": "55:156",
+      "Switch": "55:43",
+      "Tabs": "56:260",
+      "PATTERNS": "49:1337",
       "Écrans · Client": "5:3",
       "Écrans · Pet sitter": "5:4"
     },
     "variableCollections": {
-      "Primitives": ["Valeur"],
-      "Espace": ["Client", "Pet sitter"],
-      "Sémantique": ["Clair", "Sombre"],
-      "Responsive": ["Desktop", "Mobile"]
+      "Primitives": [
+        "Valeur"
+      ],
+      "Espace": [
+        "Client",
+        "Pet sitter"
+      ],
+      "Sémantique": [
+        "Clair",
+        "Sombre"
+      ],
+      "Responsive": [
+        "Desktop",
+        "Mobile"
+      ]
     },
-    "lastSync": "2026-12-04",
-    "codeConnect": false
+    "lastSync": "2026-12-07",
+    "codeConnect": false,
+    "styles": {
+      "Grille/Colonnes": "e2900737ad31bbcdbe3ca7ea72c001f47b373f58"
+    }
+  },
+  "visuels": {
+    "fileKey": "QERs82hmX20XmHnvA3FxeP",
+    "url": "https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib",
+    "role": "Visuels de documentation (aperçu, anatomie, à faire / à éviter, en situation)"
   },
   "zeroheight": {
     "status": "en place",
@@ -27,6 +66,7 @@
     "styleguideId": "148435",
     "tokenSync": "tokens/"
   },
+  "site": "https://martinmolet.github.io/design-system/",
   "tokens": {
     "format": "W3C DTCG",
     "source": "figma",

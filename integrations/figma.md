@@ -5,11 +5,14 @@ Fichier source de vérité : [Lib](https://www.figma.com/design/BmWPsJmZW8QbQfTT
 ## Pages
 | Page | Node | Contenu | Doc |
 |---|---|---|---|
+| Welcome | 49:2057 | (vide, à définir) | — |
 | Icônes | 0:1 | 29 icônes Lucide (dont `Icône/Placeholder`) | `components/icon/` |
-| Button | 16:2 | 45 variantes | `components/button/` |
-| Composants | 5:2 | (vide) | — |
-| Écrans · Client | 5:3 | Maquettes espace client | `patterns/` (à venir) |
-| Écrans · Pet sitter | 5:4 | Maquettes espace pet sitter | `patterns/` (à venir) |
+| Une page par composant (Avatar → Tabs) | voir `ds.config.json` | en-tête, variantes, bloc Specs | `components/<nom>/` |
+| PATTERNS | 49:1337 | `Template/Page` (avec le style de grille `Grille/Colonnes`) | `patterns/page/` |
+| Écrans · Client | 5:3 | Maquettes de l'espace Client | — |
+| Écrans · Pet sitter | 5:4 | Maquettes de l'espace Pet sitter | — |
+
+Les visuels de documentation sont dans un fichier à part, [VisuelsLib](https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib), construit avec les instances de la Lib publiée.
 
 ## Variables → tokens
 | Collection | Modes | Fichiers |
@@ -18,7 +21,7 @@ Fichier source de vérité : [Lib](https://www.figma.com/design/BmWPsJmZW8QbQfTT
 | Espace | Client, Pet sitter | `tokens/espace/` |
 | Sémantique | Clair, Sombre | `tokens/semantique/` |
 | Responsive | Desktop, Mobile | `tokens/responsive/` |
-| Styles de texte (11) et d'effet (4) | — | `tokens/styles/` |
+| Styles de texte (11), d'effet (4) et de grille (1) | — | `tokens/styles/` |
 
 Resynchroniser : relire les variables avec le MCP Figma, mettre à jour les données de `scripts/build_tokens_from_figma.py`, puis l'exécuter. Les `variableId` Figma sont conservés dans `$extensions["com.figma"]`.
 Les variables portent déjà leur `codeSyntax` WEB (`var(--…)`) : le code doit utiliser exactement ces noms.

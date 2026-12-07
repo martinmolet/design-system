@@ -50,7 +50,8 @@
       "name": "Styles",
       "files": [
         "styles/typography.json",
-        "styles/effects.json"
+        "styles/effects.json",
+        "styles/grids.json"
       ]
     }
   ]

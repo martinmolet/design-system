@@ -1,0 +1,20 @@
+{
+  "grille": {
+    "colonnes": {
+      "$type": "grid",
+      "$value": {
+        "pattern": "columns",
+        "alignment": "stretch",
+        "count": "{layout.columns}",
+        "offset": "{layout.margin}",
+        "gutter": "{layout.gutter}"
+      },
+      "$extensions": {
+        "com.figma": {
+          "styleName": "Grille/Colonnes",
+          "styleKey": "e2900737ad31bbcdbe3ca7ea72c001f47b373f58"
+        }
+      }
+    }
+  }
+}
