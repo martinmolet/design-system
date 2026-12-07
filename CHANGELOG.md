@@ -4,7 +4,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) — versions [
 
 ## [Non publié]
 ### Modifié
-- `Rules/06` § 2 « Anticiper le mobile sans le livrer » : on livre seulement les écrans demandés ; la construction desktop doit permettre le passage en Mobile par les modes Figma, et la vérification ne laisse pas d'écran mobile dans le fichier.
+- `Rules/06` § 2 « Anticiper l'autre format sans le livrer » : on livre seulement les écrans demandés (desktop ou mobile) ; leur construction doit permettre le passage dans l'autre format par les modes Figma, dans les deux sens, et la vérification ne laisse pas d'écran mobile dans le fichier.
 - Instructions IA allégées : `CLAUDE.md` devient un sommaire (lecture de `Rules/`, ce qui ne se devine pas dans le dépôt, conventions) ; chaque règle n'est plus écrite qu'une fois, dans `Rules/`, avec sa raison ; majuscules et insistance retirées. La gouvernance passe dans `Rules/README.md` (« Qui modifie quoi ») ; `Rules/06` est resserré en 4 sections, les tokens renvoient à `Rules/01`.
 ### Ajouté
 - Figma · style de grille **`Grille/Colonnes`**, dynamique : colonnes, marges et gouttières liées à `layout/columns`, `layout/margin`, `layout/gutter` (12 col. desktop, 4 col. mobile). Appliqué à `Template/Page`. Documenté dans Grille & layout.
