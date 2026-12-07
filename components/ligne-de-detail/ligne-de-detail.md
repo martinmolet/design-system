@@ -27,16 +27,29 @@ related: [Card]
 
 > Ligne libellé / valeur alignés aux deux bords.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Ligne de détail](/figma/ligne-de-detail.png)
 
 ## Quand l'utiliser
 - ✅ Détail d'un prix, récapitulatif de réservation.
 
+## À faire / À éviter
+- ✅ **Finir par un total.** Les lignes de détail, puis une ligne Total.
+
+  ![À faire](/figma/ligne-de-detail-a-faire.png)
+
+- ❌ **Un total au milieu.** Le Total est toujours la dernière ligne.
+
+  ![À éviter](/figma/ligne-de-detail-a-eviter.png)
+
+## En situation
+Détail du prix dans la carte de réservation.
+
+![En situation](/figma/ligne-de-detail-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Ligne de détail](/figma/ligne-de-detail-anatomie.png)
+
 1. Label (Body/Regular) et Valeur (Body/Bold).
 2. Type Total : bordure haute, Label en Body/Bold, Valeur en Heading/H3.
 

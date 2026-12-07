@@ -41,10 +41,7 @@ related: [Header, Icon]
 
 > Pied de page de toutes les pages. **Un seul composant pour desktop et mobile**, sans variante : tout le contenu passe par des **slots natifs**.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Footer](/figma/footer.png)
 
 ## Principe d'automatisation
@@ -59,6 +56,8 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 **Laisser le Footer en mode Auto** et changer le mode Responsive de la frame.
 
 ## Anatomie
+![Anatomie annotée : Footer](/figma/footer-anatomie.png)
+
 1. **Colonnes** — slot, 4 `_Footer/Colonne` par défaut.
 2. **Séparateur** — `color/border/subtle`, hauteur `border/width-default`.
 3. **Bas** — `Texte légal` (Caption), slots `Liens légaux`, `Réseaux`, `Stores`.

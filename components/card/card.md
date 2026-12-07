@@ -29,25 +29,31 @@ related: [Avatar, Badge, Note, Ligne de détail, Pastille icône]
 > Conteneur générique, contenu libre par slot natif.
 
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Card](/figma/card.png)
 
 ## Quand l'utiliser
 - ✅ Service, profil, statistique, demande, avis, panneau latéral.
 
+## À faire / À éviter
+- ✅ **Composer avec le DS.** Remplir le slot avec des composants du DS, et garder une largeur `layout/content/*` alignée sur la grille.
+
+  ![À faire](/figma/card-a-faire.png)
+
+- ❌ **Imbriquer des cartes.** Ne pas mettre une Card dans une Card : la hiérarchie devient illisible. Utiliser une Ligne de détail ou un séparateur.
+
+  ![À éviter](/figma/card-a-eviter.png)
+
+## En situation
+Extrait de l’écran d’accueil Client : une rangée de cartes en `layout/content/s`, 4 par ligne en desktop.
+
+![En situation](/figma/card-en-situation.png)
+
 ## Anatomie
-![Anatomie annotée de la Card](/figma/card-anatomie.png)
+![Anatomie annotée : Card](/figma/card-anatomie.png)
 
 1. Fond `color/bg/surface-raised` (Élevée : Elevation/1, Contour : `color/border/subtle`) ou `color/bg/subtle` (Plate).
 2. `radius/l`, padding `space/l`, espacement `space/m`.
 3. Slot Contenu, vide par défaut.
-
-## À faire / À éviter
-![À faire et à éviter avec la Card](/figma/card-a-faire.png)
-
-## En situation
-![Card en situation sur l'accueil Client](/figma/card-en-situation.png)
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |

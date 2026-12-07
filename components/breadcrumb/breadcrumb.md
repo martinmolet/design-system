@@ -25,10 +25,7 @@ related: [Header]
 
 > Fil d'Ariane : situe la page dans l'arborescence.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Breadcrumb](/figma/breadcrumb.png)
 
 ## Quand l'utiliser
@@ -36,7 +33,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Navigation principale → [Header](../header/header.md).
 
+## À faire / À éviter
+- ✅ **Plusieurs niveaux.** Le dernier niveau est la page courante, non cliquable.
+
+  ![À faire](/figma/breadcrumb-a-faire.png)
+
+- ❌ **Un seul niveau.** Avec un seul niveau, le fil d’Ariane n’apporte rien : le retirer.
+
+  ![À éviter](/figma/breadcrumb-a-eviter.png)
+
+## En situation
+En haut d’une fiche de détail, au-dessus du titre.
+
+![En situation](/figma/breadcrumb-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Breadcrumb](/figma/breadcrumb-anatomie.png)
+
 1. Slot Niveaux : instances de _Breadcrumb/Niveau (Caption, séparateur Icône/Chevron droite).
 
 ## Propriétés

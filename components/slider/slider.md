@@ -30,10 +30,7 @@ related: [Field]
 
 > Curseur de plage à deux poignées (min et max).
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Slider](/figma/slider.png)
 
 ## Quand l'utiliser
@@ -41,7 +38,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Valeur précise → [Field](../field/field.md).
 
+## À faire / À éviter
+- ✅ **Afficher les valeurs.** Les valeurs min et max rendent la plage lisible.
+
+  ![À faire](/figma/slider-a-faire.png)
+
+- ❌ **Masquer les valeurs.** Sans valeurs, impossible de savoir quelle plage est choisie.
+
+  ![À éviter](/figma/slider-a-eviter.png)
+
+## En situation
+Filtre de prix dans la recherche.
+
+![En situation](/figma/slider-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Slider](/figma/slider-anatomie.png)
+
 1. Piste `space/2xs` de haut, plage `color/action/primary`.
 2. Poignées `icon/size-m`, contour `border/width-strong`, Elevation/1.
 3. Valeurs Min / Max (Caption).

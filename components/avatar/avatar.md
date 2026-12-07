@@ -29,10 +29,7 @@ related: [Header, Card]
 
 > Représente une personne ou un animal par ses initiales ou une icône.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Avatar](/figma/avatar.png)
 
 ## Quand l'utiliser
@@ -40,7 +37,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Illustrer un service ou une rubrique → [Pastille icône](../pastille-icone/pastille-icone.md).
 
+## À faire / À éviter
+- ✅ **Deux initiales.** Prénom et nom, en majuscules, 2 lettres maximum.
+
+  ![À faire](/figma/avatar-a-faire.png)
+
+- ❌ **Trop de lettres.** Au-delà de 2 lettres, le texte déborde et devient illisible.
+
+  ![À éviter](/figma/avatar-a-eviter.png)
+
+## En situation
+Identité d’un pet sitter dans une carte.
+
+![En situation](/figma/avatar-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Avatar](/figma/avatar-anatomie.png)
+
 1. Cercle `color/bg/accent`, taille `avatar/size-s|m|l` (32, 48, 64).
 2. Initiales (Caption, Label, Heading/H3 selon la taille) ou Icône/Utilisateur.
 

@@ -35,10 +35,7 @@ related: [Checkbox]
 
 > Interrupteur on/off à effet immédiat.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Switch](/figma/switch.png)
 
 ## Quand l'utiliser
@@ -46,7 +43,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Choix à valider par un bouton → [Checkbox](../checkbox/checkbox.md).
 
+## À faire / À éviter
+- ✅ **Un réglage immédiat.** Le changement s’applique tout de suite.
+
+  ![À faire](/figma/switch-a-faire.png)
+
+- ❌ **Un consentement à valider.** Accepter des conditions se fait avec une Checkbox et un bouton.
+
+  ![À éviter](/figma/switch-a-eviter.png)
+
+## En situation
+Règles de réservation côté Pet sitter.
+
+![En situation](/figma/switch-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Switch](/figma/switch-anatomie.png)
+
 1. Piste `switch/track-width` × `switch/track-height`, pastille `switch/thumb`.
 2. Textes : Label (Body/Bold) et Description (Caption), masquables.
 

@@ -29,10 +29,7 @@ related: [Avatar, Card]
 
 > Icône dans un carré coloré pour illustrer un service, une statistique ou une rubrique.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Pastille icône](/figma/pastille-icone.png)
 
 ## Quand l'utiliser
@@ -41,7 +38,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 - ❌ Représenter une personne → [Avatar](../avatar/avatar.md).
 - ❌ Bouton icône cliquable → [Button](../button/button.md).
 
+## À faire / À éviter
+- ✅ **Une icône qui illustre.** L’icône renforce le titre du service.
+
+  ![À faire](/figma/pastille-icone-a-faire.png)
+
+- ❌ **Laisser le Placeholder.** Le carré pointillé est une valeur par défaut à remplacer.
+
+  ![À éviter](/figma/pastille-icone-a-eviter.png)
+
+## En situation
+Carte de service sur l’accueil Client.
+
+![En situation](/figma/pastille-icone-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Pastille icône](/figma/pastille-icone-anatomie.png)
+
 1. Carré `control/height-s` (M) ou `control/height-m` (L), `radius/m`.
 2. Icône `icon/size-s` ou `icon/size-m`.
 

@@ -48,10 +48,7 @@ related: [Icon, _Header/Lien]
 
 > En-tête de toutes les pages. **Un seul composant pour desktop et mobile** : il s'adapte tout seul au mode Responsive de la frame qui le contient.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Header](/figma/header.png)
 
 ## Principe d'automatisation (hérité d'AVENIR)
@@ -75,6 +72,8 @@ Le composant ne choisit rien : ce sont les variables qui décident.
 - ❌ Pour une barre d'onglets en bas de l'écran mobile → composant dédié (à venir).
 
 ## Anatomie
+![Anatomie annotée : Header](/figma/header-anatomie.png)
+
 1. **Titre mobile** — `Retour` (Icône/Chevron gauche) + `Titre` (style `Heading/H3`). Mobile, variante `Titre` uniquement.
 2. **Logo** — marque (cercle `color/bg/brand`, Icône/Patte), nom (`Heading/H3`), **Badge Pro** optionnel (`Overline`, `color/bg/highlight`).
 3. **Navigation** — slot natif Figma (desktop uniquement), 5 instances de `_Header/Lien` par défaut.

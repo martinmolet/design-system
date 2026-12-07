@@ -32,10 +32,7 @@ related: [Légende]
 
 > Calendrier mensuel avec états de jours.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Calendar](/figma/calendar.png)
 
 ## Quand l'utiliser
@@ -43,7 +40,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Simple date → [Field](../field/field.md).
 
+## À faire / À éviter
+- ✅ **Toujours avec une légende.** Chaque état utilisé est expliqué par une Légende.
+
+  ![À faire](/figma/calendar-a-faire.png)
+
+- ❌ **Des couleurs sans explication.** Sans légende, l’utilisateur doit deviner le sens des couleurs.
+
+  ![À éviter](/figma/calendar-a-eviter.png)
+
+## En situation
+Gestion des disponibilités côté Pet sitter.
+
+![En situation](/figma/calendar-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Calendar](/figma/calendar-anatomie.png)
+
 1. En-tête : Mois (Heading/H3), boutons Précédent / Suivant (`control/height-s`).
 2. Jours de la semaine (Caption).
 3. 5 semaines de _Calendar/Jour (`control/height-m`, `radius/m`).

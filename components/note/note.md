@@ -25,16 +25,29 @@ related: [Avatar, Card]
 
 > Note moyenne : étoile, valeur et détail.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Note](/figma/note.png)
 
 ## Quand l'utiliser
 - ✅ Afficher la note d'un pet sitter avec le nombre d'avis.
 
+## À faire / À éviter
+- ✅ **La note et le nombre d’avis.** Le nombre d’avis donne du poids à la note.
+
+  ![À faire](/figma/note-a-faire.png)
+
+- ❌ **Une note sans contexte.** Sans le nombre d’avis, un 5,0 peut venir d’un seul avis.
+
+  ![À éviter](/figma/note-a-eviter.png)
+
+## En situation
+Sous le nom d’un pet sitter.
+
+![En situation](/figma/note-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Note](/figma/note-anatomie.png)
+
 1. Icône/Étoile `icon/size-s` `color/icon/brand`.
 2. Valeur (Body/Bold), Détail (Caption).
 

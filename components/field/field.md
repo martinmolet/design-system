@@ -40,10 +40,7 @@ related: [Slider]
 
 > Champ de formulaire : texte, liste déroulante ou zone de texte.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Field](/figma/field.png)
 
 ## Quand l'utiliser
@@ -51,7 +48,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Choix parmi peu d'options visibles → [Chip](../chip/chip.md) ou [Tabs](../tabs/tabs.md).
 
+## À faire / À éviter
+- ✅ **Une erreur qui explique.** Le message dit quoi corriger, pas seulement « erreur ».
+
+  ![À faire](/figma/field-a-faire.png)
+
+- ❌ **Une erreur vague.** « Champ invalide » ne dit pas quoi faire.
+
+  ![À éviter](/figma/field-a-eviter.png)
+
+## En situation
+Barre de recherche de l’accueil Client.
+
+![En situation](/figma/field-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Field](/figma/field-anatomie.png)
+
 1. Label (style Label).
 2. Champ : hauteur `control/height-m`, `radius/m`, padding `space/m`, icône gauche optionnelle, Valeur, chevron (Select).
 3. Pied : Aide (Caption) et compteur (Zone de texte).

@@ -48,10 +48,7 @@ related: [Icon]
 
 > Déclenche une action. **Un seul `Primary` par écran.**
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Button](/figma/button.png)
 
 Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit automatiquement les modes **Desktop / Mobile**, **Clair / Sombre** et **Client / Pet sitter**, sans rien redessiner.
@@ -67,7 +64,23 @@ Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit a
 - ❌ Pour filtrer ou sélectionner une option → utiliser un **[Chip](../chip/chip.md)**.
 - ❌ Pour afficher un statut non cliquable → utiliser un **[Badge](../badge/badge.md)**.
 
+## À faire / À éviter
+- ✅ **Un seul Primary.** L’action principale en Primary, l’alternative en Secondary.
+
+  ![À faire](/figma/button-a-faire.png)
+
+- ❌ **Deux Primary côte à côte.** Deux actions principales brouillent la hiérarchie.
+
+  ![À éviter](/figma/button-a-eviter.png)
+
+## En situation
+Actions d’une carte de demande côté Pet sitter.
+
+![En situation](/figma/button-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Button](/figma/button-anatomie.png)
+
 1. **Icône** (optionnelle) — instance de la page Icônes, `icon/size-s` (S, M) ou `icon/size-m` (L), couleur `color/icon/*` assortie au texte (voir « Tokens par type »).
 2. **Label** — style `Label` en S, `Body/Bold` en M et L.
 3. **Conteneur** — `radius/full`, fond ou contour selon le Type.

@@ -26,10 +26,7 @@ related: [Button]
 
 > Titre de section avec description et action optionnelles.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Section header](/figma/section-header.png)
 
 ## Quand l'utiliser
@@ -37,7 +34,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Titre de page → [Header](../header/header.md) (mobile) ou titre de page dans le contenu.
 
+## À faire / À éviter
+- ✅ **Une action discrète.** « Tout voir » en Ghost : l’action principale de l’écran reste ailleurs.
+
+  ![À faire](/figma/section-header-a-faire.png)
+
+- ❌ **Un Primary dans le titre.** Un Primary dans un titre de section entre en concurrence avec l’action principale.
+
+  ![À éviter](/figma/section-header-a-eviter.png)
+
+## En situation
+Au-dessus de la rangée de cartes de l’accueil.
+
+![En situation](/figma/section-header-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Section header](/figma/section-header-anatomie.png)
+
 1. Titre (Heading/H2), Description (Body/Regular, masquable).
 2. Slot Action : [Button](../button/button.md) recommandé (Ghost par défaut).
 

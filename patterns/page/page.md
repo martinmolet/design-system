@@ -13,10 +13,7 @@ zeroheight:
 
 # Template/Page
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Template/Page](/figma/page.png)
 
 ## Problème résolu
@@ -31,6 +28,9 @@ Un composant **Template/Page** (page Figma « PATTERNS ») : [Header](../../comp
 | Contenu | slot natif, vide par défaut | marges `layout/margin`, padding vertical `space/section`, espacement `space/2xl` |
 | [Footer](../../components/footer/footer.md) | instance **exposée** du [Footer](../../components/footer/footer.md) | — |
 | Fond / largeur | — | `color/bg/canvas` / `layout/content/full` |
+
+## Anatomie
+![Anatomie annotée : Template/Page](/figma/page-anatomie.png)
 
 ## Utilisation
 1. Créer une frame d'écran et choisir son mode Responsive (Desktop ou Mobile). Laisser le template en mode Auto.

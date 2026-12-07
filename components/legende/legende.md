@@ -33,10 +33,7 @@ related: [Calendar]
 
 > Pastille et libellé expliquant un code couleur.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Légende](/figma/legende.png)
 
 ## Quand l'utiliser
@@ -44,7 +41,19 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Statut d'un élément → [Badge](../badge/badge.md).
 
+## À faire / À éviter
+- ✅ **Une légende par état utilisé.** Sous le calendrier, dans le même ordre que les couleurs.
+
+  ![À faire](/figma/legende-a-faire.png)
+
+## En situation
+Sous le calendrier des disponibilités.
+
+![En situation](/figma/legende-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Légende](/figma/legende-anatomie.png)
+
 1. Pastille `icon/size-s`, `radius/s`, couleurs identiques à _Calendar/Jour.
 2. Label (Caption).
 

@@ -29,10 +29,7 @@ related: [Chip]
 
 > Onglets ou sélecteur segmenté, contenu par slot natif.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Tabs](/figma/tabs.png)
 
 ## Quand l'utiliser
@@ -40,7 +37,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Filtres multiples → [Chip](../chip/chip.md).
 
+## À faire / À éviter
+- ✅ **Un seul onglet actif.** L’onglet actif indique la vue affichée.
+
+  ![À faire](/figma/tabs-a-faire.png)
+
+- ❌ **Trop d’onglets.** Au-delà de 4 ou 5 onglets, préférer des Chips ou une liste.
+
+  ![À éviter](/figma/tabs-a-eviter.png)
+
+## En situation
+Filtrer les demandes côté Pet sitter.
+
+![En situation](/figma/tabs-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Tabs](/figma/tabs-anatomie.png)
+
 1. Conteneur `color/bg/subtle`, `radius/full`, padding `space/3xs`.
 2. Slot Onglets : instances de _Tabs/Onglet.
 

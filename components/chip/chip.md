@@ -33,10 +33,7 @@ related: [Badge, Tabs]
 
 > Option de filtre cliquable et sélectionnable.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Chip](/figma/chip.png)
 
 ## Quand l'utiliser
@@ -45,7 +42,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 - ❌ Statut non cliquable → [Badge](../badge/badge.md).
 - ❌ Choix exclusif entre vues → [Tabs](../tabs/tabs.md).
 
+## À faire / À éviter
+- ✅ **Filtrer une liste.** Plusieurs Chips peuvent être sélectionnés.
+
+  ![À faire](/figma/chip-a-faire.png)
+
+- ❌ **Afficher un statut.** Un statut non cliquable est un Badge, pas un Chip.
+
+  ![À éviter](/figma/chip-a-eviter.png)
+
+## En situation
+Filtre par service dans la recherche.
+
+![En situation](/figma/chip-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Chip](/figma/chip-anatomie.png)
+
 1. Hauteur `control/height-s`, padding `space/m`, pilule `radius/full`.
 2. Label.
 

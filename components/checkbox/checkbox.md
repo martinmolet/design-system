@@ -35,10 +35,7 @@ related: [Switch]
 
 > Case à cocher avec libellé, pour des choix multiples indépendants.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Checkbox](/figma/checkbox.png)
 
 ## Quand l'utiliser
@@ -46,7 +43,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Réglage à effet immédiat → [Switch](../switch/switch.md).
 
+## À faire / À éviter
+- ✅ **Des options indépendantes.** Chaque case se coche indépendamment des autres.
+
+  ![À faire](/figma/checkbox-a-faire.png)
+
+- ❌ **Un réglage immédiat.** Pour activer quelque chose tout de suite, utiliser un Switch.
+
+  ![À éviter](/figma/checkbox-a-eviter.png)
+
+## En situation
+Filtres de la recherche.
+
+![En situation](/figma/checkbox-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Checkbox](/figma/checkbox-anatomie.png)
+
 1. Case `icon/size-m`, `radius/s`, contour `border/width-strong`.
 2. Coché : fond `color/action/primary` + Icône/Check.
 3. Label (Body/Regular).

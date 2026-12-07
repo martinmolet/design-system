@@ -18,15 +18,10 @@
   margin: 16px 0;
 }
 
-/* Images des composants exportées depuis Figma : taille réelle, sur fond clair */
+/* Visuels exportés de VisuelsLib : sans fond, taille réelle */
 .vp-doc img[src*="/figma/"] {
   display: block;
   max-width: 100%;
   width: auto;
   margin: 16px 0;
-  padding: 32px;
-  background: #f3eeff;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 12px;
-  box-sizing: border-box;
 }

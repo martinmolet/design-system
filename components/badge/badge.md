@@ -30,10 +30,7 @@ related: [Chip, Callout]
 
 > Étiquette non cliquable : statut, caractéristique ou compteur.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Badge](/figma/badge.png)
 
 ## Quand l'utiliser
@@ -42,7 +39,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 - ❌ Filtre cliquable → [Chip](../chip/chip.md).
 - ❌ Message long → [Callout](../callout/callout.md).
 
+## À faire / À éviter
+- ✅ **Un statut court et explicite.** Le libellé suffit à comprendre le statut, la couleur le renforce.
+
+  ![À faire](/figma/badge-a-faire.png)
+
+- ❌ **Un badge comme bouton.** Un Badge n’est pas cliquable. Pour une action, utiliser un Button ; pour un filtre, un Chip.
+
+  ![À éviter](/figma/badge-a-eviter.png)
+
+## En situation
+Statut d’une réservation dans une carte.
+
+![En situation](/figma/badge-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Badge](/figma/badge-anatomie.png)
+
 1. Pilule `radius/full`, padding `space/xs` / `space/2xs`.
 2. Icône optionnelle (`Icône gauche`), Label (style Label).
 

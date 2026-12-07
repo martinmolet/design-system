@@ -32,10 +32,7 @@ related: [Badge]
 
 > Encart de message ou d'astuce dans la page.
 
-
 ## Aperçu
-Le composant dans sa configuration par défaut, rendu depuis Figma à chaque publication du site.
-
 ![Callout](/figma/callout.png)
 
 ## Quand l'utiliser
@@ -43,7 +40,23 @@ Le composant dans sa configuration par défaut, rendu depuis Figma à chaque pub
 ## Quand ne pas l'utiliser
 - ❌ Étiquette courte → [Badge](../badge/badge.md).
 
+## À faire / À éviter
+- ✅ **Le ton correspond au message.** Info pour une astuce, Succès pour une confirmation, Erreur pour un problème.
+
+  ![À faire](/figma/callout-a-faire.png)
+
+- ❌ **Alarmer pour rien.** Une simple astuce en ton Erreur inquiète inutilement.
+
+  ![À éviter](/figma/callout-a-eviter.png)
+
+## En situation
+Dans le panneau latéral des demandes.
+
+![En situation](/figma/callout-en-situation.png)
+
 ## Anatomie
+![Anatomie annotée : Callout](/figma/callout-anatomie.png)
+
 1. Fond `color/feedback/*-bg` ou `color/bg/subtle`, `radius/m`, padding `space/m`.
 2. Icône `icon/size-m`, Titre (Body/Bold, masquable), Texte (Body/Regular).
 
