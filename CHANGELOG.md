@@ -1,29 +1,37 @@
 # Changelog
 
-Ce qui change pour les personnes qui utilisent le DS, une ligne par changement. Le détail est dans les commits.
+Ce qui change pour les personnes qui utilisent le DS, une ligne datée par changement. Le détail est dans les commits.
+Les changements s'ajoutent sous « Non publié » avec leur date ; à la publication, la section prend un numéro de version : mineur (0.2.0) pour un ajout ou un changement de comportement, correctif (0.1.1) pour une correction.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [SemVer](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0] - 2026-12-07
+
 ### Ajouté
-- Tokens importés de la Lib : 4 collections (Primitives, Espace, Sémantique, Responsive), styles de texte et d'effet, script d'export `scripts/build_tokens_from_figma.py`.
-- Variables `layout/content/*` (largeurs en colonnes), `layout/column-width` et `device/*` (éléments propres au desktop ou au mobile).
-- Style de grille `Grille/Colonnes`, lié aux variables `layout/*` : 12 colonnes en desktop, 4 en mobile.
-- 21 composants : Avatar, Badge, Breadcrumb, Button, Calendar, Callout, Card, Checkbox, Chip, Field, Footer, Header, Icon, Légende, Ligne de détail, Note, Pastille icône, Section header, Slider, Switch, Tabs. Contenus variables par slots natifs.
-- Pattern `Template/Page` : Header, slot « Contenu » et Footer, point de départ de tout écran.
-- Icône `Icône/Placeholder`, valeur par défaut des composants.
-- Fichier Figma VisuelsLib : aperçu, anatomie annotée, à faire / à éviter et mise en situation de chaque composant.
-- Site de documentation (GitHub Pages), généré depuis les fiches ; fondations visuelles calculées depuis `tokens/`.
-- Documentation zeroheight reprise des fiches.
-- Règles pour l'IA et les product designers (`Rules/`), dont la construction d'écrans : partir du template, anticiper l'autre format (desktop ou mobile) sans le livrer, composant local prêt pour le DS.
+- 2026-12-04 · Tokens importés de la Lib : 4 collections (Primitives, Espace, Sémantique, Responsive), styles de texte et d'effet, script d'export `scripts/build_tokens_from_figma.py`.
+- 2026-12-05 · Variables `layout/content/*` (largeurs en colonnes), `layout/column-width` et `device/*` (éléments propres au desktop ou au mobile).
+- 2026-12-05 · Composants Button, Icon et Header ; icône `Icône/Placeholder`, valeur par défaut des composants.
+- 2026-12-06 · Composants Footer, Avatar, Badge, Breadcrumb, Calendar, Callout, Card, Checkbox, Chip, Field, Légende, Ligne de détail, Note, Pastille icône, Section header, Slider, Switch, Tabs. Contenus variables par slots natifs.
+- 2026-12-06 · Pattern `Template/Page` : Header, slot « Contenu » et Footer, point de départ de tout écran.
+- 2026-12-06 · Règles de construction d'écrans pour l'IA et les product designers (`Rules/06`).
+- 2026-12-06 · Site de documentation (GitHub Pages), généré depuis les fiches.
+- 2026-12-07 · Fichier Figma VisuelsLib : aperçu, anatomie annotée, à faire / à éviter et mise en situation de chaque composant.
+- 2026-12-07 · Documentation zeroheight reprise des fiches.
+- 2026-12-07 · Fondations visuelles sur le site, calculées depuis `tokens/`.
+- 2026-12-07 · Style de grille `Grille/Colonnes`, lié aux variables `layout/*` : 12 colonnes en desktop, 4 en mobile.
+- 2026-12-07 · Règle : anticiper l'autre format (desktop ou mobile) sans le livrer.
 
 ### Modifié
-- Grille desktop : marges de 80 à 108 px, conteneur de 1280 à 1224 px (colonnes de 80 px).
-- Button : taille par défaut M, états Pressed et Focus (45 variantes), icône par défaut Placeholder.
-- Header : navigation en slot natif, autant de liens que nécessaire.
-- Composants corrigés après le test product designer : hauteur et largeur ajustées au contenu, textes qui passent à la ligne.
-- Lib allégée : un en-tête par page composant ; les mises en situation sont dans VisuelsLib.
-- `CLAUDE.md` réduit à un sommaire ; chaque règle n'est écrite qu'une fois, dans `Rules/`, avec sa raison.
+- 2026-12-05 · Grille desktop : marges de 80 à 108 px, conteneur de 1280 à 1224 px (colonnes de 80 px).
+- 2026-12-05 · Button : taille par défaut M, états Pressed et Focus (45 variantes), icône par défaut Placeholder.
+- 2026-12-06 · Header : navigation en slot natif, autant de liens que nécessaire.
+- 2026-12-06 · Composants corrigés après le test product designer : hauteur et largeur ajustées au contenu, textes qui passent à la ligne.
+- 2026-12-07 · Lib allégée : un en-tête par page composant ; les mises en situation sont dans VisuelsLib.
+- 2026-12-07 · `CLAUDE.md` réduit à un sommaire ; chaque règle n'est écrite qu'une fois, dans `Rules/`, avec sa raison.
 
 ### Retiré
-- Fondation Motion (reportée).
+- 2026-12-05 · Fondation Motion (reportée).
+
+[Non publié]: https://github.com/martinmolet/design-system/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/martinmolet/design-system/releases/tag/v0.1.0
