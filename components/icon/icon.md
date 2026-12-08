@@ -10,20 +10,21 @@ zeroheight:
   page: "https://zeroheight.com/5030118b7/p/351b60"
 tokens: [color/icon/default, color/icon/subtle, color/icon/brand, color/icon/on-action, icon/size-s, icon/size-m, icon/size-l]
 # Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
-ecarts: []
+ecarts:
+  - "Dans la Lib, des instances d'icônes sont colorées avec des tokens hors color/icon/* (color/text/inverse, color/text/on-accent, color/text/disabled, color/feedback/*, color/bg/highlight pour le remplissage de l'étoile). Rules/01 réserve color/icon/* aux icônes : tokens manquants à créer dans Figma (icon/inverse, icon/disabled, icon/feedback-*)."
 ---
 
 # Icon
 
-> Icônes **Lucide**, 24 px, trait lié à `color/icon/default`. Composants Figma nommés `Icône/<Nom>`.
+> Icônes **Lucide**, 24 px, vectorisées : le trait est converti en forme, remplie avec `color/icon/default`. Composants Figma nommés `Icône/<Nom>`.
 
 ## Aperçu
 <IconGrid />
 
 ## Anatomie
-1. **Tracé** Lucide, trait de 2 px, sur une grille de 24 px.
+1. **Tracé** : calque unique `Tracé`, issu du trait Lucide de 2 px sur une grille de 24 px, vectorisé. Il grandit avec l'icône : 1,33 px visuels en S, 2 px en M, 2,67 px en L, comme un SVG Lucide en code. `Icône/Étoile` garde en plus un calque `Remplissage` sous le tracé, pour l'étoile pleine des notes.
 2. **Taille** : `icon/size-s` (16 / 20 mobile) · `icon/size-m` (24) · `icon/size-l` (32).
-3. **Couleur** du trait : `color/icon/default` · `color/icon/subtle` · `color/icon/brand` · `color/icon/on-action`.
+3. **Couleur** du remplissage : `color/icon/default` · `color/icon/subtle` · `color/icon/brand` · `color/icon/on-action`.
 
 ## En situation
 À compléter.
@@ -34,6 +35,7 @@ ecarts: []
 ## À faire / À éviter
 - ✅ Choisir l'icône par échange d'instance dans le composant parent.
 - ❌ Recolorer une icône hors des tokens `color/icon/*`.
+- ❌ Ajouter un trait (stroke) à une icône : la couleur passe par le remplissage.
 - ❌ Laisser `Icône/Placeholder` (carré pointillé) dans un écran : c'est l'icône neutre par défaut des composants, à remplacer.
 
 ## Propriétés
@@ -44,7 +46,7 @@ Aucune propriété : chaque icône est un composant (`Icône/<Nom>`), choisi par
 
 ::: details Spécifications
 ### Nouvelle icône
-Issue de Lucide, 24 px, trait lié à `color/icon/default`.
+Issue de Lucide, 24 px. Vectoriser le trait (Contour du trait, puis Aplatir) en un calque `Tracé`, contraintes Mise à l'échelle, remplissage lié à `color/icon/default`. Une icône non vectorisée garde un trait de 2 px à toutes les tailles : trop gras en S, trop maigre en L.
 
 ### Catalogue (29)
 | Figma | Nom code | Node |

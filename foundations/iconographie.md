@@ -11,7 +11,7 @@ zeroheight:
 
 # Iconographie
 
-Bibliothèque **Lucide**, trait de 2 px, dessinée sur 24 px. Les composants Figma s'appellent `Icône/<Nom>` ; règles d'usage : [Icon](../components/icon/icon.md).
+Bibliothèque **Lucide**, trait de 2 px dessiné sur 24 px puis vectorisé : l'épaisseur grandit avec l'icône, comme en code. Les composants Figma s'appellent `Icône/<Nom>` ; règles d'usage : [Icon](../components/icon/icon.md).
 
 ## Tailles · `icon/size-*`
 <IconGrid sizes />

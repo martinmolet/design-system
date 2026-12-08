@@ -66,10 +66,10 @@ color/border/subtle|STROKE_COLOR|brand/100|color/ink/800
 color/border/strong|STROKE_COLOR|color/ink/900|color/ink/100
 color/border/brand|STROKE_COLOR|brand/600|brand/400
 color/border/focus|STROKE_COLOR|brand/500|brand/300
-color/icon/default|SHAPE_FILL,STROKE_COLOR|color/ink/900|color/ink/50
-color/icon/subtle|SHAPE_FILL,STROKE_COLOR|color/ink/500|color/ink/400
-color/icon/brand|SHAPE_FILL,STROKE_COLOR|brand/600|brand/300
-color/icon/on-action|SHAPE_FILL,STROKE_COLOR|color/ink/50|color/ink/950
+color/icon/default|SHAPE_FILL|color/ink/900|color/ink/50
+color/icon/subtle|SHAPE_FILL|color/ink/500|color/ink/400
+color/icon/brand|SHAPE_FILL|brand/600|brand/300
+color/icon/on-action|SHAPE_FILL|color/ink/50|color/ink/950
 color/feedback/success|SHAPE_FILL,TEXT_FILL,STROKE_COLOR|color/mint/700|color/mint/300
 color/feedback/success-bg|FRAME_FILL,SHAPE_FILL|color/mint/100|color/mint/900
 color/feedback/warning|SHAPE_FILL,TEXT_FILL,STROKE_COLOR|color/yellow/700|color/yellow/300

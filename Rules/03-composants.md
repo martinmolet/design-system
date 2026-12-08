@@ -6,5 +6,5 @@
 - Les propriétés et variantes reprennent celles du composant Figma, à l'identique, pour que design et code parlent la même langue.
 - Les dimensions (hauteur, padding, gap, rayon) sont liées aux tokens `Responsive` : un composant ne se redessine pas pour le mobile.
 - `Button` : un seul `Primary` par écran, pour que l'action principale reste évidente.
-- Icônes : uniquement celles de la page Figma « Icônes » (Lucide, 24 px).
+- Icônes : uniquement celles de la page Figma « Icônes » (Lucide, 24 px). Elles sont vectorisées pour que le trait grandisse avec l'icône ; leur couleur se règle sur le remplissage du calque `Tracé`, jamais sur un trait.
 - Statuts : `draft` → `beta` → `stable` → `deprecated`. Ne pas utiliser un composant `deprecated`.

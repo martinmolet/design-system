@@ -500,8 +500,7 @@
             "collection": "Sémantique",
             "mode": "Clair",
             "scopes": [
-              "SHAPE_FILL",
-              "STROKE_COLOR"
+              "SHAPE_FILL"
             ],
             "codeSyntax": "var(--color-icon-default)"
           }
@@ -516,8 +515,7 @@
             "collection": "Sémantique",
             "mode": "Clair",
             "scopes": [
-              "SHAPE_FILL",
-              "STROKE_COLOR"
+              "SHAPE_FILL"
             ],
             "codeSyntax": "var(--color-icon-subtle)"
           }
@@ -532,8 +530,7 @@
             "collection": "Sémantique",
             "mode": "Clair",
             "scopes": [
-              "SHAPE_FILL",
-              "STROKE_COLOR"
+              "SHAPE_FILL"
             ],
             "codeSyntax": "var(--color-icon-brand)"
           }
@@ -548,8 +545,7 @@
             "collection": "Sémantique",
             "mode": "Clair",
             "scopes": [
-              "SHAPE_FILL",
-              "STROKE_COLOR"
+              "SHAPE_FILL"
             ],
             "codeSyntax": "var(--color-icon-on-action)"
           }
