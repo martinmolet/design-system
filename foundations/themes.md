@@ -25,6 +25,8 @@ Toutes les couleurs appliquées aux calques viennent de **`Thème`** (`color/bg/
 ## Construction
 `Primitives` → `Light & Dark Mode` → `Thème`.
 
+<CollectionsDiagram />
+
 | Collection | Contenu | Visible dans les sélecteurs |
 |---|---|---|
 | `Primitives` | Palettes brutes (`color/violet/*`, `color/mint/*`…) et valeurs numériques | Non (masquée, sans scope) |

@@ -8,11 +8,12 @@ import TypeScale from './components/TypeScale.vue'
 import Elevation from './components/Elevation.vue'
 import GridPreview from './components/GridPreview.vue'
 import IconGrid from './components/IconGrid.vue'
+import CollectionsDiagram from './components/CollectionsDiagram.vue'
 
 export default {
   extends: DefaultTheme,
   enhanceApp({ app }) {
     // Visuels des Fondations, calculés depuis tokens/ (source : Figma).
-    for (const [n, c] of Object.entries({ ColorTokens, Palette, ResponsiveTokens, TypeScale, Elevation, GridPreview, IconGrid })) app.component(n, c)
+    for (const [n, c] of Object.entries({ ColorTokens, Palette, ResponsiveTokens, TypeScale, Elevation, GridPreview, IconGrid, CollectionsDiagram })) app.component(n, c)
   },
 } satisfies Theme

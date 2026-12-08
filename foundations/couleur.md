@@ -13,6 +13,16 @@ zeroheight:
 
 Toutes les couleurs viennent des variables Figma. Les visuels de cette page sont calculés depuis `tokens/` : ils changent dès que Figma change et que les tokens sont régénérés.
 
+## Comment les collections s'enchaînent
+Trois collections, chacune avec un rôle. Exemple avec la couleur du bouton principal :
+
+<CollectionsDiagram />
+
+1. **Primitives** : les valeurs brutes (`color/violet/600`…). Personne ne les applique.
+2. **Light & Dark Mode** : chaque couleur d'usage existe en deux lignes, une par univers (`…/client`, `…/pet-sitter`). Chaque ligne a deux valeurs, une primitive pour **Light** et une pour **Dark**.
+3. **Thème** : un seul nom par couleur (`color/action/primary`). Le mode **Client** pointe vers la ligne client, le mode **Pet sitter** vers la ligne pet-sitter. C'est la seule collection qu'on applique aux calques.
+4. **Sur le calque** : les deux modes réglés sur l'écran (Thème et Light & Dark Mode) choisissent l'une des quatre valeurs.
+
 ## Primitives
 Palettes brutes de la collection `Primitives`. **Elles ne s'utilisent jamais directement** dans un composant.
 

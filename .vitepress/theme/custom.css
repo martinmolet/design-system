@@ -85,3 +85,29 @@
 .vp-doc .ds-colors td:first-child { min-width: 150px; }
 .vp-doc .ds-colors td:first-child code { word-break: break-all; }
 .vp-doc .ds-colors th, .vp-doc .ds-colors td { padding: 6px 8px; }
+
+/* Schéma des collections de couleur (CollectionsDiagram) */
+.ds-flow { display: flex; flex-direction: column; gap: 4px; margin: 20px 0; }
+.ds-flow-step { display: grid; grid-template-columns: 170px 1fr; gap: 16px; align-items: center; border: 1px solid var(--vp-c-divider); border-radius: 12px; padding: 14px 16px; }
+.ds-flow-main { border: 2px solid var(--vp-c-brand-1); background: var(--vp-c-brand-soft); }
+.ds-flow-step header { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.ds-flow-head { font-weight: 600; font-size: 15px; }
+.vp-doc .ds-flow-note { font-size: 12px; line-height: 1.45; color: var(--vp-c-text-2); margin: 0 !important; }
+.ds-flow-prims { display: flex; flex-wrap: wrap; gap: 6px; }
+.ds-flow-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); gap: 6px 8px; align-items: center; }
+.ds-flow-colhead { font-size: 11px; font-weight: 600; color: var(--vp-c-text-2); text-transform: uppercase; letter-spacing: .04em; }
+.ds-flow-name { font-family: var(--vp-font-family-mono); font-size: 12px; word-break: break-word; }
+.ds-flow-pill { display: inline-flex; align-items: center; gap: 6px; font-family: var(--vp-font-family-mono); font-size: 12px; padding: 4px 8px; border-radius: 999px; background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider); white-space: nowrap; }
+.ds-flow-dot { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+.ds-flow-arrow { text-align: center; font-size: 18px; line-height: 1; color: var(--vp-c-text-3); }
+.ds-flow-result { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.ds-flow-swatch { border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 600; display: flex; flex-direction: column; line-height: 1.35; }
+.ds-flow-hex { font-family: var(--vp-font-family-mono); font-weight: 400; font-size: 11px; opacity: .85; }
+.ds-chip-on { background: var(--vp-c-brand-1); color: #fff; }
+@media (max-width: 640px) {
+  .ds-flow-step { grid-template-columns: 1fr; }
+  .ds-flow-result { grid-template-columns: 1fr 1fr; }
+  .ds-flow-grid { grid-template-columns: 1fr 1fr; }
+  .ds-flow-grid .ds-flow-name { grid-column: 1 / -1; }
+  .ds-flow-grid .ds-flow-colhead:first-child { display: none; }
+}
