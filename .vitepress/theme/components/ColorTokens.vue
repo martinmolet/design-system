@@ -1,16 +1,16 @@
 <script setup lang="ts">
 // Tableau des tokens de couleur sémantiques, une colonne par combinaison de modes (comme le panneau Variables de Figma).
 import { computed } from 'vue'
-import { sets, list, colorModes, semanticColor, onColor } from '../tokens'
+import { sets, list, colorModes, themeColor, onColor } from '../tokens'
 const props = defineProps<{ group: string }>()
 const scopeLabel: Record<string, string> = { FRAME_FILL: 'Fond', SHAPE_FILL: 'Forme', TEXT_FILL: 'Texte', STROKE_COLOR: 'Contour', ALL_FILLS: 'Remplissage' }
 const rows = computed(() =>
-  list(sets.semantique.Clair, props.group).map((t) => ({
+  list(sets.theme.Client, props.group).map((t) => ({
     name: t.path,
     css: t.css,
     scopes: [...new Set(t.scopes.map((s) => scopeLabel[s] ?? s))],
     cells: colorModes.map((m) => {
-      const r = semanticColor(t.key, m.sem, m.esp)
+      const r = themeColor(t.key, m.ld, m.theme)
       return { hex: String(r.value).toLowerCase(), alias: (r.chain.at(-1) ?? '').replace(/^color\//, '') }
     }),
   })),

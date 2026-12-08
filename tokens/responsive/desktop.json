@@ -1085,5 +1085,54 @@
         }
       }
     }
+  },
+  "anneau": {
+    "size": {
+      "$value": "160px",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:113:167",
+          "collection": "Responsive",
+          "mode": "Desktop",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--anneau-size)"
+        }
+      }
+    }
+  },
+  "progression": {
+    "height": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:113:168",
+          "collection": "Responsive",
+          "mode": "Desktop",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--progression-height)"
+        }
+      }
+    },
+    "gauge-size": {
+      "$value": "200px",
+      "$type": "dimension",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:113:169",
+          "collection": "Responsive",
+          "mode": "Desktop",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "codeSyntax": "var(--progression-gauge-size)"
+        }
+      }
+    }
   }
 }

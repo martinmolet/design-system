@@ -25,7 +25,7 @@ features:
     details: 24 composants liés aux tokens, avec slots natifs et valeurs neutres à remplacer.
     link: /components/
   - title: Un écran, 8 contextes
-    details: Clair ou Sombre, Client ou Pet sitter, Desktop ou Mobile. Tout change par les modes, rien ne se redessine.
+    details: Light ou Dark, Client ou Pet sitter, Desktop ou Mobile. Tout change par les modes, rien ne se redessine.
     link: /foundations/themes
   - title: Lisible par l'IA
     details: Les mêmes fiches servent aux humains et aux agents IA, avec des règles strictes et testées.

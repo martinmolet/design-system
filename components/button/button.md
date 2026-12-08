@@ -46,8 +46,8 @@ related: [Icon]
 ecarts:
   - "Taille S sous la cible tactile. `control/height-s` vaut 36 px desktop / 40 px mobile, alors que Rules/04 exige `control/touch-target` (40 / 44). À trancher : agrandir la zone cliquable (padding invisible) ou relever `control/height-s`."
   - "Icône Disabled hors scope. Les icônes des variantes Disabled utilisent `color/text/disabled`, car aucun `color/icon/disabled` n'existe. Rules/01 réserve `color/icon/*` aux icônes : token à créer dans Figma."
-  - "Ghost Hover / Pressed en Clair · Client. `color/text/brand` sur `color/bg/subtle` (4,0:1) et sur `color/bg/subtle-pressed` (3,3:1) passe sous 4,5:1."
-  - "Ghost Pressed invisible en Sombre · Pet sitter. `color/bg/subtle-pressed` = `color/bg/subtle` (#052A20) : aucun retour visuel entre Hover et Pressed. Historique : le 2026-12-04, taille par défaut M ; états Pressed et Focus ajoutés ; icône par défaut `Plus` remplacée par `Placeholder` ; liaison de la propriété `Label` et des propriétés d'icône rétablie sur les 18 variantes Pressed et Focus (les surcharges n'y étaient pas transmises)."
+  - "Ghost Hover / Pressed en Light · Client. `color/text/brand` sur `color/bg/subtle` (4,0:1) et sur `color/bg/subtle-pressed` (3,3:1) passe sous 4,5:1."
+  - "Ghost Pressed invisible en Dark · Pet sitter. `color/bg/subtle-pressed` = `color/bg/subtle` (#052A20) : aucun retour visuel entre Hover et Pressed. Historique : le 2026-12-04, taille par défaut M ; états Pressed et Focus ajoutés ; icône par défaut `Plus` remplacée par `Placeholder` ; liaison de la propriété `Label` et des propriétés d'icône rétablie sur les 18 variantes Pressed et Focus (les surcharges n'y étaient pas transmises)."
 ---
 
 
@@ -58,7 +58,7 @@ ecarts:
 ## Aperçu
 ![Button](/figma/button.png)
 
-Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit automatiquement les modes **Desktop / Mobile**, **Clair / Sombre** et **Client / Pet sitter**, sans rien redessiner.
+Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit automatiquement les modes **Desktop / Mobile**, **Light / Dark** et **Client / Pet sitter**, sans rien redessiner.
 
 ## Anatomie
 ![Anatomie annotée : Button](/figma/button-anatomie.png)
@@ -135,7 +135,7 @@ Actions d’une carte de demande côté Pet sitter.
 ### Valeurs résolues
 Lues dans `tokens/` (générés depuis Figma le 2026-12-04). Pour information seulement : le code utilise toujours les tokens, jamais ces valeurs.
 
-| Token | Clair · Client | Clair · Pet sitter | Sombre · Client | Sombre · Pet sitter |
+| Token | Light · Client | Light · Pet sitter | Dark · Client | Dark · Pet sitter |
 |---|---|---|---|---|
 | `color/action/primary` | #6C4CF5 | #0D7556 | #9A80F8 | #2BD9A0 |
 | `color/action/primary-hover` | #5A3BE0 | #0E5C45 | #B8A4FA | #72E8BE |
@@ -154,7 +154,7 @@ Lues dans `tokens/` (générés depuis Figma le 2026-12-04). Pour information se
 ### Contrastes (WCAG 2.2)
 Seuils : 4,5:1 pour le texte (taille normale), 3:1 pour les contours et l'anneau de focus. Fond de page = `color/bg/canvas`.
 
-| Paire | Clair · Client | Clair · Pet sitter | Sombre · Client | Sombre · Pet sitter |
+| Paire | Light · Client | Light · Pet sitter | Dark · Client | Dark · Pet sitter |
 |---|---|---|---|---|
 | Primary · texte / fond | 5,0 ✅ | 5,4 ✅ | 6,0 ✅ | 10,2 ✅ |
 | Primary Hover | 6,4 ✅ | 7,6 ✅ | 8,6 ✅ | 12,4 ✅ |
@@ -180,7 +180,7 @@ Les états Disabled (≈ 2:1) sont exemptés par WCAG (composant inactif).
 4. Taille par défaut `M`. `S` uniquement dans une zone dense et jamais comme seule action tactile sur mobile (cible trop petite). `L` pour l'action finale d'un parcours.
 5. Ne jamais surcharger une couleur, un rayon ou un padding : changer de `Type` ou de `Size`.
 6. En code, ne pas créer de variante `disabled` visuelle : utiliser l'attribut `disabled`.
-7. Ne pas utiliser `Ghost` sur un fond `color/bg/subtle` en Clair · Client (contraste insuffisant).
+7. Ne pas utiliser `Ghost` sur un fond `color/bg/subtle` en Light · Client (contraste insuffisant).
 
 ### Exemple
 ```tsx

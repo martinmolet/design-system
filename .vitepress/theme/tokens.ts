@@ -1,10 +1,10 @@
 // Lecture des tokens du dépôt (tokens/*.json, générés depuis Figma) pour les pages Fondations.
 // Rien n'est saisi à la main ici : tout vient des fichiers exportés par scripts/build_tokens_from_figma.py.
 import primitives from '../../tokens/primitives/primitives.json'
-import client from '../../tokens/espace/client.json'
-import petSitter from '../../tokens/espace/pet-sitter.json'
-import clair from '../../tokens/semantique/clair.json'
-import sombre from '../../tokens/semantique/sombre.json'
+import light from '../../tokens/light-dark/light.json'
+import dark from '../../tokens/light-dark/dark.json'
+import client from '../../tokens/theme/client.json'
+import petSitter from '../../tokens/theme/pet-sitter.json'
 import desktop from '../../tokens/responsive/desktop.json'
 import mobile from '../../tokens/responsive/mobile.json'
 import typography from '../../tokens/styles/typography.json'
@@ -27,8 +27,8 @@ function flatten(obj: any, prefix: string[] = [], out: Record<string, Token> = {
 const P = flatten(primitives)
 export const sets = {
   primitives: P,
-  espace: { Client: flatten(client), 'Pet sitter': flatten(petSitter) },
-  semantique: { Clair: flatten(clair), Sombre: flatten(sombre) },
+  lightDark: { Light: flatten(light), Dark: flatten(dark) },
+  theme: { Client: flatten(client), 'Pet sitter': flatten(petSitter) },
   responsive: { Desktop: flatten(desktop), Mobile: flatten(mobile) },
 }
 export const typo = flatten(typography)
@@ -52,10 +52,10 @@ export function resolve(value: any, layers: Record<string, Token>[]): { value: a
 }
 
 export const colorModes = [
-  { label: 'Clair · Client', sem: 'Clair', esp: 'Client' },
-  { label: 'Clair · Pet sitter', sem: 'Clair', esp: 'Pet sitter' },
-  { label: 'Sombre · Client', sem: 'Sombre', esp: 'Client' },
-  { label: 'Sombre · Pet sitter', sem: 'Sombre', esp: 'Pet sitter' },
+  { label: 'Light · Client', ld: 'Light', theme: 'Client' },
+  { label: 'Light · Pet sitter', ld: 'Light', theme: 'Pet sitter' },
+  { label: 'Dark · Client', ld: 'Dark', theme: 'Client' },
+  { label: 'Dark · Pet sitter', ld: 'Dark', theme: 'Pet sitter' },
 ] as const
 
 // Tokens d'un préfixe (ex. 'color.bg', 'space') dans une collection, dans l'ordre du fichier.
@@ -63,9 +63,10 @@ export function list(set: Record<string, Token>, prefix: string) {
   return Object.entries(set).filter(([k]) => k === prefix || k.startsWith(prefix + '.')).map(([k, t]) => ({ key: k, ...t }))
 }
 
-export function semanticColor(key: string, sem: 'Clair' | 'Sombre', esp: 'Client' | 'Pet sitter') {
-  const t = sets.semantique[sem][key]
-  return resolve(t.value, [P, sets.espace[esp], sets.semantique[sem]])
+// Couleur d'un token Thème : Thème → Light & Dark Mode → Primitives.
+export function themeColor(key: string, ld: 'Light' | 'Dark', theme: 'Client' | 'Pet sitter') {
+  const t = sets.theme[theme][key]
+  return resolve(t.value, [P, sets.lightDark[ld], sets.theme[theme]])
 }
 
 export function responsive(key: string, mode: 'Desktop' | 'Mobile') {

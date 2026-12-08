@@ -35,9 +35,9 @@ Lis le design system Truffe avant de commencer : https://github.com/martinmolet/
 
 Construis cet écran dans ce fichier Figma : <lien de la page>
 - Écran : <nom, ex. « Recherche de pet sitters »>
-- Espace : <Client | Pet sitter>
+- Thème : <Client | Pet sitter>
 - Support : <Desktop | Mobile>
-- Apparence : <Clair | Sombre>
+- Apparence : <Light | Dark>
 - Contenu : <ce que l'écran montre, avec des données réalistes>
 
 Utilise uniquement la Lib, sans la modifier. Si un composant manque, dis-le-moi
@@ -48,7 +48,7 @@ et montre-moi une capture.
 ## 3. Ce que fait le LLM
 Si tout se passe bien, le LLM :
 1. pose une instance de `Template/Page` sur la page, renommée avec le nom de l'écran, **sans frame autour** ;
-2. règle les modes sur cette instance (Responsive, Sémantique, Espace) ;
+2. règle les modes sur cette instance (Responsive, Light & Dark Mode, Thème) ;
 3. remplit le slot « Contenu » avec des composants du DS, en auto-layout, avec des tokens ;
 4. remplace toutes les valeurs neutres (« Label », « Titre », icône pointillée) ;
 5. construit l'écran pour qu'il passe dans l'autre format par un simple changement de mode, **sans livrer l'autre format** ;

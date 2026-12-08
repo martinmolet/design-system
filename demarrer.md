@@ -4,7 +4,7 @@ Ce guide s'adresse aux product designers qui construisent l'écran eux-mêmes da
 
 ## 1. Partir du template
 1. Posez une instance de [Template/Page](/patterns/page/page) directement sur le canevas et renommez-la avec le nom de l'écran. Pas besoin de frame autour : l'instance est l'écran.
-2. Choisissez ses **modes** dans le panneau de droite : Responsive (Desktop ou Mobile), Sémantique (Clair ou Sombre), Espace (Client ou Pet sitter).
+2. Choisissez ses **modes** dans le panneau de droite : Responsive (Desktop ou Mobile), Light & Dark Mode (Light ou Dark), Thème (Client ou Pet sitter).
 3. Réglez le Header et le Footer depuis le panneau du template (propriétés exposées).
 4. Construisez votre contenu **dans le slot « Contenu »**, avec des composants du DS.
 

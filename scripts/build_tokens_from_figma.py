@@ -33,8 +33,8 @@ PRIMITIVE_FLOATS = [
 ]
 PRIMITIVE_FONTS = [("rubik", "Rubik"), ("nunito-sans", "Nunito Sans"), ("ibm-plex-mono", "IBM Plex Mono")]
 
-# ---------------------------------------------------------------- Sémantique (Clair | Sombre)
-# nom : scopes : alias clair : alias sombre
+# ---------------------------------------------------------------- Couleurs d'usage (Light | Dark)
+# nom : scopes (dans Thème) : alias light : alias dark. brand/* et accent/* sont résolus par univers (table ESPACE).
 SEMANTIC = """
 color/bg/canvas|FRAME_FILL,SHAPE_FILL|brand/50|color/ink/950
 color/bg/surface|FRAME_FILL,SHAPE_FILL|color/ink/25|color/ink/900
@@ -161,9 +161,13 @@ avatar/size-l|WIDTH_HEIGHT|size/64|size/64|VariableID:54:4
 switch/track-width|WIDTH_HEIGHT|size/44|size/44|VariableID:54:5
 switch/track-height|WIDTH_HEIGHT|size/24|size/24|VariableID:54:6
 switch/thumb|WIDTH_HEIGHT|size/20|size/20|VariableID:54:7
+anneau/size|WIDTH_HEIGHT|160|160|VariableID:113:167
+progression/height|WIDTH_HEIGHT|8|8|VariableID:113:168
+progression/gauge-size|WIDTH_HEIGHT|200|200|VariableID:113:169
 """
 
 # ---------------------------------------------------------------- Espace (Client | Pet sitter)
+# brand/accent par univers : client | pet-sitter (résolus dans Light & Dark Mode ; il n'y a plus de collection Espace)
 ESPACE = """
 brand/50|color/violet/50|color/mint/50
 brand/100|color/violet/100|color/mint/100
@@ -231,7 +235,7 @@ class Collection:
         self.prefix, self.next = first_var_id
         self.docs = {m: {} for m in modes}
 
-    def add(self, name, typ, values, scopes=(), vid=None):
+    def add(self, name, typ, values, scopes=(), vid=None, code=True):
         if vid is None:  # ID séquentiel ; sinon ID explicite (variable ajoutée plus tard)
             vid = f"VariableID:{self.prefix}:{self.next}"
             self.next += 1
@@ -241,7 +245,7 @@ class Collection:
                 "$type": typ,
                 "$extensions": {"com.figma": {
                     "variableId": vid, "collection": self.name, "mode": mode,
-                    "scopes": list(scopes), "codeSyntax": css_var(name)}},
+                    "scopes": list(scopes), **({"codeSyntax": css_var(name)} if code else {})}},
             })
 
 
@@ -289,13 +293,29 @@ def build():
     assert prim.next == 128, prim.next  # dernier ID primitif = 3:127
     out["primitives/primitives.json"] = prim.docs["Valeur"]
 
-    sem = Collection("Sémantique", "VariableCollectionId:3:128", (3, 129), ["Clair", "Sombre"])
-    for line in SEMANTIC.strip().splitlines():
+    # Light & Dark Mode : une ligne par univers (client, puis pet-sitter juste dessous), alias vers les primitives.
+    # Aucun scope : ces tokens ne s'appliquent pas aux calques, ils alimentent la collection Thème.
+    brand = {}
+    for line in ESPACE.strip().splitlines():
+        name, client, sitter = line.split("|")
+        brand[name] = {"client": client, "pet-sitter": sitter}
+    prim_of = lambda alias, uni: brand[alias][uni] if alias in brand else alias
+
+    ld = Collection("Light & Dark Mode", "VariableCollectionId:3:128", (3, 129), ["Light", "Dark"])
+    theme = Collection("Thème", "VariableCollectionId:4:2", (4, 3), ["Client", "Pet sitter"])
+    for i, line in enumerate(SEMANTIC.strip().splitlines()):
         name, scopes, light, dark, *vid = line.split("|")
-        sem.add(name, "color", [ref(light), ref(dark)], scopes.split(","), vid[0] if vid else None)
-    assert sem.next == 171, sem.next
-    out["semantique/clair.json"] = sem.docs["Clair"]
-    out["semantique/sombre.json"] = sem.docs["Sombre"]
+        ld.add(f"{name}/client", "color", [ref(prim_of(light, "client")), ref(prim_of(dark, "client"))],
+               (), vid[0] if vid else None, code=False)
+        ld.add(f"{name}/pet-sitter", "color", [ref(prim_of(light, "pet-sitter")), ref(prim_of(dark, "pet-sitter"))],
+               (), f"VariableID:115:{167 + 2 * i}", code=False)
+        theme.add(name, "color", [ref(f"{name}/client"), ref(f"{name}/pet-sitter")],
+                  scopes.split(","), f"VariableID:115:{168 + 2 * i}")
+    assert ld.next == 171, ld.next
+    out["light-dark/light.json"] = ld.docs["Light"]
+    out["light-dark/dark.json"] = ld.docs["Dark"]
+    out["theme/client.json"] = theme.docs["Client"]
+    out["theme/pet-sitter.json"] = theme.docs["Pet sitter"]
 
     resp = Collection("Responsive", "VariableCollectionId:3:171", (3, 172), ["Desktop", "Mobile"])
     for line in RESPONSIVE.strip().splitlines():
@@ -305,14 +325,6 @@ def build():
     assert resp.next == 225, resp.next
     out["responsive/desktop.json"] = resp.docs["Desktop"]
     out["responsive/mobile.json"] = resp.docs["Mobile"]
-
-    esp = Collection("Espace", "VariableCollectionId:4:2", (4, 3), ["Client", "Pet sitter"])
-    for line in ESPACE.strip().splitlines():
-        name, client, sitter = line.split("|")
-        esp.add(name, "color", [ref(client), ref(sitter)])
-    assert esp.next == 18, esp.next
-    out["espace/client.json"] = esp.docs["Client"]
-    out["espace/pet-sitter.json"] = esp.docs["Pet sitter"]
 
     typo = {}
     for name, fam, size, lh, weight, ls, key in TEXT_STYLES:
@@ -352,15 +364,18 @@ def build():
 
     manifest = {
         "$description": "Correspondance collections/modes Figma → fichiers de tokens. "
-                        "Pour un thème donné, charger : primitives + 1 mode Espace + 1 mode Sémantique + 1 mode Responsive + styles.",
-        "source": {"figmaFileKey": "BmWPsJmZW8QbQfTTrdgGy2", "snapshot": "2026-12-04"},
-        "resolutionOrder": ["Primitives", "Espace", "Sémantique", "Responsive", "Styles"],
+                        "Les composants n'utilisent que Thème (couleurs) et Responsive (dimensions). "
+                        "Pour un écran : primitives + 1 mode Light & Dark Mode + 1 mode Thème + 1 mode Responsive + styles. "
+                        "Light & Dark Mode et Thème sont deux jeux distincts : ne pas les fusionner dans un même arbre.",
+        "source": {"figmaFileKey": "BmWPsJmZW8QbQfTTrdgGy2", "snapshot": "2026-12-08"},
+        "resolutionOrder": ["Primitives", "Light & Dark Mode", "Thème", "Responsive", "Styles"],
         "collections": [
-            {"name": "Primitives", "figmaId": prim.cid, "modes": {"Valeur": "primitives/primitives.json"}},
-            {"name": "Espace", "figmaId": esp.cid, "role": "Thème de marque par espace utilisateur",
-             "modes": {"Client": "espace/client.json", "Pet sitter": "espace/pet-sitter.json"}},
-            {"name": "Sémantique", "figmaId": sem.cid, "role": "Couleurs d'usage, clair/sombre",
-             "modes": {"Clair": "semantique/clair.json", "Sombre": "semantique/sombre.json"}},
+            {"name": "Primitives", "figmaId": prim.cid, "role": "Valeurs brutes, masquées",
+             "modes": {"Valeur": "primitives/primitives.json"}},
+            {"name": "Light & Dark Mode", "figmaId": ld.cid, "role": "Couleurs d'usage par univers, clair/sombre ; sans scope",
+             "modes": {"Light": "light-dark/light.json", "Dark": "light-dark/dark.json"}},
+            {"name": "Thème", "figmaId": theme.cid, "role": "Seule collection de couleurs appliquée aux calques ; un mode par univers",
+             "modes": {"Client": "theme/client.json", "Pet sitter": "theme/pet-sitter.json"}},
             {"name": "Responsive", "figmaId": resp.cid, "role": "Espacements, tailles, typo selon le support",
              "modes": {"Desktop": "responsive/desktop.json", "Mobile": "responsive/mobile.json"}},
             {"name": "Styles", "files": ["styles/typography.json", "styles/effects.json", "styles/grids.json"]},

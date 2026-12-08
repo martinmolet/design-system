@@ -1,13 +1,13 @@
 {
-  "$description": "Correspondance collections/modes Figma → fichiers de tokens. Pour un thème donné, charger : primitives + 1 mode Espace + 1 mode Sémantique + 1 mode Responsive + styles.",
+  "$description": "Correspondance collections/modes Figma → fichiers de tokens. Les composants n'utilisent que Thème (couleurs) et Responsive (dimensions). Pour un écran : primitives + 1 mode Light & Dark Mode + 1 mode Thème + 1 mode Responsive + styles. Light & Dark Mode et Thème sont deux jeux distincts : ne pas les fusionner dans un même arbre.",
   "source": {
     "figmaFileKey": "BmWPsJmZW8QbQfTTrdgGy2",
-    "snapshot": "2026-12-04"
+    "snapshot": "2026-12-08"
   },
   "resolutionOrder": [
     "Primitives",
-    "Espace",
-    "Sémantique",
+    "Light & Dark Mode",
+    "Thème",
     "Responsive",
     "Styles"
   ],
@@ -15,26 +15,27 @@
     {
       "name": "Primitives",
       "figmaId": "VariableCollectionId:3:2",
+      "role": "Valeurs brutes, masquées",
       "modes": {
         "Valeur": "primitives/primitives.json"
       }
     },
     {
-      "name": "Espace",
-      "figmaId": "VariableCollectionId:4:2",
-      "role": "Thème de marque par espace utilisateur",
+      "name": "Light & Dark Mode",
+      "figmaId": "VariableCollectionId:3:128",
+      "role": "Couleurs d'usage par univers, clair/sombre ; sans scope",
       "modes": {
-        "Client": "espace/client.json",
-        "Pet sitter": "espace/pet-sitter.json"
+        "Light": "light-dark/light.json",
+        "Dark": "light-dark/dark.json"
       }
     },
     {
-      "name": "Sémantique",
-      "figmaId": "VariableCollectionId:3:128",
-      "role": "Couleurs d'usage, clair/sombre",
+      "name": "Thème",
+      "figmaId": "VariableCollectionId:4:2",
+      "role": "Seule collection de couleurs appliquée aux calques ; un mode par univers",
       "modes": {
-        "Clair": "semantique/clair.json",
-        "Sombre": "semantique/sombre.json"
+        "Client": "theme/client.json",
+        "Pet sitter": "theme/pet-sitter.json"
       }
     },
     {

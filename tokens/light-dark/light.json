@@ -1,0 +1,1292 @@
+{
+  "color": {
+    "bg": {
+      "canvas": {
+        "client": {
+          "$value": "{color.violet.50}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:129",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.50}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:167",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "surface": {
+        "client": {
+          "$value": "{color.ink.25}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:130",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.25}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:169",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "surface-raised": {
+        "client": {
+          "$value": "{color.ink.0}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:131",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.0}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:171",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "subtle": {
+        "client": {
+          "$value": "{color.violet.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:132",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:173",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "inverse": {
+        "client": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:133",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:175",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "brand": {
+        "client": {
+          "$value": "{color.violet.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:134",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:177",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "accent": {
+        "client": {
+          "$value": "{color.mint.400}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:135",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.yellow.300}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:179",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "highlight": {
+        "client": {
+          "$value": "{color.yellow.300}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:136",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.yellow.300}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:181",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "subtle-pressed": {
+        "client": {
+          "$value": "{color.violet.200}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:26:8",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.200}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:251",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      }
+    },
+    "text": {
+      "default": {
+        "client": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:137",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:183",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "subtle": {
+        "client": {
+          "$value": "{color.ink.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:138",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:185",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "muted": {
+        "client": {
+          "$value": "{color.ink.500}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:139",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.500}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:187",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "inverse": {
+        "client": {
+          "$value": "{color.ink.50}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:140",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.50}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:189",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "brand": {
+        "client": {
+          "$value": "{color.violet.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:141",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:191",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "on-action": {
+        "client": {
+          "$value": "{color.ink.50}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:142",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.50}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:193",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "on-accent": {
+        "client": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:143",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:195",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "disabled": {
+        "client": {
+          "$value": "{color.ink.400}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:144",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.400}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:197",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "link": {
+        "client": {
+          "$value": "{color.violet.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:145",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:199",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      }
+    },
+    "action": {
+      "primary": {
+        "client": {
+          "$value": "{color.violet.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:146",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:201",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "primary-hover": {
+        "client": {
+          "$value": "{color.violet.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:147",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.800}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:203",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "primary-pressed": {
+        "client": {
+          "$value": "{color.violet.800}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:148",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:205",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "secondary": {
+        "client": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:149",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:207",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "secondary-hover": {
+        "client": {
+          "$value": "{color.ink.800}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:150",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.800}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:209",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "accent": {
+        "client": {
+          "$value": "{color.mint.400}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:151",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.yellow.300}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:211",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "accent-hover": {
+        "client": {
+          "$value": "{color.mint.500}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:152",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.yellow.400}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:213",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "disabled": {
+        "client": {
+          "$value": "{color.ink.200}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:153",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.200}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:215",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "client": {
+          "$value": "{color.ink.200}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:154",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.200}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:217",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "subtle": {
+        "client": {
+          "$value": "{color.violet.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:155",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:219",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "strong": {
+        "client": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:156",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:221",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "brand": {
+        "client": {
+          "$value": "{color.violet.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:157",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:223",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "focus": {
+        "client": {
+          "$value": "{color.violet.500}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:158",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:225",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      }
+    },
+    "icon": {
+      "default": {
+        "client": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:159",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.900}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:227",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "subtle": {
+        "client": {
+          "$value": "{color.ink.500}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:160",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.500}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:229",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "brand": {
+        "client": {
+          "$value": "{color.violet.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:161",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:231",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "on-action": {
+        "client": {
+          "$value": "{color.ink.50}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:162",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.50}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:233",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      }
+    },
+    "feedback": {
+      "success": {
+        "client": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:163",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:235",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "success-bg": {
+        "client": {
+          "$value": "{color.mint.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:164",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:237",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "warning": {
+        "client": {
+          "$value": "{color.yellow.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:165",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.yellow.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:239",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "warning-bg": {
+        "client": {
+          "$value": "{color.yellow.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:166",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.yellow.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:241",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "error": {
+        "client": {
+          "$value": "{color.red.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:167",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.red.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:243",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "error-bg": {
+        "client": {
+          "$value": "{color.red.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:168",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.red.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:245",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "info": {
+        "client": {
+          "$value": "{color.violet.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:169",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:247",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "info-bg": {
+        "client": {
+          "$value": "{color.violet.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:3:170",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:249",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      }
+    },
+    "data": {
+      "series-1": {
+        "client": {
+          "$value": "{color.violet.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:108:2",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.700}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:253",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "series-1-subtle": {
+        "client": {
+          "$value": "{color.violet.300}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:108:3",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.mint.300}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:255",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "series-2": {
+        "client": {
+          "$value": "{color.yellow.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:108:4",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.yellow.600}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:257",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "series-3": {
+        "client": {
+          "$value": "{color.ink.800}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:108:5",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.800}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:259",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "track": {
+        "client": {
+          "$value": "{color.ink.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:108:6",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.100}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:261",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      },
+      "grid": {
+        "client": {
+          "$value": "{color.ink.200}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:108:7",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        },
+        "pet-sitter": {
+          "$value": "{color.ink.200}",
+          "$type": "color",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:115:263",
+              "collection": "Light & Dark Mode",
+              "mode": "Light",
+              "scopes": []
+            }
+          }
+        }
+      }
+    }
+  }
+}

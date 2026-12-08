@@ -46,7 +46,7 @@ related: [Icon, _Header/Lien]
 ecarts:
   - "Pas d'état Hover ni Focus sur `_Header/Lien` (absents des maquettes). À ajouter pour respecter Rules/04 (focus visible)."
   - "Padding vertical : `space/m` (16 / 12). Les maquettes mobiles utilisaient 8 px ; la barre mobile est donc un peu plus haute."
-  - "Badge Pro manuel : il dépend de l'espace (Pet sitter) mais reste une propriété. Il pourrait être automatisé par une variable booléenne dans la collection Espace, ce qui demande d'assouplir Rules/01 (seules Sémantique et Responsive sont autorisées)."
+  - "Badge Pro manuel : il dépend de l'espace (Pet sitter) mais reste une propriété. Il pourrait être automatisé par une variable booléenne dans la collection Thème, ce qui demande d'assouplir Rules/01 (seules Sémantique et Responsive sont autorisées)."
   - "Avatar provisoire : cercle + Icône/Utilisateur en attendant un composant Avatar."
 ---
 
@@ -126,7 +126,7 @@ Le composant ne choisit rien : ce sont les variables qui décident.
 | Navigation | `device/desktop-only` (visibilité) | visible | masquée |
 | Espace flexible (pousse les actions à droite) | `device/mobile-only` | masqué | visible |
 | Logo / titre (variante `Titre`) | `device/desktop-only` / `device/mobile-only` | logo | titre + retour |
-| Couleurs (marque, avatar) | mode Espace | violet | vert (Pet sitter) |
+| Couleurs (marque, avatar) | mode Thème | violet | vert (Pet sitter) |
 
 **Règle d'usage : laisser le Header en mode Auto** et changer le mode Responsive de la **frame** (l'écran), jamais celui du composant.
 

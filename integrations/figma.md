@@ -18,8 +18,8 @@ Les visuels de documentation sont dans un fichier à part, [VisuelsLib](https://
 | Collection | Modes | Fichiers |
 |---|---|---|
 | Primitives | Valeur | `tokens/primitives/` |
-| Espace | Client, Pet sitter | `tokens/espace/` |
-| Sémantique | Clair, Sombre | `tokens/semantique/` |
+| Light & Dark Mode | Light, Dark | `tokens/light-dark/` |
+| Thème | Client, Pet sitter | `tokens/theme/` |
 | Responsive | Desktop, Mobile | `tokens/responsive/` |
 | Styles de texte (11), d'effet (4) et de grille (1) | — | `tokens/styles/` |
 

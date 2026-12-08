@@ -9,7 +9,7 @@ title: Présentation
 Truffe est une application de pet sitting. Elle a deux espaces : les **Clients**, qui cherchent quelqu'un pour garder leur animal, et les **Pet sitters**, qui proposent leurs services et gèrent leurs gardes. Le design system Truffe rassemble ce qu'il faut pour concevoir ces deux espaces : composants, tokens, règles et documentation.
 
 ## À quoi il sert
-- **Une seule application, deux espaces cohérents.** Client et Pet sitter partagent les mêmes composants ; seul le mode Espace change la couleur de marque.
+- **Une seule application, deux espaces cohérents.** Client et Pet sitter partagent les mêmes composants ; seul le mode Thème change la couleur de marque.
 - **Concevoir vite, sans redessiner.** Un écran part de `Template/Page` et se remplit avec des composants prêts. Desktop, mobile, clair et sombre s'obtiennent en changeant un mode.
 - **Accessible par défaut.** Contrastes vérifiés, cibles tactiles, états de focus : chaque composant les intègre, pour que chaque écran en profite.
 - **Design et code parlent la même langue.** Propriétés et tokens portent le même nom dans Figma et dans le code.
@@ -18,10 +18,10 @@ Truffe est une application de pet sitting. Elle a deux espaces : les **Clients**
 ## Ce qu'il contient
 | | |
 |---|---|
-| **Fondations** | Couleur, typographie, espacement, élévation, iconographie, grille. 4 collections de variables : Primitives, Espace, Sémantique, Responsive. |
+| **Fondations** | Couleur, typographie, espacement, élévation, iconographie, grille. 4 collections de variables : Primitives, Light & Dark Mode, Thème (la seule collection de couleurs utilisée), Responsive. |
 | **Composants** | 24 composants, dont Button (45 variantes) et 29 icônes Lucide. |
 | **Patterns** | `Template/Page` : Header, contenu et Footer, point de départ de tout écran. |
-| **Contextes** | 8 combinaisons par écran : Client ou Pet sitter × Clair ou Sombre × Desktop ou Mobile. |
+| **Contextes** | 8 combinaisons par écran : Client ou Pet sitter × Light ou Dark × Desktop ou Mobile. |
 | **Règles** | Principes, tokens, nommage, composants, accessibilité, contenu, construction d'écrans. |
 
 ## Qui l'utilise

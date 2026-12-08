@@ -2,13 +2,13 @@
   "color": {
     "bg": {
       "canvas": {
-        "$value": "{brand.50}",
+        "$value": "{color.bg.canvas.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:129",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:168",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -18,13 +18,13 @@
         }
       },
       "surface": {
-        "$value": "{color.ink.25}",
+        "$value": "{color.bg.surface.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:130",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:170",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -34,13 +34,13 @@
         }
       },
       "surface-raised": {
-        "$value": "{color.ink.0}",
+        "$value": "{color.bg.surface-raised.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:131",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:172",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -50,13 +50,13 @@
         }
       },
       "subtle": {
-        "$value": "{brand.100}",
+        "$value": "{color.bg.subtle.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:132",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:174",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -66,13 +66,13 @@
         }
       },
       "inverse": {
-        "$value": "{color.ink.900}",
+        "$value": "{color.bg.inverse.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:133",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:176",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -82,13 +82,13 @@
         }
       },
       "brand": {
-        "$value": "{brand.600}",
+        "$value": "{color.bg.brand.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:134",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:178",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -98,13 +98,13 @@
         }
       },
       "accent": {
-        "$value": "{accent.400}",
+        "$value": "{color.bg.accent.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:135",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:180",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -114,13 +114,13 @@
         }
       },
       "highlight": {
-        "$value": "{color.yellow.300}",
+        "$value": "{color.bg.highlight.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:136",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:182",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -130,13 +130,13 @@
         }
       },
       "subtle-pressed": {
-        "$value": "{brand.200}",
+        "$value": "{color.bg.subtle-pressed.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:26:8",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:252",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -148,13 +148,13 @@
     },
     "text": {
       "default": {
-        "$value": "{color.ink.900}",
+        "$value": "{color.text.default.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:137",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:184",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -163,13 +163,13 @@
         }
       },
       "subtle": {
-        "$value": "{color.ink.600}",
+        "$value": "{color.text.subtle.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:138",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:186",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -178,13 +178,13 @@
         }
       },
       "muted": {
-        "$value": "{color.ink.500}",
+        "$value": "{color.text.muted.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:139",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:188",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -193,13 +193,13 @@
         }
       },
       "inverse": {
-        "$value": "{color.ink.50}",
+        "$value": "{color.text.inverse.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:140",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:190",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -208,13 +208,13 @@
         }
       },
       "brand": {
-        "$value": "{brand.600}",
+        "$value": "{color.text.brand.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:141",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:192",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -223,13 +223,13 @@
         }
       },
       "on-action": {
-        "$value": "{color.ink.50}",
+        "$value": "{color.text.on-action.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:142",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:194",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -238,13 +238,13 @@
         }
       },
       "on-accent": {
-        "$value": "{color.ink.900}",
+        "$value": "{color.text.on-accent.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:143",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:196",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -253,13 +253,13 @@
         }
       },
       "disabled": {
-        "$value": "{color.ink.400}",
+        "$value": "{color.text.disabled.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:144",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:198",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -268,13 +268,13 @@
         }
       },
       "link": {
-        "$value": "{brand.600}",
+        "$value": "{color.text.link.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:145",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:200",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "TEXT_FILL"
             ],
@@ -285,13 +285,13 @@
     },
     "action": {
       "primary": {
-        "$value": "{brand.600}",
+        "$value": "{color.action.primary.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:146",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:202",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -301,13 +301,13 @@
         }
       },
       "primary-hover": {
-        "$value": "{brand.700}",
+        "$value": "{color.action.primary-hover.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:147",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:204",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -317,13 +317,13 @@
         }
       },
       "primary-pressed": {
-        "$value": "{brand.800}",
+        "$value": "{color.action.primary-pressed.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:148",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:206",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -333,13 +333,13 @@
         }
       },
       "secondary": {
-        "$value": "{color.ink.900}",
+        "$value": "{color.action.secondary.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:149",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:208",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -349,13 +349,13 @@
         }
       },
       "secondary-hover": {
-        "$value": "{color.ink.800}",
+        "$value": "{color.action.secondary-hover.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:150",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:210",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -365,13 +365,13 @@
         }
       },
       "accent": {
-        "$value": "{accent.400}",
+        "$value": "{color.action.accent.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:151",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:212",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -381,13 +381,13 @@
         }
       },
       "accent-hover": {
-        "$value": "{accent.500}",
+        "$value": "{color.action.accent-hover.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:152",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:214",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -397,13 +397,13 @@
         }
       },
       "disabled": {
-        "$value": "{color.ink.200}",
+        "$value": "{color.action.disabled.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:153",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:216",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -415,13 +415,13 @@
     },
     "border": {
       "default": {
-        "$value": "{color.ink.200}",
+        "$value": "{color.border.default.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:154",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:218",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "STROKE_COLOR"
             ],
@@ -430,13 +430,13 @@
         }
       },
       "subtle": {
-        "$value": "{brand.100}",
+        "$value": "{color.border.subtle.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:155",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:220",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "STROKE_COLOR"
             ],
@@ -445,13 +445,13 @@
         }
       },
       "strong": {
-        "$value": "{color.ink.900}",
+        "$value": "{color.border.strong.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:156",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:222",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "STROKE_COLOR"
             ],
@@ -460,13 +460,13 @@
         }
       },
       "brand": {
-        "$value": "{brand.600}",
+        "$value": "{color.border.brand.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:157",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:224",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "STROKE_COLOR"
             ],
@@ -475,13 +475,13 @@
         }
       },
       "focus": {
-        "$value": "{brand.500}",
+        "$value": "{color.border.focus.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:158",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:226",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "STROKE_COLOR"
             ],
@@ -492,13 +492,13 @@
     },
     "icon": {
       "default": {
-        "$value": "{color.ink.900}",
+        "$value": "{color.icon.default.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:159",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:228",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -507,13 +507,13 @@
         }
       },
       "subtle": {
-        "$value": "{color.ink.500}",
+        "$value": "{color.icon.subtle.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:160",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:230",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -522,13 +522,13 @@
         }
       },
       "brand": {
-        "$value": "{brand.600}",
+        "$value": "{color.icon.brand.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:161",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:232",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -537,13 +537,13 @@
         }
       },
       "on-action": {
-        "$value": "{color.ink.50}",
+        "$value": "{color.icon.on-action.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:162",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:234",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -554,13 +554,13 @@
     },
     "feedback": {
       "success": {
-        "$value": "{color.mint.700}",
+        "$value": "{color.feedback.success.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:163",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:236",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL",
               "TEXT_FILL",
@@ -571,13 +571,13 @@
         }
       },
       "success-bg": {
-        "$value": "{color.mint.100}",
+        "$value": "{color.feedback.success-bg.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:164",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:238",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -587,13 +587,13 @@
         }
       },
       "warning": {
-        "$value": "{color.yellow.700}",
+        "$value": "{color.feedback.warning.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:165",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:240",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL",
               "TEXT_FILL",
@@ -604,13 +604,13 @@
         }
       },
       "warning-bg": {
-        "$value": "{color.yellow.100}",
+        "$value": "{color.feedback.warning-bg.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:166",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:242",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -620,13 +620,13 @@
         }
       },
       "error": {
-        "$value": "{color.red.600}",
+        "$value": "{color.feedback.error.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:167",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:244",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL",
               "TEXT_FILL",
@@ -637,13 +637,13 @@
         }
       },
       "error-bg": {
-        "$value": "{color.red.100}",
+        "$value": "{color.feedback.error-bg.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:168",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:246",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -653,13 +653,13 @@
         }
       },
       "info": {
-        "$value": "{brand.600}",
+        "$value": "{color.feedback.info.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:169",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:248",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL",
               "TEXT_FILL",
@@ -670,13 +670,13 @@
         }
       },
       "info-bg": {
-        "$value": "{brand.100}",
+        "$value": "{color.feedback.info-bg.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:3:170",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:250",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "FRAME_FILL",
               "SHAPE_FILL"
@@ -688,13 +688,13 @@
     },
     "data": {
       "series-1": {
-        "$value": "{brand.600}",
+        "$value": "{color.data.series-1.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:108:2",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:254",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -703,13 +703,13 @@
         }
       },
       "series-1-subtle": {
-        "$value": "{brand.300}",
+        "$value": "{color.data.series-1-subtle.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:108:3",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:256",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -718,13 +718,13 @@
         }
       },
       "series-2": {
-        "$value": "{color.yellow.600}",
+        "$value": "{color.data.series-2.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:108:4",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:258",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -733,13 +733,13 @@
         }
       },
       "series-3": {
-        "$value": "{color.ink.800}",
+        "$value": "{color.data.series-3.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:108:5",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:260",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -748,13 +748,13 @@
         }
       },
       "track": {
-        "$value": "{color.ink.100}",
+        "$value": "{color.data.track.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:108:6",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:262",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],
@@ -763,13 +763,13 @@
         }
       },
       "grid": {
-        "$value": "{color.ink.200}",
+        "$value": "{color.data.grid.client}",
         "$type": "color",
         "$extensions": {
           "com.figma": {
-            "variableId": "VariableID:108:7",
-            "collection": "Sémantique",
-            "mode": "Clair",
+            "variableId": "VariableID:115:264",
+            "collection": "Thème",
+            "mode": "Client",
             "scopes": [
               "SHAPE_FILL"
             ],

@@ -15,6 +15,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 - 2026-12-07 · Lien vers la documentation dans la description de chaque composant Figma (58 composants et icônes).
 
 ### Modifié
+- 2026-12-08 · Couleurs réorganisées : `Primitives` → `Light & Dark Mode` (une ligne par univers, sans scope) → `Thème` (Client / Pet sitter), seule collection de couleurs utilisée. Les noms `color/*` ne changent pas ; les modes Clair / Sombre s'appellent Light / Dark ; `brand/*` et `accent/*` disparaissent.
 - 2026-12-08 · Icônes vectorisées : l'épaisseur du trait grandit avec la taille de l'icône (S, M, L), comme en code. La couleur se règle sur le remplissage du calque `Tracé` ; `color/icon/*` n'est plus proposé pour les contours.
 - 2026-12-08 · Même structure pour toutes les fiches : Aperçu, Anatomie, En situation, Quand l'utiliser, À faire / À éviter, Propriétés, Accessibilité, puis « Spécifications » repliées. Les écarts constatés ne sont plus affichés (liste `ecarts` lue par l'IA).
 - 2026-12-07 · Un écran est une instance de `Template/Page` posée directement sur le canevas, modes réglés sur l'instance, sans frame autour.
@@ -38,6 +39,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 - 2026-12-07 · Règle : anticiper l'autre format (desktop ou mobile) sans le livrer.
 
 ### Modifié
+- 2026-12-08 · Couleurs réorganisées : `Primitives` → `Light & Dark Mode` (une ligne par univers, sans scope) → `Thème` (Client / Pet sitter), seule collection de couleurs utilisée. Les noms `color/*` ne changent pas ; les modes Clair / Sombre s'appellent Light / Dark ; `brand/*` et `accent/*` disparaissent.
 - 2026-12-05 · Grille desktop : marges de 80 à 108 px, conteneur de 1280 à 1224 px (colonnes de 80 px).
 - 2026-12-05 · Button : taille par défaut M, états Pressed et Focus (45 variantes), icône par défaut Placeholder.
 - 2026-12-06 · Header : navigation en slot natif, autant de liens que nécessaire.

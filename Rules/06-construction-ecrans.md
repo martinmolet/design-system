@@ -5,7 +5,7 @@ Pour toute personne, ou toute IA, qui construit un écran ou un parcours avec le
 ## 1. Partir du template
 Chaque écran est une instance de `Template/Page` (page Figma « PATTERNS », voir [la fiche](../patterns/page/page.md)) posée directement sur le canevas : l'instance est l'écran, sans frame autour. Header, Footer, marges et grille y sont déjà réglés : on ne remplit que le slot « Contenu », et Header et Footer se règlent par leurs propriétés exposées.
 
-Les modes Responsive (Desktop / Mobile), Sémantique (Clair / Sombre) et Espace (Client / Pet sitter) se choisissent sur cette instance ; tout ce qu'elle contient reste en mode Auto et suit. Une frame autour n'apporte rien et double l'endroit où régler les modes.
+Les modes Responsive (Desktop / Mobile), Light & Dark Mode (Light / Dark) et Thème (Client / Pet sitter) se choisissent sur cette instance ; tout ce qu'elle contient reste en mode Auto et suit. Une frame autour n'apporte rien et double l'endroit où régler les modes.
 
 ✅ Instance `Template/Page` renommée « Recherche · Mobile », en mode Mobile, contenu dans le slot.
 ❌ Frame vide créée pour accueillir le template ; Header et Footer recopiés à la main ; template détaché.
@@ -53,7 +53,7 @@ L'IA, ou la personne qui relit, demande d'abord son utilité (quel besoin, quel 
 Si rien ne convient, le besoin devient une demande d'évolution (besoin, contexte, maquette). En attendant, un composant local est possible (section 4).
 
 ## 4. Composant local, en attendant le DS
-Il est construit pour pouvoir rejoindre le DS sans être refait : mêmes exigences que l'écran (sections 2 et 3), testé aussi en Clair / Sombre et Client / Pet sitter, états prévus (Default, Hover, Focus, Disabled, et Error pour une saisie), propriétés nommées comme dans le DS (`Type`, `Size`, `State`, `Label`…) avec des valeurs par défaut neutres. Son nom commence par `Local/` et il est signalé au gestionnaire du DS avec la demande d'évolution.
+Il est construit pour pouvoir rejoindre le DS sans être refait : mêmes exigences que l'écran (sections 2 et 3), testé aussi en Light / Dark et Client / Pet sitter, états prévus (Default, Hover, Focus, Disabled, et Error pour une saisie), propriétés nommées comme dans le DS (`Type`, `Size`, `State`, `Label`…) avec des valeurs par défaut neutres. Son nom commence par `Local/` et il est signalé au gestionnaire du DS avec la demande d'évolution.
 
 ## Avant de partager un écran
 - [ ] C'est une instance de `Template/Page`, modes réglés sur l'instance.

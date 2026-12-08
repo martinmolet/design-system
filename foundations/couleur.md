@@ -2,7 +2,7 @@
 title: Couleur
 type: foundation
 status: beta
-tokens: tokens/semantique/
+tokens: tokens/theme/
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib"
 zeroheight:
@@ -18,13 +18,11 @@ Palettes brutes de la collection `Primitives`. **Elles ne s'utilisent jamais dir
 
 <Palette />
 
-## Palettes d'espace
-La collection `Espace` donne à `brand/*` et `accent/*` une palette différente selon l'espace : violet / mint pour **Client**, mint / yellow pour **Pet sitter**. Sous chaque teinte : la primitive utilisée.
+## Light & Dark Mode
+Chaque couleur d'usage y existe en deux lignes, une par univers (`…/client`, `…/pet-sitter`), avec une valeur Light et une valeur Dark vers les primitives. Cette collection n'a aucun scope : elle alimente `Thème` et ne s'applique jamais à un calque. Construction complète : [Thèmes & modes](themes.md).
 
-<Palette source="espace" />
-
-## Tokens sémantiques
-Ce sont les seuls tokens de couleur à utiliser. Une ligne = une variable Figma, une colonne = une combinaison de modes (Apparence × Espace), comme dans le panneau Variables de Figma. Sous chaque pastille : l'alias résolu. Les pastilles sous le nom indiquent où Figma autorise le token (scopes).
+## Collection Thème
+Ce sont les seuls tokens de couleur à utiliser. Une ligne = une variable Figma de `Thème`, une colonne = une combinaison de modes (Light & Dark Mode × Thème), comme dans le panneau Variables de Figma. Sous chaque pastille : l'alias résolu. Les pastilles sous le nom indiquent où Figma autorise le token (scopes).
 
 ### Fonds · `color/bg/*`
 <ColorTokens group="color.bg" />
@@ -45,11 +43,11 @@ Ce sont les seuls tokens de couleur à utiliser. Une ligne = une variable Figma,
 <ColorTokens group="color.feedback" />
 
 ### Données · `color/data/*`
-Pour les graphiques ([Graphique en barres](../components/graphique-barres/graphique-barres.md), [Anneau](../components/anneau/anneau.md), [Progression](../components/progression/progression.md)). La série 1 suit l'Espace : violet côté Client, vert côté Pet sitter.
+Pour les graphiques ([Graphique en barres](../components/graphique-barres/graphique-barres.md), [Anneau](../components/anneau/anneau.md), [Progression](../components/progression/progression.md)). La série 1 suit le Thème : violet côté Client, vert côté Pet sitter.
 
 <ColorTokens group="color.data" />
 
-| Token | Rôle | Contraste sur `color/bg/surface` (Clair / Sombre) |
+| Token | Rôle | Contraste sur `color/bg/surface` (Light / Dark) |
 |---|---|---|
 | `series-1` | Série principale, valeur mise en avant | Client 5,1 / 7,8 · Pet sitter 5,5 / 11,3 |
 | `series-2` | Deuxième série | 3,1 / 10,4 |
@@ -79,5 +77,5 @@ Chaque token est limité à son usage (`TEXT_FILL` pour `color/text/*`, `STROKE_
 | `color/feedback/*` | success, warning, error, info (+ `-bg`) | Messages d'état |
 | `color/data/*` | series-1, series-1-subtle, series-2, series-3, track, grid | Graphiques (scope `SHAPE_FILL`) |
 
-Valeurs complètes : `tokens/semantique/clair.json` et `sombre.json`.
+Valeurs complètes : `tokens/theme/` (alias) et `tokens/light-dark/` (valeurs par univers).
 :::

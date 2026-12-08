@@ -39,13 +39,13 @@
       "Primitives": [
         "Valeur"
       ],
-      "Espace": [
+      "Light & Dark Mode": [
+        "Light",
+        "Dark"
+      ],
+      "Thème": [
         "Client",
         "Pet sitter"
-      ],
-      "Sémantique": [
-        "Clair",
-        "Sombre"
       ],
       "Responsive": [
         "Desktop",

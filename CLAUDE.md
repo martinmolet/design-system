@@ -4,7 +4,7 @@ Design system « Truffe » d'une application de pet sitting, avec deux espaces :
 La source de vérité est le fichier Figma « Lib » (`ds.config.json → figma.libraryFileKey`).
 
 ## Avant de produire du design ou du code
-Lire `Rules/` dans l'ordre numérique, en commençant par `Rules/README.md` (qui peut modifier quoi), puis `foundations/themes.md` : tout écran combine un mode Espace, Sémantique et Responsive. Les règles de tokens, de composants et de construction d'écrans sont dans `Rules/` et ne sont pas répétées ici.
+Lire `Rules/` dans l'ordre numérique, en commençant par `Rules/README.md` (qui peut modifier quoi), puis `foundations/themes.md` : tout écran combine un mode Thème, Light & Dark Mode et Responsive ; les couleurs ne viennent que de la collection Thème. Les règles de tokens, de composants et de construction d'écrans sont dans `Rules/` et ne sont pas répétées ici.
 
 ## Ce qu'on ne peut pas deviner en lisant le dépôt
 - `tokens/` est généré depuis Figma : on modifie Figma, puis on lance `python3 scripts/build_tokens_from_figma.py`. Une modification à la main serait écrasée au prochain export.
