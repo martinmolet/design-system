@@ -27,6 +27,9 @@ Pour la version mobile, dupliquez l'écran et passez l'instance en mode **Mobile
 | Détailler un prix | [Ligne de détail](/components/ligne-de-detail/ligne-de-detail) |
 | Informer ou alerter | [Callout](/components/callout/callout) |
 | Choisir des dates | [Calendar](/components/calendar/calendar) |
+| Comparer des valeurs chiffrées | [Graphique en barres](/components/graphique-barres/graphique-barres) |
+| Montrer la répartition d'un total | [Anneau](/components/anneau/anneau) |
+| Suivre un objectif | [Progression](/components/progression/progression) |
 
 Tous les composants : [vue d'ensemble](/components/).
 

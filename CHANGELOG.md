@@ -7,6 +7,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 ## [Non publié]
 
 ### Ajouté
+- 2026-12-08 · Tokens `color/data/*` pour les graphiques : 3 séries, une teinte atténuée de la série 1, piste et repères. La série 1 suit l'Espace.
+- 2026-12-08 · Composants Graphique en barres, Anneau et Progression (variables `anneau/size`, `progression/height`, `progression/gauge-size`).
 - 2026-12-08 · Page « Présentation » : à quoi sert le DS, ce qu'il contient, les équipes qui l'utilisent (organisation fictive), où trouver quoi. Bannière dans VisuelsLib.
 - 2026-12-08 · Page « Construire un écran avec un LLM » : préparer le fichier, donner le lien du dépôt et de la maquette, prompt de départ, vérifications.
 - 2026-12-07 · Style de grille exporté dans `tokens/styles/grids.json`.

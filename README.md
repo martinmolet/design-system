@@ -28,7 +28,7 @@ DS/
 ## Le système en bref
 - **3 axes de thème** : Espace (Client / Pet sitter) × Apparence (Clair / Sombre) × Support (Desktop / Mobile). Voir `foundations/themes.md`.
 - **Polices** : Rubik (titres), Nunito Sans (texte), IBM Plex Mono (overline, code).
-- **21 composants** (dont Button : 45 variantes ; Icon : 29 icônes Lucide) et le pattern `Template/Page`, avec le style de grille `Grille/Colonnes`.
+- **24 composants** (dont Button : 45 variantes ; Icon : 29 icônes Lucide) et le pattern `Template/Page`, avec le style de grille `Grille/Colonnes`.
 - **Visuels** de documentation dans le fichier Figma [VisuelsLib](https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib).
 
 ## Flux de synchronisation

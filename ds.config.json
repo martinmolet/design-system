@@ -8,6 +8,7 @@
     "pages": {
       "Welcome": "49:2057",
       "Icônes": "0:1",
+      "Anneau": "113:170",
       "Avatar": "54:8",
       "Badge": "54:34",
       "Breadcrumb": "56:277",
@@ -19,11 +20,13 @@
       "Chip": "54:133",
       "Field": "56:2",
       "Footer": "50:2",
+      "Graphique en barres": "113:171",
       "Header": "42:5",
       "Ligne de détail": "57:2",
       "Légende": "57:13",
       "Note": "55:150",
       "Pastille icône": "55:87",
+      "Progression": "113:172",
       "Section header": "57:141",
       "Slider": "55:156",
       "Switch": "55:43",
@@ -49,7 +52,7 @@
         "Mobile"
       ]
     },
-    "lastSync": "2026-12-07",
+    "lastSync": "2026-12-08",
     "codeConnect": false,
     "styles": {
       "Grille/Colonnes": "e2900737ad31bbcdbe3ca7ea72c001f47b373f58"

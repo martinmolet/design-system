@@ -685,6 +685,98 @@
           }
         }
       }
+    },
+    "data": {
+      "series-1": {
+        "$value": "{brand.600}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:108:2",
+            "collection": "Sémantique",
+            "mode": "Clair",
+            "scopes": [
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-data-series-1)"
+          }
+        }
+      },
+      "series-1-subtle": {
+        "$value": "{brand.300}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:108:3",
+            "collection": "Sémantique",
+            "mode": "Clair",
+            "scopes": [
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-data-series-1-subtle)"
+          }
+        }
+      },
+      "series-2": {
+        "$value": "{color.yellow.600}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:108:4",
+            "collection": "Sémantique",
+            "mode": "Clair",
+            "scopes": [
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-data-series-2)"
+          }
+        }
+      },
+      "series-3": {
+        "$value": "{color.ink.800}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:108:5",
+            "collection": "Sémantique",
+            "mode": "Clair",
+            "scopes": [
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-data-series-3)"
+          }
+        }
+      },
+      "track": {
+        "$value": "{color.ink.100}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:108:6",
+            "collection": "Sémantique",
+            "mode": "Clair",
+            "scopes": [
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-data-track)"
+          }
+        }
+      },
+      "grid": {
+        "$value": "{color.ink.200}",
+        "$type": "color",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:108:7",
+            "collection": "Sémantique",
+            "mode": "Clair",
+            "scopes": [
+              "SHAPE_FILL"
+            ],
+            "codeSyntax": "var(--color-data-grid)"
+          }
+        }
+      }
     }
   }
 }

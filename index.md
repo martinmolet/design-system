@@ -22,7 +22,7 @@ features:
     details: Chaque écran commence par Template/Page. On ne remplit que le slot « Contenu ».
     link: /patterns/page/page
   - title: Composants génériques
-    details: 21 composants liés aux tokens, avec slots natifs et valeurs neutres à remplacer.
+    details: 24 composants liés aux tokens, avec slots natifs et valeurs neutres à remplacer.
     link: /components/
   - title: Un écran, 8 contextes
     details: Clair ou Sombre, Client ou Pet sitter, Desktop ou Mobile. Tout change par les modes, rien ne se redessine.

@@ -19,7 +19,7 @@ Truffe est une application de pet sitting. Elle a deux espaces : les **Clients**
 | | |
 |---|---|
 | **Fondations** | Couleur, typographie, espacement, élévation, iconographie, grille. 4 collections de variables : Primitives, Espace, Sémantique, Responsive. |
-| **Composants** | 21 composants, dont Button (45 variantes) et 29 icônes Lucide. |
+| **Composants** | 24 composants, dont Button (45 variantes) et 29 icônes Lucide. |
 | **Patterns** | `Template/Page` : Header, contenu et Footer, point de départ de tout écran. |
 | **Contextes** | 8 combinaisons par écran : Client ou Pet sitter × Clair ou Sombre × Desktop ou Mobile. |
 | **Règles** | Principes, tokens, nommage, composants, accessibilité, contenu, construction d'écrans. |
@@ -36,7 +36,7 @@ Truffe compte une quarantaine de personnes réparties en équipes produit, chacu
 |---|---|---|---|
 | **Design system** (gestionnaire du DS, développeur front) | Maintient la Lib Figma, les tokens, les règles et cette documentation. Traite les demandes d'évolution. | Tout | Garantir une base commune, fiable pour les équipes et pour l'IA. |
 | **Squad Recherche & réservation** · espace Client | Accueil, recherche, fiche pet sitter, choix des dates, réservation. | Field, Chip, Card, Calendar, Note, Button | Les parcours les plus visités : ils doivent être rapides à faire évoluer et identiques sur web et mobile. |
-| **Squad Pet sitter** · espace Pet sitter | Tableau de bord, demandes, disponibilités, profil, revenus. | Tabs, Calendar, Légende, Switch, Ligne de détail, Badge | Mêmes composants que le Client, en couleurs Pet sitter : rien à redessiner. |
+| **Squad Pet sitter** · espace Pet sitter | Tableau de bord, demandes, disponibilités, profil, revenus. | Tabs, Calendar, Légende, Switch, Ligne de détail, Badge, Graphique en barres, Anneau, Progression | Mêmes composants que le Client, en couleurs Pet sitter : rien à redessiner. |
 | **Squad Confiance & paiement** | Avis, vérification d'identité, paiement, récapitulatifs. | Note, Badge, Callout, Ligne de détail | Les messages d'erreur, d'alerte et de confirmation doivent être les mêmes partout. |
 | **Marketing & acquisition** | Pages d'atterrissage, campagnes, pages d'aide. | Template/Page, Header, Footer, Button, Pastille icône | Publier des pages fidèles à la marque sans mobiliser une squad. |
 | **Développement web et mobile** | Intègre les écrans. | Tokens (`tokens/`, format W3C), propriétés « Prop code » des fiches | Des valeurs et des noms identiques à la maquette, sans interprétation. |

@@ -530,7 +530,10 @@
     "banniere-presentation": {
       "file": "visuels",
       "id": "26:815"
-    }
+    },
+    "graphique-barres": "113:322",
+    "anneau": "113:365",
+    "progression": "113:560"
   },
   "files": {
     "lib": "BmWPsJmZW8QbQfTTrdgGy2",

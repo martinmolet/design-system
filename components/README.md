@@ -18,6 +18,7 @@ La description de chaque composant renvoie vers sa page de documentation. Les vi
 ## Index
 | Composant | Niveau | Statut | Figma | zeroheight |
 |---|---|---|---|---|
+| [Anneau](anneau/anneau.md) | molécule | beta | [113:365](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=113-365) | [page](https://zeroheight.com/5030118b7/p/950e36) |
 | [Avatar](avatar/avatar.md) | atome | beta | [54:27](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-27) | [page](https://zeroheight.com/5030118b7/p/98f509) |
 | [Badge](badge/badge.md) | atome | beta | [54:125](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-125) | [page](https://zeroheight.com/5030118b7/p/666bf5) |
 | [Breadcrumb](breadcrumb/breadcrumb.md) | molécule | beta | [56:288](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-288) | [page](https://zeroheight.com/5030118b7/p/92ddc1) |
@@ -29,12 +30,14 @@ La description de chaque composant renvoie vers sa page de documentation. Les vi
 | [Chip](chip/chip.md) | atome | beta | [54:142](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=54-142) | [page](https://zeroheight.com/5030118b7/p/90e283) |
 | [Field](field/field.md) | molécule | beta | [56:251](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=56-251) | [page](https://zeroheight.com/5030118b7/p/14c8e3) |
 | [Footer](footer/footer.md) | organisme | beta | [50:43](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=50-43) | [page](https://zeroheight.com/5030118b7/p/47e825) |
+| [Graphique en barres](graphique-barres/graphique-barres.md) | molécule | beta | [113:322](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=113-322) | [page](https://zeroheight.com/5030118b7/p/10ac56) |
 | [Header](header/header.md) | organisme | beta | [42:93](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=42-93) | [page](https://zeroheight.com/5030118b7/p/60a424) |
 | [Icon](icon/icon.md) | atome | stable | [page Icônes](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=0-1) | [page](https://zeroheight.com/5030118b7/p/351b60) |
 | [Légende](legende/legende.md) | atome | beta | [57:38](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-38) | [page](https://zeroheight.com/5030118b7/p/68b40f) |
 | [Ligne de détail](ligne-de-detail/ligne-de-detail.md) | molécule | beta | [57:9](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-9) | [page](https://zeroheight.com/5030118b7/p/636e51) |
 | [Note](note/note.md) | atome | beta | [55:151](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-151) | [page](https://zeroheight.com/5030118b7/p/80c653) |
 | [Pastille icône](pastille-icone/pastille-icone.md) | atome | beta | [55:144](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-144) | [page](https://zeroheight.com/5030118b7/p/67de72) |
+| [Progression](progression/progression.md) | atome | beta | [113:560](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=113-560) | [page](https://zeroheight.com/5030118b7/p/8707da) |
 | [Section header](section-header/section-header.md) | molécule | beta | [57:142](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=57-142) | [page](https://zeroheight.com/5030118b7/p/182d10) |
 | [Slider](slider/slider.md) | atome | beta | [55:157](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-157) | [page](https://zeroheight.com/5030118b7/p/636322) |
 | [Switch](switch/switch.md) | atome | beta | [55:80](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-80) | [page](https://zeroheight.com/5030118b7/p/850bdd) |

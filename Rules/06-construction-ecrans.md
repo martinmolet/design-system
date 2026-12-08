@@ -46,6 +46,9 @@ L'IA, ou la personne qui relit, demande d'abord son utilité (quel besoin, quel 
 | Informer, alerter, donner une astuce | [Callout](../components/callout/callout.md) |
 | Choisir des dates | [Calendar](../components/calendar/calendar.md) + [Légende](../components/legende/legende.md) |
 | Situer la page | [Breadcrumb](../components/breadcrumb/breadcrumb.md) |
+| Comparer des valeurs chiffrées | [Graphique en barres](../components/graphique-barres/graphique-barres.md) |
+| Montrer la répartition d'un total | [Anneau](../components/anneau/anneau.md) |
+| Suivre un objectif | [Progression](../components/progression/progression.md) |
 
 Si rien ne convient, le besoin devient une demande d'évolution (besoin, contexte, maquette). En attendant, un composant local est possible (section 4).
 

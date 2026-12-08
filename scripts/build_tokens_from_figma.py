@@ -79,6 +79,12 @@ color/feedback/error-bg|FRAME_FILL,SHAPE_FILL|color/red/100|color/red/900
 color/feedback/info|SHAPE_FILL,TEXT_FILL,STROKE_COLOR|brand/600|brand/300
 color/feedback/info-bg|FRAME_FILL,SHAPE_FILL|brand/100|brand/900
 color/bg/subtle-pressed|FRAME_FILL,SHAPE_FILL|brand/200|brand/900|VariableID:26:8
+color/data/series-1|SHAPE_FILL|brand/600|brand/300|VariableID:108:2
+color/data/series-1-subtle|SHAPE_FILL|brand/300|brand/700|VariableID:108:3
+color/data/series-2|SHAPE_FILL|color/yellow/600|color/yellow/400|VariableID:108:4
+color/data/series-3|SHAPE_FILL|color/ink/800|color/ink/100|VariableID:108:5
+color/data/track|SHAPE_FILL|color/ink/100|color/ink/800|VariableID:108:6
+color/data/grid|SHAPE_FILL|color/ink/200|color/ink/700|VariableID:108:7
 """
 
 # ---------------------------------------------------------------- Responsive (Desktop | Mobile)

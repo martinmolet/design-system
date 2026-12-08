@@ -44,6 +44,22 @@ Ce sont les seuls tokens de couleur à utiliser. Une ligne = une variable Figma,
 ### Messages d'état · `color/feedback/*`
 <ColorTokens group="color.feedback" />
 
+### Données · `color/data/*`
+Pour les graphiques ([Graphique en barres](../components/graphique-barres/graphique-barres.md), [Anneau](../components/anneau/anneau.md), [Progression](../components/progression/progression.md)). La série 1 suit l'Espace : violet côté Client, vert côté Pet sitter.
+
+<ColorTokens group="color.data" />
+
+| Token | Rôle | Contraste sur `color/bg/surface` (Clair / Sombre) |
+|---|---|---|
+| `series-1` | Série principale, valeur mise en avant | Client 5,1 / 7,8 · Pet sitter 5,5 / 11,3 |
+| `series-2` | Deuxième série | 3,1 / 10,4 |
+| `series-3` | Troisième série | 14,1 / 14,3 |
+| `series-1-subtle` | Valeurs non mises en avant, segment secondaire | Client 2,1 / 2,5 · Pet sitter 1,5 / 2,1 |
+| `track` | Fond d'une jauge ou d'une barre de progression | décoratif |
+| `grid` | Axes et lignes de repère | décoratif |
+
+Quatre séries au plus dans un même graphique : au-delà, l'œil ne les distingue plus ; passer à des barres ou à un tableau. `series-1-subtle` est sous 3:1 : la valeur doit toujours être écrite à côté.
+
 ## Scopes Figma
 Chaque token est limité à son usage (`TEXT_FILL` pour `color/text/*`, `STROKE_COLOR` pour `color/border/*`…) : un token de texte ne peut pas être appliqué à un fond.
 
@@ -61,6 +77,7 @@ Chaque token est limité à son usage (`TEXT_FILL` pour `color/text/*`, `STROKE_
 | `color/border/*` | default, subtle, strong, brand, focus | Contours |
 | `color/icon/*` | default, subtle, brand, on-action | Icônes |
 | `color/feedback/*` | success, warning, error, info (+ `-bg`) | Messages d'état |
+| `color/data/*` | series-1, series-1-subtle, series-2, series-3, track, grid | Graphiques (scope `SHAPE_FILL`) |
 
 Valeurs complètes : `tokens/semantique/clair.json` et `sombre.json`.
 :::
