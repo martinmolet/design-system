@@ -88,19 +88,34 @@
 
 /* Schéma des collections de couleur (CollectionsDiagram) : arborescence de pills */
 .ds-tree { margin: 20px 0; overflow-x: auto; }
-.ds-tree svg { width: 100%; min-width: 560px; height: auto; display: block; }
-.ds-tree-h { font-size: 12px; font-weight: 600; fill: var(--vp-c-text-2); letter-spacing: .02em; }
-.ds-tree-h-ld { fill: #b07a00; }
+.ds-tree svg { width: 100%; min-width: 600px; height: auto; display: block; }
+.ds-tree-lane { fill: var(--vp-c-bg-soft); }
+.ds-tree-lane-ld { fill: #fffbea; }
+.ds-tree-lane-theme { fill: var(--vp-c-brand-soft); }
+.ds-tree-num { fill: var(--vp-c-text-3); }
+.ds-tree-num-ld { fill: #e0ac00; }
+.ds-tree-num-theme { fill: var(--vp-c-brand-1); }
+.ds-tree-numt { font-size: 11px; font-weight: 700; fill: #fff; }
+.ds-tree-h { font-size: 13px; font-weight: 700; fill: var(--vp-c-text-1); }
+.ds-tree-h-ld { fill: #8f6600; }
 .ds-tree-h-theme { fill: var(--vp-c-brand-1); }
-.ds-tree-link { fill: none; stroke: var(--vp-c-divider); stroke-width: 1.5; }
-.ds-tree-tag { font-size: 10px; fill: var(--vp-c-text-3); }
-.ds-tree-pill { fill: var(--vp-c-bg-soft); stroke: var(--vp-c-divider); }
-.ds-tree-pill-ld { fill: #fff3c4; stroke: #e0ac00; }
-.ds-tree-pill-theme { fill: var(--vp-c-brand-1); stroke: var(--vp-c-brand-1); }
-.ds-tree-t { font-family: var(--vp-font-family-mono); font-size: 11.5px; fill: var(--vp-c-text-1); }
-.ds-tree-pill-ld + .ds-tree-t { fill: #4d3700; }
-.ds-tree-t-theme { fill: #fff; font-weight: 600; }
+.ds-tree-sub { font-size: 10px; fill: var(--vp-c-text-2); }
+.ds-tree-link { fill: none; stroke-width: 2; stroke-linecap: round; }
+.ds-tree-link-ld { stroke: #e0ac00; }
+.ds-tree-link-theme { stroke: var(--vp-c-brand-1); stroke-dasharray: 4 4; }
+.ds-tree-arrowhead { fill: var(--vp-c-text-3); }
+.ds-tree-tag { font-size: 10px; font-weight: 600; fill: var(--vp-c-text-2); }
+.ds-tree-pill-ld { fill: #fff3c4; stroke: #e0ac00; stroke-width: 1.5; }
+.ds-tree-pill-theme { fill: var(--vp-c-brand-1); }
+.ds-tree-t { font-family: var(--vp-font-family-mono); font-size: 11.5px; font-weight: 600; }
+.ds-tree-t-ld { fill: #4d3700; }
+.ds-tree-t-theme { fill: #fff; }
+.ds-tree-screen { stroke: var(--vp-c-divider); }
+.ds-tree-btn { font-size: 11px; font-weight: 700; }
+.ds-tree-cap { font-size: 10px; font-weight: 600; }
+.ds-tree-cap-mode { font-weight: 400; opacity: .8; }
+.dark .ds-tree-lane-ld { fill: #2e2100; }
 .dark .ds-tree-h-ld { fill: #ffd23f; }
-.dark .ds-tree-pill-ld { fill: #2e2100; stroke: #b88700; }
-.dark .ds-tree-pill-ld + .ds-tree-t { fill: #ffe07a; }
+.dark .ds-tree-pill-ld { fill: #4d3700; stroke: #b88700; }
+.dark .ds-tree-t-ld { fill: #ffe07a; }
 .dark .ds-tree-t-theme { fill: #1e1640; }
