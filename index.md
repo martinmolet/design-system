@@ -6,6 +6,9 @@ hero:
   tagline: Composants, tokens et règles pour concevoir les écrans Client et Pet sitter. Une seule source, lue par les humains et par l'IA.
   actions:
     - theme: brand
+      text: Découvrir le DS
+      link: /presentation
+    - theme: alt
       text: Construire un écran
       link: /demarrer
     - theme: alt

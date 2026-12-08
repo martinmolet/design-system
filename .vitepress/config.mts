@@ -46,7 +46,7 @@ export default defineConfig({
   },
   themeConfig: {
     nav: [
-      { text: 'Démarrer', link: '/demarrer' },
+      { text: 'Démarrer', link: '/presentation' },
       { text: 'Fondations', link: '/foundations/themes' },
       { text: 'Composants', link: '/components/' },
       { text: 'Patterns', link: '/patterns/' },
@@ -55,8 +55,10 @@ export default defineConfig({
     ],
     sidebar: [
       { text: 'Démarrer', items: [
+        { text: 'Présentation', link: '/presentation' },
         { text: 'Construire un écran', link: '/demarrer' },
-        { text: 'À propos du DS', link: '/a-propos' },
+        { text: 'Construire un écran avec un LLM', link: '/demarrer-llm' },
+        { text: 'À propos du dépôt', link: '/a-propos' },
       ] },
       { text: 'Fondations', collapsed: false, items: items('foundations') },
       { text: 'Composants', collapsed: false, items: [{ text: "Vue d'ensemble", link: '/components/' }, ...items('components')] },

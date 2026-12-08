@@ -526,6 +526,10 @@
       "id": "5:127",
       "format": "svg",
       "label": "Os"
+    },
+    "banniere-presentation": {
+      "file": "visuels",
+      "id": "26:815"
     }
   },
   "files": {

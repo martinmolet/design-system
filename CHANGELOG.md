@@ -7,6 +7,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 ## [Non publié]
 
 ### Ajouté
+- 2026-12-08 · Page « Présentation » : à quoi sert le DS, ce qu'il contient, les équipes qui l'utilisent (organisation fictive), où trouver quoi. Bannière dans VisuelsLib.
+- 2026-12-08 · Page « Construire un écran avec un LLM » : préparer le fichier, donner le lien du dépôt et de la maquette, prompt de départ, vérifications.
 - 2026-12-07 · Style de grille exporté dans `tokens/styles/grids.json`.
 - 2026-12-07 · Lien vers la documentation dans la description de chaque composant Figma (58 composants et icônes).
 

@@ -1,6 +1,6 @@
 # Construire un écran
 
-Ce guide s'adresse aux product designers. La librairie Figma **« Lib »** n'est pas modifiable : on l'utilise telle quelle et on signale ce qui manque.
+Ce guide s'adresse aux product designers qui construisent l'écran eux-mêmes dans Figma ; pour le faire construire par un LLM, voir [Construire un écran avec un LLM](/demarrer-llm). La librairie Figma **« Lib »** n'est pas modifiable : on l'utilise telle quelle et on signale ce qui manque.
 
 ## 1. Partir du template
 1. Posez une instance de [Template/Page](/patterns/page/page) directement sur le canevas et renommez-la avec le nom de l'écran. Pas besoin de frame autour : l'instance est l'écran.
