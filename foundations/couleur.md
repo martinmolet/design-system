@@ -14,7 +14,7 @@ zeroheight:
 Toutes les couleurs viennent des variables Figma. Les visuels de cette page sont calculés depuis `tokens/` : ils changent dès que Figma change et que les tokens sont régénérés.
 
 ## Comment les collections s'enchaînent
-Trois collections, chacune avec un rôle. Exemple avec la couleur du bouton principal :
+Exemple avec la couleur du bouton principal. Gris : primitives ; jaune : Light & Dark Mode ; violet : Thème, la seule collection qu'on applique.
 
 <CollectionsDiagram />
 
