@@ -22,7 +22,10 @@ tokens:
   - space/l
   - space/m
 related: [Avatar, Badge, Note, Ligne de détail, Pastille icône]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
+
 
 # Card
 
@@ -30,6 +33,18 @@ related: [Avatar, Badge, Note, Ligne de détail, Pastille icône]
 
 ## Aperçu
 ![Card](/figma/card.png)
+
+## Anatomie
+![Anatomie annotée : Card](/figma/card-anatomie.png)
+
+1. Fond `color/bg/surface-raised` (Élevée : Elevation/1, Contour : `color/border/subtle`) ou `color/bg/subtle` (Plate).
+2. `radius/l`, padding `space/l`, espacement `space/m`.
+3. Slot Contenu, vide par défaut.
+
+## En situation
+Extrait de l’écran d’accueil Client : une rangée de cartes en `layout/content/s`, 4 par ligne en desktop.
+
+![En situation](/figma/card-en-situation.png)
 
 ## Quand l'utiliser
 - ✅ Service, profil, statistique, demande, avis, panneau latéral.
@@ -43,31 +58,15 @@ related: [Avatar, Badge, Note, Ligne de détail, Pastille icône]
 
   ![À éviter](/figma/card-a-eviter.png)
 
-## En situation
-Extrait de l’écran d’accueil Client : une rangée de cartes en `layout/content/s`, 4 par ligne en desktop.
-
-![En situation](/figma/card-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Card](/figma/card-anatomie.png)
-
-1. Fond `color/bg/surface-raised` (Élevée : Elevation/1, Contour : `color/border/subtle`) ou `color/bg/subtle` (Plate).
-2. `radius/l`, padding `space/l`, espacement `space/m`.
-3. Slot Contenu, vide par défaut.
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
 | `Style` | VARIANT | Élevée · Contour · Plate | Élevée |
 | `Contenu` | SLOT | — | vide |
 
-## Usage
 - Largeur `layout/content/s` par défaut : choisir une autre largeur `layout/content/*` ou le remplissage selon la grille.
 - Remplir le slot avec des composants du DS en auto-layout.
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Si toute la carte est cliquable, un seul lien principal dans la carte.
-
-## Écarts constatés
-Aucun.

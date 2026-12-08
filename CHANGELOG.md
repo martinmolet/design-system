@@ -11,6 +11,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 - 2026-12-07 · Lien vers la documentation dans la description de chaque composant Figma (58 composants et icônes).
 
 ### Modifié
+- 2026-12-08 · Même structure pour toutes les fiches : Aperçu, Anatomie, En situation, Quand l'utiliser, À faire / À éviter, Propriétés, Accessibilité, puis « Spécifications » repliées. Les écarts constatés ne sont plus affichés (liste `ecarts` lue par l'IA).
 - 2026-12-07 · Un écran est une instance de `Template/Page` posée directement sur le canevas, modes réglés sur l'instance, sans frame autour.
 - 2026-12-07 · Les fiches indiquent la version du DS où le composant est apparu (`depuis`) au lieu d'un numéro propre ; l'historique est dans ce changelog. Icon passe en `beta` comme les autres.
 - 2026-12-07 · README, accueil du site, `ds.config.json` et `integrations/figma.md` mis à jour (nom Truffe, 21 composants, pages Figma, VisuelsLib).

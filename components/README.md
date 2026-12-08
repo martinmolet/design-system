@@ -11,7 +11,7 @@ Un dossier par composant, en kebab-case (`button/`). Copier `_template/` pour en
 Chaque composant a sa page dans la Lib (ordre alphabétique) avec :
 - un **en-tête** : niveau, statut, phrase d'usage, liens Documentation / GitHub / Visuels ;
 - la grille des variantes et leurs étiquettes ;
-- un **bloc Figma Specs** : propriétés, tokens, accessibilité, écarts.
+- un **bloc Figma Specs** : propriétés, tokens, accessibilité.
 
 La description de chaque composant renvoie vers sa page de documentation. Les visuels (aperçu, anatomie annotée, modes, à faire / à éviter, en situation) sont dans le fichier [VisuelsLib](https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib) et s'affichent sur le site et dans zeroheight.
 

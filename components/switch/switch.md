@@ -29,7 +29,12 @@ tokens:
   - space/3xs
   - space/s
 related: [Checkbox]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Pas d'état Hover."
+  - "Tokens `switch/*` propres au composant (collection Responsive)."
 ---
+
 
 # Switch
 
@@ -38,9 +43,19 @@ related: [Checkbox]
 ## Aperçu
 ![Switch](/figma/switch.png)
 
+## Anatomie
+![Anatomie annotée : Switch](/figma/switch-anatomie.png)
+
+1. Piste `switch/track-width` × `switch/track-height`, pastille `switch/thumb`.
+2. Textes : Label (Body/Bold) et Description (Caption), masquables.
+
+## En situation
+Règles de réservation côté Pet sitter.
+
+![En situation](/figma/switch-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Activer un réglage (Visible dans les recherches, acceptation automatique, service proposé).
-## Quand ne pas l'utiliser
 - ❌ Choix à valider par un bouton → [Checkbox](../checkbox/checkbox.md).
 
 ## À faire / À éviter
@@ -52,17 +67,6 @@ related: [Checkbox]
 
   ![À éviter](/figma/switch-a-eviter.png)
 
-## En situation
-Règles de réservation côté Pet sitter.
-
-![En situation](/figma/switch-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Switch](/figma/switch-anatomie.png)
-
-1. Piste `switch/track-width` × `switch/track-height`, pastille `switch/thumb`.
-2. Textes : Label (Body/Bold) et Description (Caption), masquables.
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -73,14 +77,9 @@ Règles de réservation côté Pet sitter.
 | `Afficher description` | BOOLEAN | true · false | true |
 | `Afficher textes` | BOOLEAN | true · false | true |
 
-## Usage
 - Remplacer « Label » et « Description », ou masquer les textes.
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Rôle switch, `aria-checked`.
 - Piste de 24 px de haut : la zone cliquable doit inclure les textes.
-
-## Écarts constatés
-1. Pas d'état Hover.
-2. Tokens `switch/*` propres au composant (collection Responsive).

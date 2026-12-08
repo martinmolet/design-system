@@ -23,7 +23,11 @@ tokens:
   - space/2xs
   - space/m
 related: [Chip]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Pas d'état Hover ni Focus sur _Tabs/Onglet."
 ---
+
 
 # Tabs
 
@@ -32,9 +36,19 @@ related: [Chip]
 ## Aperçu
 ![Tabs](/figma/tabs.png)
 
+## Anatomie
+![Anatomie annotée : Tabs](/figma/tabs-anatomie.png)
+
+1. Conteneur `color/bg/subtle`, `radius/full`, padding `space/3xs`.
+2. Slot Onglets : instances de _Tabs/Onglet.
+
+## En situation
+Filtrer les demandes côté Pet sitter.
+
+![En situation](/figma/tabs-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Filtrer une liste (En attente, Acceptées, Refusées) ou choisir un statut (Disponible, Indisponible).
-## Quand ne pas l'utiliser
 - ❌ Filtres multiples → [Chip](../chip/chip.md).
 
 ## À faire / À éviter
@@ -45,17 +59,6 @@ related: [Chip]
 - ❌ **Trop d’onglets.** Au-delà de 4 ou 5 onglets, préférer des Chips ou une liste.
 
   ![À éviter](/figma/tabs-a-eviter.png)
-
-## En situation
-Filtrer les demandes côté Pet sitter.
-
-![En situation](/figma/tabs-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Tabs](/figma/tabs-anatomie.png)
-
-1. Conteneur `color/bg/subtle`, `radius/full`, padding `space/3xs`.
-2. Slot Onglets : instances de _Tabs/Onglet.
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
@@ -68,13 +71,9 @@ Filtrer les demandes côté Pet sitter.
 | `State` | VARIANT | Default · Selected | Default |
 | `Label` | TEXT | — | Label |
 
-## Usage
 - Ajouter autant de _Tabs/Onglet que nécessaire dans le slot (composant recommandé).
 - Un seul onglet en State=Selected. Remplacer « Label ».
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Rôles tablist / tab, `aria-selected`, flèches clavier.
-
-## Écarts constatés
-1. Pas d'état Hover ni Focus sur _Tabs/Onglet.

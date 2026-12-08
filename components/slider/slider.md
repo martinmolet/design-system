@@ -24,7 +24,11 @@ tokens:
   - border/width-strong
   - radius/full
 related: [Field]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Position des poignées non pilotée par une propriété."
 ---
+
 
 # Slider
 
@@ -33,9 +37,20 @@ related: [Field]
 ## Aperçu
 ![Slider](/figma/slider.png)
 
+## Anatomie
+![Anatomie annotée : Slider](/figma/slider-anatomie.png)
+
+1. Piste `space/2xs` de haut, plage `color/action/primary`.
+2. Poignées `icon/size-m`, contour `border/width-strong`, Elevation/1.
+3. Valeurs Min / Max (Caption).
+
+## En situation
+Filtre de prix dans la recherche.
+
+![En situation](/figma/slider-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Choisir une fourchette (prix par prestation).
-## Quand ne pas l'utiliser
 - ❌ Valeur précise → [Field](../field/field.md).
 
 ## À faire / À éviter
@@ -47,18 +62,6 @@ related: [Field]
 
   ![À éviter](/figma/slider-a-eviter.png)
 
-## En situation
-Filtre de prix dans la recherche.
-
-![En situation](/figma/slider-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Slider](/figma/slider-anatomie.png)
-
-1. Piste `space/2xs` de haut, plage `color/action/primary`.
-2. Poignées `icon/size-m`, contour `border/width-strong`, Elevation/1.
-3. Valeurs Min / Max (Caption).
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -66,13 +69,9 @@ Filtre de prix dans la recherche.
 | `Max` | TEXT | — | Max |
 | `Afficher valeurs` | BOOLEAN | true · false | true |
 
-## Usage
 - Largeur `layout/content/s` par défaut, ou remplissage.
 - Ajuster la position des poignées avec la largeur des calques Avant, Plage, Après.
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Chaque poignée : rôle slider, valeurs `aria-valuemin|max|now`, pilotable au clavier.
-
-## Écarts constatés
-1. Position des poignées non pilotée par une propriété.

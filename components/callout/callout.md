@@ -26,7 +26,11 @@ tokens:
   - space/s
   - space/m
 related: [Badge]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Icônes colorées en `color/feedback/*` : pas de `color/icon/feedback-*`."
 ---
+
 
 # Callout
 
@@ -35,9 +39,19 @@ related: [Badge]
 ## Aperçu
 ![Callout](/figma/callout.png)
 
+## Anatomie
+![Anatomie annotée : Callout](/figma/callout-anatomie.png)
+
+1. Fond `color/feedback/*-bg` ou `color/bg/subtle`, `radius/m`, padding `space/m`.
+2. Icône `icon/size-m`, Titre (Body/Bold, masquable), Texte (Body/Regular).
+
+## En situation
+Dans le panneau latéral des demandes.
+
+![En situation](/figma/callout-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Astuce, information, confirmation ou alerte contextuelle.
-## Quand ne pas l'utiliser
 - ❌ Étiquette courte → [Badge](../badge/badge.md).
 
 ## À faire / À éviter
@@ -49,17 +63,6 @@ related: [Badge]
 
   ![À éviter](/figma/callout-a-eviter.png)
 
-## En situation
-Dans le panneau latéral des demandes.
-
-![En situation](/figma/callout-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Callout](/figma/callout-anatomie.png)
-
-1. Fond `color/feedback/*-bg` ou `color/bg/subtle`, `radius/m`, padding `space/m`.
-2. Icône `icon/size-m`, Titre (Body/Bold, masquable), Texte (Body/Regular).
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -69,13 +72,9 @@ Dans le panneau latéral des demandes.
 | `Texte` | TEXT | — | Texte |
 | `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 
-## Usage
 - Largeur `layout/content/m` par défaut, ou remplissage.
 - Remplacer « Titre », « Texte » et l'icône [Placeholder](../icon/icon.md).
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Erreur ou Attention : `role="alert"` si le message apparaît dynamiquement.
-
-## Écarts constatés
-1. Icônes colorées en `color/feedback/*` : pas de `color/icon/feedback-*`.

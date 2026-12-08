@@ -29,7 +29,11 @@ tokens:
   - radius/s
   - space/xs
 related: [Switch]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Pas d'état indéterminé ni Error."
 ---
+
 
 # Checkbox
 
@@ -38,9 +42,20 @@ related: [Switch]
 ## Aperçu
 ![Checkbox](/figma/checkbox.png)
 
+## Anatomie
+![Anatomie annotée : Checkbox](/figma/checkbox-anatomie.png)
+
+1. Case `icon/size-m`, `radius/s`, contour `border/width-strong`.
+2. Coché : fond `color/action/primary` + Icône/Check.
+3. Label (Body/Regular).
+
+## En situation
+Filtres de la recherche.
+
+![En situation](/figma/checkbox-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Options d'un filtre, préférences d'un profil (Ce que j'accepte).
-## Quand ne pas l'utiliser
 - ❌ Réglage à effet immédiat → [Switch](../switch/switch.md).
 
 ## À faire / À éviter
@@ -52,18 +67,6 @@ related: [Switch]
 
   ![À éviter](/figma/checkbox-a-eviter.png)
 
-## En situation
-Filtres de la recherche.
-
-![En situation](/figma/checkbox-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Checkbox](/figma/checkbox-anatomie.png)
-
-1. Case `icon/size-m`, `radius/s`, contour `border/width-strong`.
-2. Coché : fond `color/action/primary` + Icône/Check.
-3. Label (Body/Regular).
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -72,13 +75,9 @@ Filtres de la recherche.
 | `Label` | TEXT | — | Label |
 | `Afficher label` | BOOLEAN | true · false | true |
 
-## Usage
 - Remplacer « Label ».
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Tout le libellé est cliquable.
 - Focus : contour `color/border/focus`.
-
-## Écarts constatés
-1. Pas d'état indéterminé ni Error.

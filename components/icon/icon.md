@@ -9,23 +9,44 @@ figma:
 zeroheight:
   page: "https://zeroheight.com/5030118b7/p/351b60"
 tokens: [color/icon/default, color/icon/subtle, color/icon/brand, color/icon/on-action, icon/size-s, icon/size-m, icon/size-l]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
 
 # Icon
 
 > Icônes **Lucide**, 24 px, trait lié à `color/icon/default`. Composants Figma nommés `Icône/<Nom>`.
 
+## Aperçu
+<IconGrid />
 
+## Anatomie
+1. **Tracé** Lucide, trait de 2 px, sur une grille de 24 px.
+2. **Taille** : `icon/size-s` (16 / 20 mobile) · `icon/size-m` (24) · `icon/size-l` (32).
+3. **Couleur** du trait : `color/icon/default` · `color/icon/subtle` · `color/icon/brand` · `color/icon/on-action`.
 
-## Tailles
-`icon/size-s` (16 / 20 mobile) · `icon/size-m` (24) · `icon/size-l` (32)
+## En situation
+À compléter.
 
-## Couleurs
-`color/icon/default` · `color/icon/subtle` · `color/icon/brand` · `color/icon/on-action`
+## Quand l'utiliser
+À compléter.
 
-`Icône/Placeholder` (carré pointillé, Lucide « square-dashed ») est l'icône **neutre par défaut** des propriétés INSTANCE_SWAP des composants. Elle ne s'utilise jamais telle quelle dans un écran.
+## À faire / À éviter
+- ✅ Choisir l'icône par échange d'instance dans le composant parent.
+- ❌ Recolorer une icône hors des tokens `color/icon/*`.
+- ❌ Laisser `Icône/Placeholder` (carré pointillé) dans un écran : c'est l'icône neutre par défaut des composants, à remplacer.
 
-## Catalogue (29)
+## Propriétés
+Aucune propriété : chaque icône est un composant (`Icône/<Nom>`), choisi par la propriété d'échange d'instance (INSTANCE_SWAP) du composant qui l'accueille.
+
+## Accessibilité
+- Une icône seule (sans texte) doit avoir un libellé accessible.
+
+::: details Spécifications
+### Nouvelle icône
+Issue de Lucide, 24 px, trait lié à `color/icon/default`.
+
+### Catalogue (29)
 | Figma | Nom code | Node |
 |---|---|---|
 | `Icône/Recherche` | `recherche` | [5-8](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=5-8) |
@@ -57,8 +78,4 @@ tokens: [color/icon/default, color/icon/subtle, color/icon/brand, color/icon/on-
 | `Icône/Vérifié` | `verifie` | [5-119](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=5-119) |
 | `Icône/Menu` | `menu` | [5-124](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=5-124) |
 | `Icône/Os` | `os` | [5-127](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=5-127) |
-
-## Règles
-- Une icône seule (sans texte) doit avoir un libellé accessible.
-- Ne pas recolorer hors des tokens `color/icon/*`.
-- Nouvelle icône : issue de Lucide, 24 px, trait lié à `color/icon/default`.
+:::

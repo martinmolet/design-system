@@ -26,7 +26,12 @@ tokens:
   - space/2xs
   - space/xs
 related: [Légende]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Boutons Précédent / Suivant non basés sur [Button](../button/button.md) (pas de variante icône seule)."
+  - "Nombre de semaines fixe (5)."
 ---
+
 
 # Calendar
 
@@ -35,9 +40,20 @@ related: [Légende]
 ## Aperçu
 ![Calendar](/figma/calendar.png)
 
+## Anatomie
+![Anatomie annotée : Calendar](/figma/calendar-anatomie.png)
+
+1. En-tête : Mois (Heading/H3), boutons Précédent / Suivant (`control/height-s`).
+2. Jours de la semaine (Caption).
+3. 5 semaines de _Calendar/Jour (`control/height-m`, `radius/m`).
+
+## En situation
+Gestion des disponibilités côté Pet sitter.
+
+![En situation](/figma/calendar-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Choisir des jours (client) ou gérer ses disponibilités (pet sitter).
-## Quand ne pas l'utiliser
 - ❌ Simple date → [Field](../field/field.md).
 
 ## À faire / À éviter
@@ -48,18 +64,6 @@ related: [Légende]
 - ❌ **Des couleurs sans explication.** Sans légende, l’utilisateur doit deviner le sens des couleurs.
 
   ![À éviter](/figma/calendar-a-eviter.png)
-
-## En situation
-Gestion des disponibilités côté Pet sitter.
-
-![En situation](/figma/calendar-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Calendar](/figma/calendar-anatomie.png)
-
-1. En-tête : Mois (Heading/H3), boutons Précédent / Suivant (`control/height-s`).
-2. Jours de la semaine (Caption).
-3. 5 semaines de _Calendar/Jour (`control/height-m`, `radius/m`).
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
@@ -72,14 +76,9 @@ Gestion des disponibilités côté Pet sitter.
 | `État` | VARIANT | Default · Aujourd’hui · Sélectionné · Période · Passé · Disponible · Réservé · Indisponible · Non renseigné · Hors mois | Default |
 | `Jour` | TEXT | — | 1 |
 
-## Usage
 - Changer l'État et le numéro de chaque jour (Sélectionné, Période, Disponible…). Remplacer « Mois ».
 - Associer une [Légende](../legende/legende.md) par état utilisé.
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Grille `role="grid"`, navigation clavier, état de chaque jour annoncé (pas seulement la couleur).
-
-## Écarts constatés
-1. Boutons Précédent / Suivant non basés sur [Button](../button/button.md) (pas de variante icône seule).
-2. Nombre de semaines fixe (5).

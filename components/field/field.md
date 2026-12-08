@@ -34,7 +34,11 @@ tokens:
   - space/s
   - space/m
 related: [Slider]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Compteur « 0 / 0 » non exposé en propriété (texte modifiable dans le calque)."
 ---
+
 
 # Field
 
@@ -43,9 +47,20 @@ related: [Slider]
 ## Aperçu
 ![Field](/figma/field.png)
 
+## Anatomie
+![Anatomie annotée : Field](/figma/field-anatomie.png)
+
+1. Label (style Label).
+2. Champ : hauteur `control/height-m`, `radius/m`, padding `space/m`, icône gauche optionnelle, Valeur, chevron (Select).
+3. Pied : Aide (Caption) et compteur (Zone de texte).
+
+## En situation
+Barre de recherche de l’accueil Client.
+
+![En situation](/figma/field-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Saisie dans un formulaire ou une barre de recherche (Service, Dates, Lieu, Présentation).
-## Quand ne pas l'utiliser
 - ❌ Choix parmi peu d'options visibles → [Chip](../chip/chip.md) ou [Tabs](../tabs/tabs.md).
 
 ## À faire / À éviter
@@ -56,18 +71,6 @@ related: [Slider]
 - ❌ **Une erreur vague.** « Champ invalide » ne dit pas quoi faire.
 
   ![À éviter](/figma/field-a-eviter.png)
-
-## En situation
-Barre de recherche de l’accueil Client.
-
-![En situation](/figma/field-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Field](/figma/field-anatomie.png)
-
-1. Label (style Label).
-2. Champ : hauteur `control/height-m`, `radius/m`, padding `space/m`, icône gauche optionnelle, Valeur, chevron (Select).
-3. Pied : Aide (Caption) et compteur (Zone de texte).
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
@@ -81,7 +84,6 @@ Barre de recherche de l’accueil Client.
 | `Icône gauche` | BOOLEAN | true · false | true |
 | `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 
-## Usage
 - Largeur `layout/content/s` par défaut ; passer en remplissage dans une colonne.
 - Remplacer « Label », « Valeur », « Aide » et l'icône [Placeholder](../icon/icon.md) (ou désactiver `Icône gauche`).
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
@@ -89,6 +91,3 @@ Barre de recherche de l’accueil Client.
 ## Accessibilité
 - Label relié au champ (`for`/`id`).
 - Error : message explicite dans l'aide, pas seulement la couleur.
-
-## Écarts constatés
-1. Compteur « 0 / 0 » non exposé en propriété (texte modifiable dans le calque).

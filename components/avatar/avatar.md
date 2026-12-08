@@ -23,7 +23,12 @@ tokens:
   - icon/size-l
   - radius/full
 related: [Header, Card]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Pas de variante photo : à ajouter quand des images seront disponibles."
+  - "Tailles 40, 56, 72 et 120 px des maquettes ramenées à 3 tailles (32, 48, 64)."
 ---
+
 
 # Avatar
 
@@ -32,9 +37,19 @@ related: [Header, Card]
 ## Aperçu
 ![Avatar](/figma/avatar.png)
 
+## Anatomie
+![Anatomie annotée : Avatar](/figma/avatar-anatomie.png)
+
+1. Cercle `color/bg/accent`, taille `avatar/size-s|m|l` (32, 48, 64).
+2. Initiales (Caption, Label, Heading/H3 selon la taille) ou Icône/Utilisateur.
+
+## En situation
+Identité d’un pet sitter dans une carte.
+
+![En situation](/figma/avatar-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Identifier un client, un pet sitter ou un animal (liste, carte, profil, message).
-## Quand ne pas l'utiliser
 - ❌ Illustrer un service ou une rubrique → [Pastille icône](../pastille-icone/pastille-icone.md).
 
 ## À faire / À éviter
@@ -46,17 +61,6 @@ related: [Header, Card]
 
   ![À éviter](/figma/avatar-a-eviter.png)
 
-## En situation
-Identité d’un pet sitter dans une carte.
-
-![En situation](/figma/avatar-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Avatar](/figma/avatar-anatomie.png)
-
-1. Cercle `color/bg/accent`, taille `avatar/size-s|m|l` (32, 48, 64).
-2. Initiales (Caption, Label, Heading/H3 selon la taille) ou Icône/Utilisateur.
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -64,13 +68,8 @@ Identité d’un pet sitter dans une carte.
 | `Size` | VARIANT | S · M · L | S |
 | `Initiales` | TEXT | — | AB |
 
-## Usage
 - Remplacer « AB » par les vraies initiales (2 lettres).
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Si l'avatar est seul, fournir un texte alternatif (nom de la personne).
-
-## Écarts constatés
-1. Pas de variante photo : à ajouter quand des images seront disponibles.
-2. Tailles 40, 56, 72 et 120 px des maquettes ramenées à 3 tailles (32, 48, 64).

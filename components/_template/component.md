@@ -1,6 +1,7 @@
 ---
-name: ComponentName            # PascalCase, identique au composant Figma
+name: ComponentName            # identique au composant Figma
 type: component
+level: atome                   # atome | molécule | organisme
 status: draft                  # draft | beta | stable | deprecated
 depuis: 0.1.0                  # version du DS où le composant est apparu ; son historique est dans CHANGELOG.md
 figma:
@@ -13,40 +14,55 @@ code:
 tokens:                        # tokens sémantiques utilisés
   - color/action/primary
 related: []                    # composants liés
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
 
 # ComponentName
 
-> Une phrase : à quoi sert ce composant.
+> Une phrase : ce que fait le composant.
 
-## Quand l'utiliser
-- ✅ …
-## Quand ne pas l'utiliser
-- ❌ … → utiliser plutôt `AutreComposant`
+## Aperçu
+![ComponentName](/figma/<slug>.png)
 
 ## Anatomie
-1. Conteneur
-2. Libellé
-3. Icône (optionnelle)
+![Anatomie annotée : ComponentName](/figma/<slug>-anatomie.png)
 
-## Props / variantes
-| Prop | Type | Valeurs | Défaut | Propriété Figma |
-|---|---|---|---|---|
-| `variant` | enum | `primary` \| `secondary` | `primary` | `variant` |
-| `size` | enum | `sm` \| `md` \| `lg` | `md` | `size` |
+1. Premier repère : rôle et tokens.
+2. Deuxième repère.
 
-## États
-default · hover · focus · active · disabled · loading
+## En situation
+Une phrase de contexte.
+
+![En situation](/figma/<slug>-en-situation.png)
+
+## Quand l'utiliser
+- ✅ Cas d'usage.
+- ❌ Cas où un autre composant convient → [AutreComposant](../autre/autre.md).
+
+## À faire / À éviter
+- ✅ **Règle.** Explication.
+
+  ![À faire](/figma/<slug>-a-faire.png)
+
+- ❌ **Erreur courante.** Explication.
+
+  ![À éviter](/figma/<slug>-a-eviter.png)
+
+## Propriétés
+| Propriété Figma | Type | Valeurs | Défaut |
+|---|---|---|---|
+| `Type` | VARIANT | `A` · `B` | `A` |
 
 ## Accessibilité
-- Rôle :
-- Clavier :
-- Lecteur d'écran :
+- Rôle, clavier, libellé accessible.
 
-## Contenu
-- Règles de libellé :
+::: details Spécifications
+### Tokens
+Détail par taille, type ou état si utile.
 
-## Exemple
+### Exemple
 ```tsx
-<ComponentName variant="primary">Libellé</ComponentName>
+<ComponentName>Libellé</ComponentName>
 ```
+:::

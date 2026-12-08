@@ -20,7 +20,10 @@ tokens:
   - space/2xs
   - space/xs
 related: [Button]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
+
 
 # Section header
 
@@ -29,9 +32,19 @@ related: [Button]
 ## Aperçu
 ![Section header](/figma/section-header.png)
 
+## Anatomie
+![Anatomie annotée : Section header](/figma/section-header-anatomie.png)
+
+1. Titre (Heading/H2), Description (Body/Regular, masquable).
+2. Slot Action : [Button](../button/button.md) recommandé (Ghost par défaut).
+
+## En situation
+Au-dessus de la rangée de cartes de l’accueil.
+
+![En situation](/figma/section-header-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ En tête d'une section de page (Pet sitters recommandés + Tout voir).
-## Quand ne pas l'utiliser
 - ❌ Titre de page → [Header](../header/header.md) (mobile) ou titre de page dans le contenu.
 
 ## À faire / À éviter
@@ -43,17 +56,6 @@ related: [Button]
 
   ![À éviter](/figma/section-header-a-eviter.png)
 
-## En situation
-Au-dessus de la rangée de cartes de l’accueil.
-
-![En situation](/figma/section-header-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Section header](/figma/section-header-anatomie.png)
-
-1. Titre (Heading/H2), Description (Body/Regular, masquable).
-2. Slot Action : [Button](../button/button.md) recommandé (Ghost par défaut).
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -62,13 +64,9 @@ Au-dessus de la rangée de cartes de l’accueil.
 | `Afficher description` | BOOLEAN | true · false | true |
 | `Action` | SLOT | — | [Button](../button/button.md) recommandé |
 
-## Usage
 - Largeur `layout/content/fill`.
 - Vider le slot Action s'il n'y a pas d'action. Remplacer « Titre » et « Description ».
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Titre en `h2` dans la hiérarchie de la page.
-
-## Écarts constatés
-Aucun.

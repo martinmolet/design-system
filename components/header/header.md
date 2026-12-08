@@ -42,34 +42,21 @@ tokens:
   - icon/size-s
   - icon/size-m
 related: [Icon, _Header/Lien]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Pas d'état Hover ni Focus sur `_Header/Lien` (absents des maquettes). À ajouter pour respecter Rules/04 (focus visible)."
+  - "Padding vertical : `space/m` (16 / 12). Les maquettes mobiles utilisaient 8 px ; la barre mobile est donc un peu plus haute."
+  - "Badge Pro manuel : il dépend de l'espace (Pet sitter) mais reste une propriété. Il pourrait être automatisé par une variable booléenne dans la collection Espace, ce qui demande d'assouplir Rules/01 (seules Sémantique et Responsive sont autorisées)."
+  - "Avatar provisoire : cercle + Icône/Utilisateur en attendant un composant Avatar."
 ---
+
 
 # Header
 
-> En-tête de toutes les pages. **Un seul composant pour desktop et mobile** : il s'adapte tout seul au mode Responsive de la frame qui le contient.
+> En-tête de toutes les pages. **Un seul composant pour desktop et mobile** : il s'adapte tout seul au mode Responsive de l'écran.
 
 ## Aperçu
 ![Header](/figma/header.png)
-
-## Principe d'automatisation (hérité d'AVENIR)
-Le composant ne choisit rien : ce sont les variables qui décident.
-
-| Ce qui change | Piloté par | Desktop | Mobile |
-|---|---|---|---|
-| Largeur | `layout/content/full` | 1440 | 375 |
-| Marges latérales | `layout/margin` | 108 | 16 |
-| Navigation | `device/desktop-only` (visibilité) | visible | masquée |
-| Espace flexible (pousse les actions à droite) | `device/mobile-only` | masqué | visible |
-| Logo / titre (variante `Titre`) | `device/desktop-only` / `device/mobile-only` | logo | titre + retour |
-| Couleurs (marque, avatar) | mode Espace | violet | vert (Pet sitter) |
-
-**Règle d'usage : laisser le Header en mode Auto** et changer le mode Responsive de la **frame** (l'écran), jamais celui du composant.
-
-## Quand l'utiliser
-- ✅ En haut de chaque écran, Client comme Pet sitter.
-## Quand ne pas l'utiliser
-- ❌ Dans une modale ou un panneau latéral → en-tête de la modale (à venir).
-- ❌ Pour une barre d'onglets en bas de l'écran mobile → composant dédié (à venir).
 
 ## Anatomie
 ![Anatomie annotée : Header](/figma/header-anatomie.png)
@@ -79,6 +66,17 @@ Le composant ne choisit rien : ce sont les variables qui décident.
 3. **Navigation** — slot natif Figma (desktop uniquement), 5 instances de `_Header/Lien` par défaut.
 4. **Espace** — calque flexible, mobile uniquement.
 5. **Actions** — `Notifications` (Icône/Notification) et `Avatar` (`control/touch-target`, `color/bg/accent`).
+
+## En situation
+À compléter.
+
+## Quand l'utiliser
+- ✅ En haut de chaque écran, Client comme Pet sitter. Il est déjà dans [Template/Page](../../patterns/page/page.md) : pas besoin de le poser à la main.
+- ❌ Dans une modale ou un panneau latéral → en-tête de la modale (à venir).
+- ❌ Pour une barre d'onglets en bas de l'écran mobile → composant dédié (à venir).
+
+## À faire / À éviter
+À compléter.
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
@@ -95,7 +93,7 @@ Le composant ne choisit rien : ce sont les variables qui décident.
 
 Les libellés des liens (« Label ») se modifient directement dans chaque instance de `_Header/Lien`. **Ils doivent toujours être remplacés.**
 
-## Utiliser le slot Navigation
+### Utiliser le slot Navigation
 La navigation est un **slot natif Figma** : on y met autant de liens que nécessaire.
 1. Sélectionner le slot `Navigation` dans l'instance du Header.
 2. Ajouter un lien : `_Header/Lien` est proposé en premier (composant recommandé, *preferred instance*).
@@ -104,7 +102,7 @@ La navigation est un **slot natif Figma** : on y met autant de liens que nécess
 
 Le slot est masqué en mobile (`device/desktop-only`).
 
-## Sous-composant `_Header/Lien`
+### Sous-composant `_Header/Lien`
 | Propriété | Valeurs | Défaut |
 |---|---|---|
 | `Label` | texte | « Label » |
@@ -117,13 +115,23 @@ Un seul lien `Actif` par Header : celui de la page courante.
 - `Retour`, `Notifications` et `Avatar` sont des boutons icône : libellé accessible obligatoire.
 - Avatar : zone cliquable = `control/touch-target` (40 / 44).
 
-## Écarts constatés
-1. **Pas d'état Hover ni Focus** sur `_Header/Lien` (absents des maquettes). À ajouter pour respecter Rules/04 (focus visible).
-2. **Padding vertical** : `space/m` (16 / 12). Les maquettes mobiles utilisaient 8 px ; la barre mobile est donc un peu plus haute.
-3. **Badge Pro manuel** : il dépend de l'espace (Pet sitter) mais reste une propriété. Il pourrait être automatisé par une variable booléenne dans la collection Espace, ce qui demande d'assouplir Rules/01 (seules Sémantique et Responsive sont autorisées).
-4. **Avatar provisoire** : cercle + Icône/Utilisateur en attendant un composant Avatar.
+::: details Spécifications
+### Principe d'automatisation (hérité d'AVENIR)
+Le composant ne choisit rien : ce sont les variables qui décident.
 
-## Exemple
+| Ce qui change | Piloté par | Desktop | Mobile |
+|---|---|---|---|
+| Largeur | `layout/content/full` | 1440 | 375 |
+| Marges latérales | `layout/margin` | 108 | 16 |
+| Navigation | `device/desktop-only` (visibilité) | visible | masquée |
+| Espace flexible (pousse les actions à droite) | `device/mobile-only` | masqué | visible |
+| Logo / titre (variante `Titre`) | `device/desktop-only` / `device/mobile-only` | logo | titre + retour |
+| Couleurs (marque, avatar) | mode Espace | violet | vert (Pet sitter) |
+
+**Règle d'usage : laisser le Header en mode Auto** et changer le mode Responsive de la **frame** (l'écran), jamais celui du composant.
+
+### Exemple
 ```tsx
 <Header mobileContent="title" title="Calendrier" showBack />
 ```
+:::

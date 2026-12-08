@@ -24,7 +24,11 @@ tokens:
   - space/2xs
   - space/xs
 related: [Chip, Callout]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Icônes des tons feedback colorées en `color/feedback/*` : pas de `color/icon/feedback-*` (Rules/01)."
 ---
+
 
 # Badge
 
@@ -33,9 +37,19 @@ related: [Chip, Callout]
 ## Aperçu
 ![Badge](/figma/badge.png)
 
+## Anatomie
+![Anatomie annotée : Badge](/figma/badge-anatomie.png)
+
+1. Pilule `radius/full`, padding `space/xs` / `space/2xs`.
+2. Icône optionnelle (`Icône gauche`), Label (style Label).
+
+## En situation
+Statut d’une réservation dans une carte.
+
+![En situation](/figma/badge-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Afficher un statut (Confirmée, Expire demain) ou une caractéristique (Vérifiée, Jardin clos).
-## Quand ne pas l'utiliser
 - ❌ Filtre cliquable → [Chip](../chip/chip.md).
 - ❌ Message long → [Callout](../callout/callout.md).
 
@@ -48,17 +62,6 @@ related: [Chip, Callout]
 
   ![À éviter](/figma/badge-a-eviter.png)
 
-## En situation
-Statut d’une réservation dans une carte.
-
-![En situation](/figma/badge-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Badge](/figma/badge-anatomie.png)
-
-1. Pilule `radius/full`, padding `space/xs` / `space/2xs`.
-2. Icône optionnelle (`Icône gauche`), Label (style Label).
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -67,13 +70,9 @@ Statut d’une réservation dans une carte.
 | `Icône gauche` | BOOLEAN | true · false | false |
 | `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 
-## Usage
 - Choisir le Ton selon le sens : Succès, Attention, Erreur, Info, Marque, Neutre.
 - Remplacer « Label » et, si l'icône est affichée, le [Placeholder](../icon/icon.md).
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Le ton ne doit pas être la seule information : le libellé doit être explicite.
-
-## Écarts constatés
-1. Icônes des tons feedback colorées en `color/feedback/*` : pas de `color/icon/feedback-*` (Rules/01).

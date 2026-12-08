@@ -27,7 +27,10 @@ tokens:
   - color/text/subtle
   - border/width-strong
 related: [Calendar]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
+
 
 # Légende
 
@@ -36,9 +39,19 @@ related: [Calendar]
 ## Aperçu
 ![Légende](/figma/legende.png)
 
+## Anatomie
+![Anatomie annotée : Légende](/figma/legende-anatomie.png)
+
+1. Pastille `icon/size-s`, `radius/s`, couleurs identiques à _Calendar/Jour.
+2. Label (Caption).
+
+## En situation
+Sous le calendrier des disponibilités.
+
+![En situation](/figma/legende-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Sous un [Calendar](../calendar/calendar.md), pour expliquer les états des jours.
-## Quand ne pas l'utiliser
 - ❌ Statut d'un élément → [Badge](../badge/badge.md).
 
 ## À faire / À éviter
@@ -46,29 +59,14 @@ related: [Calendar]
 
   ![À faire](/figma/legende-a-faire.png)
 
-## En situation
-Sous le calendrier des disponibilités.
-
-![En situation](/figma/legende-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Légende](/figma/legende-anatomie.png)
-
-1. Pastille `icon/size-s`, `radius/s`, couleurs identiques à _Calendar/Jour.
-2. Label (Caption).
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
 | `État` | VARIANT | Sélectionné · Période · Aujourd’hui · Passé · Disponible · Réservé · Indisponible · Non renseigné | Sélectionné |
 | `Label` | TEXT | — | Label |
 
-## Usage
 - Une Légende par état utilisé dans le calendrier. Remplacer « Label ».
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Les états du calendrier doivent aussi être lisibles sans couleur (libellé, `aria-label`).
-
-## Écarts constatés
-Aucun.

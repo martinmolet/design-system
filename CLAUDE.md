@@ -10,7 +10,7 @@ Lire `Rules/` dans l'ordre numérique, en commençant par `Rules/README.md` (qui
 - `tokens/` est généré depuis Figma : on modifie Figma, puis on lance `python3 scripts/build_tokens_from_figma.py`. Une modification à la main serait écrasée au prochain export.
 - En cas de doute sur une valeur ou une propriété, vérifier dans Figma via le MCP Figma (`get_variable_defs`, `get_design_context` sur le `figma.node` du frontmatter).
 - Ordre de priorité des sources : `Rules/`, puis Figma « Lib », puis `tokens/`, puis `components/` et `patterns/`, puis zeroheight (https://zeroheight.com/5030118b7/, lisible via le MCP zeroheight).
-- Si Figma et une fiche divergent, Figma a raison : noter l'écart dans la section « Écarts constatés » de la fiche.
+- Si Figma et une fiche divergent, Figma a raison : noter l'écart dans la liste `ecarts` du frontmatter de la fiche (non affichée sur le site).
 
 ## Conventions
 - Documentation en français ; noms de tokens et de propriétés identiques à Figma.

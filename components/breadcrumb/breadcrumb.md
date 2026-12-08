@@ -19,7 +19,10 @@ tokens:
   - icon/size-s
   - space/2xs
 related: [Header]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
+
 
 # Breadcrumb
 
@@ -28,9 +31,18 @@ related: [Header]
 ## Aperçu
 ![Breadcrumb](/figma/breadcrumb.png)
 
+## Anatomie
+![Anatomie annotée : Breadcrumb](/figma/breadcrumb-anatomie.png)
+
+1. Slot Niveaux : instances de _Breadcrumb/Niveau (Caption, séparateur Icône/Chevron droite).
+
+## En situation
+En haut d’une fiche de détail, au-dessus du titre.
+
+![En situation](/figma/breadcrumb-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Pages de détail (fiche pet sitter depuis la recherche).
-## Quand ne pas l'utiliser
 - ❌ Navigation principale → [Header](../header/header.md).
 
 ## À faire / À éviter
@@ -41,16 +53,6 @@ related: [Header]
 - ❌ **Un seul niveau.** Avec un seul niveau, le fil d’Ariane n’apporte rien : le retirer.
 
   ![À éviter](/figma/breadcrumb-a-eviter.png)
-
-## En situation
-En haut d’une fiche de détail, au-dessus du titre.
-
-![En situation](/figma/breadcrumb-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Breadcrumb](/figma/breadcrumb-anatomie.png)
-
-1. Slot Niveaux : instances de _Breadcrumb/Niveau (Caption, séparateur Icône/Chevron droite).
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
@@ -63,12 +65,8 @@ En haut d’une fiche de détail, au-dessus du titre.
 | `State` | VARIANT | Lien · Courant | Lien |
 | `Label` | TEXT | — | Label |
 
-## Usage
 - Ajouter les niveaux dans le slot ; le dernier en State=Courant. Remplacer « Label ».
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - `nav` avec `aria-label="Fil d'Ariane"`, dernier niveau `aria-current="page"`.
-
-## Écarts constatés
-Aucun.

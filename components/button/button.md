@@ -42,7 +42,14 @@ tokens:
   - icon/size-s
   - icon/size-m
 related: [Icon]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Taille S sous la cible tactile. `control/height-s` vaut 36 px desktop / 40 px mobile, alors que Rules/04 exige `control/touch-target` (40 / 44). À trancher : agrandir la zone cliquable (padding invisible) ou relever `control/height-s`."
+  - "Icône Disabled hors scope. Les icônes des variantes Disabled utilisent `color/text/disabled`, car aucun `color/icon/disabled` n'existe. Rules/01 réserve `color/icon/*` aux icônes : token à créer dans Figma."
+  - "Ghost Hover / Pressed en Clair · Client. `color/text/brand` sur `color/bg/subtle` (4,0:1) et sur `color/bg/subtle-pressed` (3,3:1) passe sous 4,5:1."
+  - "Ghost Pressed invisible en Sombre · Pet sitter. `color/bg/subtle-pressed` = `color/bg/subtle` (#052A20) : aucun retour visuel entre Hover et Pressed. Historique : le 2026-12-04, taille par défaut M ; états Pressed et Focus ajoutés ; icône par défaut `Plus` remplacée par `Placeholder` ; liaison de la propriété `Label` et des propriétés d'icône rétablie sur les 18 variantes Pressed et Focus (les surcharges n'y étaient pas transmises)."
 ---
+
 
 # Button
 
@@ -53,12 +60,22 @@ related: [Icon]
 
 Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit automatiquement les modes **Desktop / Mobile**, **Clair / Sombre** et **Client / Pet sitter**, sans rien redessiner.
 
+## Anatomie
+![Anatomie annotée : Button](/figma/button-anatomie.png)
+
+1. **Icône** (optionnelle) — instance de la page Icônes, `icon/size-s` (S, M) ou `icon/size-m` (L), couleur `color/icon/*` assortie au texte (voir « Tokens par type »).
+2. **Label** — style `Label` en S, `Body/Bold` en M et L.
+3. **Conteneur** — `radius/full`, fond ou contour selon le Type.
+
+## En situation
+Actions d’une carte de demande côté Pet sitter.
+
+![En situation](/figma/button-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ `Primary` : l'action principale de l'écran (« Réserver », « Envoyer la demande »).
 - ✅ `Secondary` : action alternative de même niveau (« Annuler », « Voir le profil »).
 - ✅ `Ghost` : action tertiaire, peu prioritaire, ou dans une zone dense.
-
-## Quand ne pas l'utiliser
 - ❌ Deux `Primary` côte à côte → passer l'un en `Secondary`.
 - ❌ Pour naviguer vers une autre page dans un texte → utiliser un lien (`color/text/link`).
 - ❌ Pour filtrer ou sélectionner une option → utiliser un **[Chip](../chip/chip.md)**.
@@ -73,18 +90,6 @@ Hauteur, padding, radius et couleurs sont liés aux variables : le bouton suit a
 
   ![À éviter](/figma/button-a-eviter.png)
 
-## En situation
-Actions d’une carte de demande côté Pet sitter.
-
-![En situation](/figma/button-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Button](/figma/button-anatomie.png)
-
-1. **Icône** (optionnelle) — instance de la page Icônes, `icon/size-s` (S, M) ou `icon/size-m` (L), couleur `color/icon/*` assortie au texte (voir « Tokens par type »).
-2. **Label** — style `Label` en S, `Body/Bold` en M et L.
-3. **Conteneur** — `radius/full`, fond ou contour selon le Type.
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut | Prop code |
 |---|---|---|---|---|
@@ -97,14 +102,21 @@ Actions d’une carte de demande côté Pet sitter.
 
 **Valeurs par défaut neutres.** Le label « Label » et l'icône `Icône/Placeholder` (carré pointillé) sont des valeurs de remplissage : **ils doivent toujours être remplacés** à l'usage. Un bouton livré avec « Label » ou le [Placeholder](../icon/icon.md) est une erreur.
 
-## Tokens par taille
+## Accessibilité
+- Rôle `button` ; activable au clavier (Entrée, Espace).
+- Bouton icône seule : libellé accessible obligatoire.
+- Zone cliquable ≥ `control/touch-target` (Rules/04). La taille S (36 / 40) est en dessous : prévoir une zone cliquable élargie.
+- Le libellé commence par un verbe à l'infinitif (Rules/05) : « Réserver », pas « Réservation ».
+
+::: details Spécifications
+### Tokens par taille
 | Size | Hauteur | Padding horizontal | Gap | Icône | Style texte |
 |---|---|---|---|---|---|
 | S | `control/height-s` (36 / 40 mobile) | `space/m` | `space/2xs` | `icon/size-s` | `Label` |
 | M | `control/height-m` (44 / 48 mobile) | `space/l` | `space/xs` | `icon/size-s` | `Body/Bold` |
 | L | `control/height-l` (56) | `space/xl` | `space/xs` | `icon/size-m` | `Body/Bold` |
 
-## Tokens par type
+### Tokens par type
 | Type | Fond | Contour | Texte | Icône |
 |---|---|---|---|---|
 | Primary | `color/action/primary` → Hover `-hover` → Pressed `-pressed` | — | `color/text/on-action` | `color/icon/on-action` |
@@ -118,9 +130,9 @@ Actions d’une carte de demande côté Pet sitter.
 | Secondary | transparent | `color/border/default`, `border/width-strong` | `color/text/disabled` | `color/text/disabled` ⚠️ |
 | Ghost | transparent | — | `color/text/disabled` | `color/text/disabled` ⚠️ |
 
-⚠️ Voir « Écarts constatés » : il n'existe pas de `color/icon/disabled`.
+⚠️ Il n'existe pas encore de `color/icon/disabled` : les icônes Disabled utilisent `color/text/disabled`.
 
-## Valeurs résolues
+### Valeurs résolues
 Lues dans `tokens/` (générés depuis Figma le 2026-12-04). Pour information seulement : le code utilise toujours les tokens, jamais ces valeurs.
 
 | Token | Clair · Client | Clair · Pet sitter | Sombre · Client | Sombre · Pet sitter |
@@ -139,7 +151,7 @@ Lues dans `tokens/` (générés depuis Figma le 2026-12-04). Pour information se
 | `color/text/brand` | #6C4CF5 | #0D7556 | #B8A4FA | #72E8BE |
 | `color/text/disabled` | #9A93B8 | #9A93B8 | #5B5280 | #5B5280 |
 
-## Contrastes (WCAG 2.2)
+### Contrastes (WCAG 2.2)
 Seuils : 4,5:1 pour le texte (taille normale), 3:1 pour les contours et l'anneau de focus. Fond de page = `color/bg/canvas`.
 
 | Paire | Clair · Client | Clair · Pet sitter | Sombre · Client | Sombre · Pet sitter |
@@ -156,18 +168,12 @@ Seuils : 4,5:1 pour le texte (taille normale), 3:1 pour les contours et l'anneau
 
 Les états Disabled (≈ 2:1) sont exemptés par WCAG (composant inactif).
 
-## États
+### États
 `Default` · `Hover` · `Pressed` · `Focus` · `Disabled` — 3 types × 3 tailles × 5 états = **45 variantes**.
 
 **Focus** : anneau extérieur (calque « Focus ring ») décalé de 2 px, trait `border/width-strong` en `color/border/focus`, rayon `radius/full`. Il suit la taille du bouton (contraintes Stretch). En code : `outline: var(--border-width-strong) solid var(--color-border-focus); outline-offset: 2px;` sur `:focus-visible`.
 
-## Accessibilité
-- Rôle `button` ; activable au clavier (Entrée, Espace).
-- Bouton icône seule : libellé accessible obligatoire.
-- Zone cliquable ≥ `control/touch-target` (Rules/04). La taille S est en dessous : voir « Écarts constatés ».
-- Le libellé commence par un verbe à l'infinitif (Rules/05) : « Réserver », pas « Réservation ».
-
-## Règles pour la génération par IA
+### Règles pour la génération par IA
 1. N'utiliser que les valeurs de propriétés listées ci-dessus, avec leurs noms Figma exacts.
 2. Toujours remplacer « Label » par un vrai libellé (verbe à l'infinitif) et le [Placeholder](../icon/icon.md) par une icône métier, ou désactiver `Icône gauche`.
 3. Un seul `Primary` par écran ; les autres actions en `Secondary` ou `Ghost`.
@@ -176,15 +182,8 @@ Les états Disabled (≈ 2:1) sont exemptés par WCAG (composant inactif).
 6. En code, ne pas créer de variante `disabled` visuelle : utiliser l'attribut `disabled`.
 7. Ne pas utiliser `Ghost` sur un fond `color/bg/subtle` en Clair · Client (contraste insuffisant).
 
-## Écarts constatés
-1. **Taille S sous la cible tactile.** `control/height-s` vaut 36 px desktop / 40 px mobile, alors que Rules/04 exige `control/touch-target` (40 / 44). À trancher : agrandir la zone cliquable (padding invisible) ou relever `control/height-s`.
-2. **Icône Disabled hors scope.** Les icônes des variantes Disabled utilisent `color/text/disabled`, car aucun `color/icon/disabled` n'existe. Rules/01 réserve `color/icon/*` aux icônes : token à créer dans Figma.
-3. **Ghost Hover / Pressed en Clair · Client.** `color/text/brand` sur `color/bg/subtle` (4,0:1) et sur `color/bg/subtle-pressed` (3,3:1) passe sous 4,5:1.
-4. **Ghost Pressed invisible en Sombre · Pet sitter.** `color/bg/subtle-pressed` = `color/bg/subtle` (#052A20) : aucun retour visuel entre Hover et Pressed.
-
-Historique : le 2026-12-04, taille par défaut M ; états Pressed et Focus ajoutés ; icône par défaut `Plus` remplacée par `Placeholder` ; liaison de la propriété `Label` et des propriétés d'icône rétablie sur les 18 variantes Pressed et Focus (les surcharges n'y étaient pas transmises).
-
-## Exemple
+### Exemple
 ```tsx
 <Button variant="primary" size="m" iconLeft={<Icon name="calendrier" />}>Réserver</Button>
 ```
+:::

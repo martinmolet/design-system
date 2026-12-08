@@ -23,7 +23,10 @@ tokens:
   - color/icon/default
   - radius/m
 related: [Avatar, Card]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
+
 
 # Pastille icône
 
@@ -32,9 +35,19 @@ related: [Avatar, Card]
 ## Aperçu
 ![Pastille icône](/figma/pastille-icone.png)
 
+## Anatomie
+![Anatomie annotée : Pastille icône](/figma/pastille-icone-anatomie.png)
+
+1. Carré `control/height-s` (M) ou `control/height-m` (L), `radius/m`.
+2. Icône `icon/size-s` ou `icon/size-m`.
+
+## En situation
+Carte de service sur l’accueil Client.
+
+![En situation](/figma/pastille-icone-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ En tête d'une [Card](../card/card.md) de service ou de statistique.
-## Quand ne pas l'utiliser
 - ❌ Représenter une personne → [Avatar](../avatar/avatar.md).
 - ❌ Bouton icône cliquable → [Button](../button/button.md).
 
@@ -47,17 +60,6 @@ related: [Avatar, Card]
 
   ![À éviter](/figma/pastille-icone-a-eviter.png)
 
-## En situation
-Carte de service sur l’accueil Client.
-
-![En situation](/figma/pastille-icone-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Pastille icône](/figma/pastille-icone-anatomie.png)
-
-1. Carré `control/height-s` (M) ou `control/height-m` (L), `radius/m`.
-2. Icône `icon/size-s` ou `icon/size-m`.
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -65,12 +67,8 @@ Carte de service sur l’accueil Client.
 | `Size` | VARIANT | M · L | M |
 | `Icône` | INSTANCE_SWAP | — | [Placeholder](../icon/icon.md) |
 
-## Usage
 - Remplacer l'icône [Placeholder](../icon/icon.md) via la propriété Icône.
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Décorative : `aria-hidden` si le texte voisin suffit.
-
-## Écarts constatés
-Aucun.

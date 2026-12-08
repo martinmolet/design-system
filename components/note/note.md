@@ -19,7 +19,10 @@ tokens:
   - color/text/subtle
   - space/2xs
 related: [Avatar, Card]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
+
 
 # Note
 
@@ -27,6 +30,17 @@ related: [Avatar, Card]
 
 ## Aperçu
 ![Note](/figma/note.png)
+
+## Anatomie
+![Anatomie annotée : Note](/figma/note-anatomie.png)
+
+1. Icône/Étoile `icon/size-s` `color/icon/brand`.
+2. Valeur (Body/Bold), Détail (Caption).
+
+## En situation
+Sous le nom d’un pet sitter.
+
+![En situation](/figma/note-en-situation.png)
 
 ## Quand l'utiliser
 - ✅ Afficher la note d'un pet sitter avec le nombre d'avis.
@@ -40,17 +54,6 @@ related: [Avatar, Card]
 
   ![À éviter](/figma/note-a-eviter.png)
 
-## En situation
-Sous le nom d’un pet sitter.
-
-![En situation](/figma/note-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Note](/figma/note-anatomie.png)
-
-1. Icône/Étoile `icon/size-s` `color/icon/brand`.
-2. Valeur (Body/Bold), Détail (Caption).
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -58,12 +61,8 @@ Sous le nom d’un pet sitter.
 | `Détail` | TEXT | — | Détail |
 | `Afficher détail` | BOOLEAN | true · false | true |
 
-## Usage
 - Remplacer « 0,0 » et « Détail » (ex. « (48 avis) »).
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Texte alternatif complet : « Note 4,9 sur 5, 48 avis ».
-
-## Écarts constatés
-Aucun.

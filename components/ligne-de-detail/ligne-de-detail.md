@@ -21,7 +21,10 @@ tokens:
   - space/m
   - space/s
 related: [Card]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts: []
 ---
+
 
 # Ligne de détail
 
@@ -29,6 +32,17 @@ related: [Card]
 
 ## Aperçu
 ![Ligne de détail](/figma/ligne-de-detail.png)
+
+## Anatomie
+![Anatomie annotée : Ligne de détail](/figma/ligne-de-detail-anatomie.png)
+
+1. Label (Body/Regular) et Valeur (Body/Bold).
+2. Type Total : bordure haute, Label en Body/Bold, Valeur en Heading/H3.
+
+## En situation
+Détail du prix dans la carte de réservation.
+
+![En situation](/figma/ligne-de-detail-en-situation.png)
 
 ## Quand l'utiliser
 - ✅ Détail d'un prix, récapitulatif de réservation.
@@ -42,17 +56,6 @@ related: [Card]
 
   ![À éviter](/figma/ligne-de-detail-a-eviter.png)
 
-## En situation
-Détail du prix dans la carte de réservation.
-
-![En situation](/figma/ligne-de-detail-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Ligne de détail](/figma/ligne-de-detail-anatomie.png)
-
-1. Label (Body/Regular) et Valeur (Body/Bold).
-2. Type Total : bordure haute, Label en Body/Bold, Valeur en Heading/H3.
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
@@ -60,13 +63,9 @@ Détail du prix dans la carte de réservation.
 | `Label` | TEXT | — | Label |
 | `Valeur` | TEXT | — | Valeur |
 
-## Usage
 - Empiler des lignes Default puis une ligne Total.
 - Largeur `layout/content/s` par défaut, ou remplissage.
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - En code, préférer une liste de définitions (`dl`).
-
-## Écarts constatés
-Aucun.

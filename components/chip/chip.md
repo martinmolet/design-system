@@ -27,7 +27,11 @@ tokens:
   - space/2xs
   - space/m
 related: [Badge, Tabs]
+# Écarts Figma ↔ fiche : lus par l'IA et le cockpit, non affichés sur le site.
+ecarts:
+  - "Hauteur `control/height-s` sous la cible tactile de Rules/04."
 ---
+
 
 # Chip
 
@@ -36,9 +40,19 @@ related: [Badge, Tabs]
 ## Aperçu
 ![Chip](/figma/chip.png)
 
+## Anatomie
+![Anatomie annotée : Chip](/figma/chip-anatomie.png)
+
+1. Hauteur `control/height-s`, padding `space/m`, pilule `radius/full`.
+2. Label.
+
+## En situation
+Filtre par service dans la recherche.
+
+![En situation](/figma/chip-en-situation.png)
+
 ## Quand l'utiliser
 - ✅ Filtrer des résultats (type de service, note minimum). Plusieurs Chips peuvent être sélectionnés.
-## Quand ne pas l'utiliser
 - ❌ Statut non cliquable → [Badge](../badge/badge.md).
 - ❌ Choix exclusif entre vues → [Tabs](../tabs/tabs.md).
 
@@ -51,30 +65,15 @@ related: [Badge, Tabs]
 
   ![À éviter](/figma/chip-a-eviter.png)
 
-## En situation
-Filtre par service dans la recherche.
-
-![En situation](/figma/chip-en-situation.png)
-
-## Anatomie
-![Anatomie annotée : Chip](/figma/chip-anatomie.png)
-
-1. Hauteur `control/height-s`, padding `space/m`, pilule `radius/full`.
-2. Label.
-
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |
 |---|---|---|---|
 | `State` | VARIANT | Default · Hover · Selected · Focus | Default |
 | `Label` | TEXT | — | Label |
 
-## Usage
 - Selected : fond `color/action/primary`. Remplacer « Label ».
 - Valeurs par défaut neutres (« Label », « Titre », [Placeholder](../icon/icon.md)…) : **toujours les remplacer**.
 
 ## Accessibilité
 - Rôle checkbox ou bouton à bascule (`aria-pressed`).
 - Hauteur S (36 / 40) sous `control/touch-target` : prévoir une zone cliquable élargie.
-
-## Écarts constatés
-1. Hauteur `control/height-s` sous la cible tactile de Rules/04.
