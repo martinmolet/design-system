@@ -1,0 +1,139 @@
+{
+  "page": "Progression",
+  "slug": "progression",
+  "titre": "Progression",
+  "intro": "Avancement vers un objectif chiffré, en forme Linéaire ou Demi-cercle.",
+  "apercu": {
+    "key": "9e1a01ec989c87d1bd9e479f6a8bb20a45776cbc",
+    "set": true,
+    "props": {
+      "Forme": "Demi-cercle",
+      "Avancement": "80 %",
+      "Label": "486 € sur 650 €",
+      "Valeur": "75 %"
+    }
+  },
+  "anatomieVisuels": [
+    {
+      "key": "9e1a01ec989c87d1bd9e479f6a8bb20a45776cbc",
+      "set": true,
+      "props": {
+        "Forme": "Linéaire",
+        "Avancement": "80 %",
+        "Label": "Objectif du mois",
+        "Valeur": "75 %"
+      }
+    },
+    {
+      "key": "9e1a01ec989c87d1bd9e479f6a8bb20a45776cbc",
+      "set": true,
+      "props": {
+        "Forme": "Demi-cercle",
+        "Avancement": "80 %",
+        "Label": "486 € sur 650 €",
+        "Valeur": "75 %"
+      }
+    }
+  ],
+  "anatomie": [
+    {
+      "visuel": 0,
+      "cible": "En-tête",
+      "cote": "top",
+      "fx": 0.2,
+      "fy": 0,
+      "texte": "Linéaire · En-tête : Label et Valeur."
+    },
+    {
+      "visuel": 0,
+      "cible": "Piste",
+      "cote": "right",
+      "fx": 0.97,
+      "fy": 0.5,
+      "texte": "Linéaire · Piste, color/data/track."
+    },
+    {
+      "visuel": 0,
+      "cible": "Piste > Remplissage",
+      "cote": "left",
+      "fx": 0,
+      "texte": "Linéaire · Remplissage, color/data/series-1."
+    },
+    {
+      "visuel": 1,
+      "cible": "Visuel",
+      "cote": "left",
+      "fx": 0.06,
+      "fy": 0.85,
+      "texte": "Demi-cercle · Visuel : piste et progression."
+    },
+    {
+      "visuel": 1,
+      "cible": "Visuel > Centre",
+      "cote": "right",
+      "fx": 1,
+      "texte": "Demi-cercle · Centre : Valeur et Label."
+    }
+  ],
+  "aFaire": {
+    "titre": "la valeur écrite",
+    "texte": "« 75 % » dans Valeur, « 486 € sur 650 € » dans Label.",
+    "visuel": {
+      "key": "9e1a01ec989c87d1bd9e479f6a8bb20a45776cbc",
+      "set": true,
+      "props": {
+        "Forme": "Linéaire",
+        "Avancement": "80 %",
+        "Label": "486 € sur 650 €",
+        "Valeur": "75 %"
+      }
+    }
+  },
+  "aEviter": {
+    "titre": "changer la couleur du remplissage",
+    "texte": "Elle suit color/data/series-1 ; un message d’état passe par un Callout.",
+    "visuel": {
+      "key": "9e1a01ec989c87d1bd9e479f6a8bb20a45776cbc",
+      "set": true,
+      "props": {
+        "Forme": "Linéaire",
+        "Avancement": "30 %",
+        "Label": "195 € sur 650 €",
+        "Valeur": "30 %"
+      },
+      "children": {
+        "Piste > Remplissage": {
+          "fillVariable": "baca39e5a52981cea6583f21786d03f35242b7d7"
+        }
+      }
+    }
+  },
+  "situation": {
+    "texte": "Objectif de revenus du mois dans le tableau de bord Pet sitter.",
+    "visuel": {
+      "key": "a6258363df945ba48d5ce41fd384a2a038816d7b",
+      "set": true,
+      "largeur": "contenu",
+      "slots": {
+        "Contenu": {
+          "vider": true,
+          "items": [
+            {
+              "key": "9e1a01ec989c87d1bd9e479f6a8bb20a45776cbc",
+              "set": true,
+              "props": {
+                "Forme": "Demi-cercle",
+                "Avancement": "80 %",
+                "Label": "486 € sur 650 €",
+                "Valeur": "75 %"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "modes": {
+      "Thème": "Pet sitter"
+    }
+  }
+}

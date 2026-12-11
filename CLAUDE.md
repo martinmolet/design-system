@@ -26,6 +26,7 @@ Cette section ne sert qu'à qui maintient le dépôt ; elle n'est pas reprise da
 - `.claude/skills/truffe-core` est généré depuis ce fichier (sans cette section) : après l'avoir modifié, lancer `python3 scripts/build_skills.py`.
 - `INDEX-IA.md` est généré : après toute modification d'une fiche, des Rules ou des fondations, lancer `python3 scripts/build_index.py` (la CI échoue sinon).
 - `tokens/` est généré depuis Figma : on modifie Figma, puis on lance `python3 scripts/build_tokens_from_figma.py`. Une modification à la main serait écrasée au prochain export.
+- Nouveau composant : sa planche VisuelsLib se génère avec `scripts/figma/visuels-composant.js` (configuration dans `scripts/figma/visuels/<slug>.json`), puis les cadres vont dans `.vitepress/figma-images.json` et la fiche. `scripts/check_visuels.py` (CI) échoue s'il manque l'aperçu ou l'anatomie.
 - Un écart entre Figma et une fiche se note dans la liste `ecarts` du frontmatter de la fiche (non affichée sur le site).
 - Chaque fiche commence par un frontmatter YAML (modèle : `components/_template/component.md`).
 - Toute modification notable s'inscrit dans `CHANGELOG.md`, sous « Non publié », en une ligne datée (`AAAA-MM-JJ · …`), du point de vue de qui utilise le DS ; le détail va dans le message de commit. Le gestionnaire du DS décide quand publier une version.

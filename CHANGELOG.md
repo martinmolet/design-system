@@ -7,6 +7,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 ## [Non publié]
 
 ### Ajouté
+- 2026-12-11 · Visuels de Graphique en barres, Anneau et Progression : anatomie annotée, à faire / à éviter, en situation. La CI bloque désormais une fiche sans aperçu ni anatomie.
 - 2026-12-11 · Benchmark de 20 questions (`benchmark/`) et guide pour tester son LLM avec le DS.
 - 2026-12-11 · Recherche rapide pour les agents IA : `INDEX-IA.md` (chaque fiche, ses autres noms et les lignes de chaque section), skills `truffe-core`, `truffe-question`, `truffe-component-lookup`, `truffe-token`, `truffe-screen-builder`, `truffe-figma-builder`, `truffe-audit`, `truffe-component-evolution` (emballables en ZIP par `scripts/build_skills.py --zip`), et `scripts/ds_lookup.py`. Les fiches ont un champ `aliases`. L’index s’appelle `INDEX-IA.md` pour ne pas entrer en conflit avec `index.md` sur Mac.
 - 2026-12-08 · Schéma du lien entre Primitives, Light & Dark Mode et Thème dans Couleur et Thèmes & modes.

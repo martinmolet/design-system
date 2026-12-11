@@ -1,0 +1,329 @@
+{
+  "page": "Graphique en barres",
+  "slug": "graphique-barres",
+  "titre": "Graphique en barres",
+  "intro": "Compare plusieurs valeurs d’une même grandeur et fait ressortir une valeur.",
+  "apercu": {
+    "key": "18a39c9b5b790b306df9fb5b0d536856367860a4",
+    "children": {
+      "Barres > _Graphique en barres/Barre#0": {
+        "props": {
+          "Libellé": "Juil.",
+          "Valeur": "205 €",
+          "Hauteur": "40 %",
+          "State": "Default"
+        }
+      },
+      "Barres > _Graphique en barres/Barre#1": {
+        "props": {
+          "Libellé": "Août",
+          "Valeur": "312 €",
+          "Hauteur": "60 %",
+          "State": "Default"
+        }
+      },
+      "Barres > _Graphique en barres/Barre#2": {
+        "props": {
+          "Libellé": "Sept.",
+          "Valeur": "350 €",
+          "Hauteur": "70 %",
+          "State": "Default"
+        }
+      },
+      "Barres > _Graphique en barres/Barre#3": {
+        "props": {
+          "Libellé": "Oct.",
+          "Valeur": "268 €",
+          "Hauteur": "60 %",
+          "State": "Default"
+        }
+      },
+      "Barres > _Graphique en barres/Barre#4": {
+        "props": {
+          "Libellé": "Nov.",
+          "Valeur": "410 €",
+          "Hauteur": "80 %",
+          "State": "Default"
+        }
+      },
+      "Barres > _Graphique en barres/Barre#5": {
+        "props": {
+          "Libellé": "Déc.",
+          "Valeur": "486 €",
+          "Hauteur": "100 %",
+          "State": "Mis en avant"
+        }
+      }
+    }
+  },
+  "anatomieVisuels": [
+    {
+      "key": "18a39c9b5b790b306df9fb5b0d536856367860a4",
+      "children": {
+        "Barres > _Graphique en barres/Barre#0": {
+          "props": {
+            "Libellé": "Juil.",
+            "Valeur": "205 €",
+            "Hauteur": "40 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#1": {
+          "props": {
+            "Libellé": "Août",
+            "Valeur": "312 €",
+            "Hauteur": "60 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#2": {
+          "props": {
+            "Libellé": "Sept.",
+            "Valeur": "350 €",
+            "Hauteur": "70 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#3": {
+          "props": {
+            "Libellé": "Oct.",
+            "Valeur": "268 €",
+            "Hauteur": "60 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#4": {
+          "props": {
+            "Libellé": "Nov.",
+            "Valeur": "410 €",
+            "Hauteur": "80 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#5": {
+          "props": {
+            "Libellé": "Déc.",
+            "Valeur": "486 €",
+            "Hauteur": "100 %",
+            "State": "Mis en avant"
+          }
+        }
+      }
+    }
+  ],
+  "anatomie": [
+    {
+      "cible": "Barres",
+      "cote": "right",
+      "fx": 1,
+      "fy": 0.55,
+      "texte": "Barres : slot, instances de _Graphique en barres/Barre."
+    },
+    {
+      "cible": "Barres > _Graphique en barres/Barre#5",
+      "cote": "top",
+      "fx": 0.5,
+      "fy": 0.04,
+      "texte": "Valeur au-dessus de chaque barre."
+    },
+    {
+      "cible": "Barres > _Graphique en barres/Barre#0",
+      "cote": "left",
+      "fx": 0.1,
+      "fy": 0.6,
+      "texte": "Barre : series-1-subtle, ou series-1 si mise en avant."
+    },
+    {
+      "cible": "Barres > _Graphique en barres/Barre#2",
+      "cote": "bottom",
+      "fx": 0.5,
+      "fy": 0.96,
+      "texte": "Libellé sous chaque barre."
+    }
+  ],
+  "aFaire": {
+    "titre": "une seule barre mise en avant",
+    "texte": "La période en cours, ou la valeur à retenir.",
+    "visuel": {
+      "key": "18a39c9b5b790b306df9fb5b0d536856367860a4",
+      "children": {
+        "Barres > _Graphique en barres/Barre#0": {
+          "props": {
+            "Libellé": "Juil.",
+            "Valeur": "205 €",
+            "Hauteur": "40 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#1": {
+          "props": {
+            "Libellé": "Août",
+            "Valeur": "312 €",
+            "Hauteur": "60 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#2": {
+          "props": {
+            "Libellé": "Sept.",
+            "Valeur": "350 €",
+            "Hauteur": "70 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#3": {
+          "props": {
+            "Libellé": "Oct.",
+            "Valeur": "268 €",
+            "Hauteur": "60 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#4": {
+          "props": {
+            "Libellé": "Nov.",
+            "Valeur": "410 €",
+            "Hauteur": "80 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#5": {
+          "props": {
+            "Libellé": "Déc.",
+            "Valeur": "486 €",
+            "Hauteur": "100 %",
+            "State": "Mis en avant"
+          }
+        }
+      }
+    }
+  },
+  "aEviter": {
+    "titre": "plusieurs barres mises en avant",
+    "texte": "Deux barres fortes, et l’œil ne sait plus où regarder.",
+    "visuel": {
+      "key": "18a39c9b5b790b306df9fb5b0d536856367860a4",
+      "children": {
+        "Barres > _Graphique en barres/Barre#0": {
+          "props": {
+            "Libellé": "Juil.",
+            "Valeur": "205 €",
+            "Hauteur": "40 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#1": {
+          "props": {
+            "Libellé": "Août",
+            "Valeur": "312 €",
+            "Hauteur": "60 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#2": {
+          "props": {
+            "Libellé": "Sept.",
+            "Valeur": "350 €",
+            "Hauteur": "70 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#3": {
+          "props": {
+            "Libellé": "Oct.",
+            "Valeur": "268 €",
+            "Hauteur": "60 %",
+            "State": "Default"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#4": {
+          "props": {
+            "Libellé": "Nov.",
+            "Valeur": "410 €",
+            "Hauteur": "80 %",
+            "State": "Mis en avant"
+          }
+        },
+        "Barres > _Graphique en barres/Barre#5": {
+          "props": {
+            "Libellé": "Déc.",
+            "Valeur": "486 €",
+            "Hauteur": "100 %",
+            "State": "Mis en avant"
+          }
+        }
+      }
+    }
+  },
+  "situation": {
+    "texte": "Revenus des six derniers mois dans une carte du tableau de bord Pet sitter, le mois en cours mis en avant.",
+    "modes": {
+      "Thème": "Pet sitter"
+    },
+    "visuel": {
+      "key": "a6258363df945ba48d5ce41fd384a2a038816d7b",
+      "set": true,
+      "largeur": "contenu",
+      "slots": {
+        "Contenu": {
+          "vider": true,
+          "items": [
+            {
+              "key": "18a39c9b5b790b306df9fb5b0d536856367860a4",
+              "children": {
+                "Barres > _Graphique en barres/Barre#0": {
+                  "props": {
+                    "Libellé": "Juil.",
+                    "Valeur": "205 €",
+                    "Hauteur": "40 %",
+                    "State": "Default"
+                  }
+                },
+                "Barres > _Graphique en barres/Barre#1": {
+                  "props": {
+                    "Libellé": "Août",
+                    "Valeur": "312 €",
+                    "Hauteur": "60 %",
+                    "State": "Default"
+                  }
+                },
+                "Barres > _Graphique en barres/Barre#2": {
+                  "props": {
+                    "Libellé": "Sept.",
+                    "Valeur": "350 €",
+                    "Hauteur": "70 %",
+                    "State": "Default"
+                  }
+                },
+                "Barres > _Graphique en barres/Barre#3": {
+                  "props": {
+                    "Libellé": "Oct.",
+                    "Valeur": "268 €",
+                    "Hauteur": "60 %",
+                    "State": "Default"
+                  }
+                },
+                "Barres > _Graphique en barres/Barre#4": {
+                  "props": {
+                    "Libellé": "Nov.",
+                    "Valeur": "410 €",
+                    "Hauteur": "80 %",
+                    "State": "Default"
+                  }
+                },
+                "Barres > _Graphique en barres/Barre#5": {
+                  "props": {
+                    "Libellé": "Déc.",
+                    "Valeur": "486 €",
+                    "Hauteur": "100 %",
+                    "State": "Mis en avant"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

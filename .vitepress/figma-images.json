@@ -531,9 +531,66 @@
       "file": "visuels",
       "id": "26:815"
     },
-    "graphique-barres": "113:322",
-    "anneau": "113:365",
-    "progression": "113:560"
+    "graphique-barres": {
+      "file": "visuels",
+      "id": "38:298"
+    },
+    "anneau": {
+      "file": "visuels",
+      "id": "39:298"
+    },
+    "progression": {
+      "file": "visuels",
+      "id": "37:332"
+    },
+    "graphique-barres-anatomie": {
+      "file": "visuels",
+      "id": "38:498"
+    },
+    "graphique-barres-a-faire": {
+      "file": "visuels",
+      "id": "38:572"
+    },
+    "graphique-barres-a-eviter": {
+      "file": "visuels",
+      "id": "38:621"
+    },
+    "graphique-barres-en-situation": {
+      "file": "visuels",
+      "id": "38:670"
+    },
+    "anneau-anatomie": {
+      "file": "visuels",
+      "id": "39:423"
+    },
+    "anneau-a-faire": {
+      "file": "visuels",
+      "id": "39:479"
+    },
+    "anneau-a-eviter": {
+      "file": "visuels",
+      "id": "39:514"
+    },
+    "anneau-en-situation": {
+      "file": "visuels",
+      "id": "39:544"
+    },
+    "progression-anatomie": {
+      "file": "visuels",
+      "id": "37:378"
+    },
+    "progression-a-faire": {
+      "file": "visuels",
+      "id": "37:434"
+    },
+    "progression-a-eviter": {
+      "file": "visuels",
+      "id": "37:449"
+    },
+    "progression-en-situation": {
+      "file": "visuels",
+      "id": "37:464"
+    }
   },
   "files": {
     "lib": "BmWPsJmZW8QbQfTTrdgGy2",

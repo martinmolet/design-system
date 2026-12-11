@@ -37,12 +37,16 @@ ecarts: []
 ![Anneau](/figma/anneau.png)
 
 ## Anatomie
+![Anatomie annotée : Anneau](/figma/anneau-anatomie.png)
+
 1. **Visuel** : anneau de `anneau/size` (160 px), 4 segments au plus, rayon intérieur 72 %. Couleurs dans l'ordre : `color/data/series-1`, `series-2`, `series-3`, `series-1-subtle`.
 2. **Centre** : `Total` (style `Heading/H3`) et `Libellé` (style `Caption`, `color/text/subtle`).
 3. **Légende** : slot natif, instances de `_Anneau/Entrée` (repère `icon/size-s`, libellé `Body/Regular`, valeur `Body/Bold`), espacées de `space/xs`. Séparée du visuel par `space/l`.
 
 ## En situation
 Revenus du mois par service (promenades, visites à domicile, gardes de nuit) dans le tableau de bord Pet sitter.
+
+![En situation](/figma/anneau-en-situation.png)
 
 ## Quand l'utiliser
 - ✅ Montrer comment un total se répartit, en 2 à 4 parts.
@@ -53,7 +57,13 @@ Revenus du mois par service (promenades, visites à domicile, gardes de nuit) da
 ## À faire / À éviter
 - ✅ **Parts dans l'ordre décroissant**, la plus grande en série 1, en partant du haut dans le sens des aiguilles d'une montre.
 - ✅ **Légende affichée, avec les valeurs.** C'est elle qui donne les chiffres.
+
+  ![À faire](/figma/anneau-a-faire.png)
+
 - ❌ **Masquer la légende** quand le centre n'explique pas à lui seul chaque part.
+
+  ![À éviter](/figma/anneau-a-eviter.png)
+
 - ❌ **Deux segments de la même couleur** : on ne sait plus lequel correspond à quelle entrée de légende.
 
 ## Propriétés

@@ -35,17 +35,21 @@ ecarts: []
 ![Progression](/figma/progression.png)
 
 ## Anatomie
+![Anatomie annotée : Progression](/figma/progression-anatomie.png)
+
 **Linéaire**
 1. **En-tête** : `Label` (style `Body/Regular`) et `Valeur` (style `Body/Bold`), espacés de `space/xs`.
 2. **Piste** : hauteur `progression/height` (8 px), `radius/full`, `color/data/track`.
 3. **Remplissage** : `color/data/series-1`, largeur selon l'avancement.
 
 **Demi-cercle**
-1. **Visuel** : largeur `progression/gauge-size` (200 px) ; piste `color/data/track` et progression `color/data/series-1`, rayon intérieur 80 %.
-2. **Centre** : `Valeur` (style `Heading/H3`) et `Label` (style `Caption`, `color/text/subtle`).
+4. **Visuel** : largeur `progression/gauge-size` (200 px) ; piste `color/data/track` et progression `color/data/series-1`, rayon intérieur 80 %.
+5. **Centre** : `Valeur` (style `Heading/H3`) et `Label` (style `Caption`, `color/text/subtle`).
 
 ## En situation
 Objectif de revenus du mois dans le tableau de bord Pet sitter : 75 %, soit 486 € sur 650 €.
+
+![En situation](/figma/progression-en-situation.png)
 
 ## Quand l'utiliser
 - ✅ Avancement vers un objectif chiffré : objectif de revenus, profil complété.
@@ -55,7 +59,13 @@ Objectif de revenus du mois dans le tableau de bord Pet sitter : 75 %, soit 486 
 
 ## À faire / À éviter
 - ✅ **La valeur écrite** : « 75 % », ou « 486 € sur 650 € » dans `Label`.
+
+  ![À faire](/figma/progression-a-faire.png)
+
 - ❌ **Changer la couleur du remplissage** selon le résultat : elle suit `color/data/series-1` ; un message d'état passe par un [Callout](../callout/callout.md).
+
+  ![À éviter](/figma/progression-a-eviter.png)
+
 
 ## Propriétés
 | Propriété Figma | Type | Valeurs | Défaut |

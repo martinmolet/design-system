@@ -34,6 +34,8 @@ ecarts: []
 ![Graphique en barres](/figma/graphique-barres.png)
 
 ## Anatomie
+![Anatomie annotée : Graphique en barres](/figma/graphique-barres-anatomie.png)
+
 1. **Barres** : slot natif, instances de `_Graphique en barres/Barre`, espacées de `space/s` et alignées en bas.
 2. **Valeur** au-dessus de chaque barre : style `Caption`, `color/text/subtle` ; style `Label`, `color/text/default` sur la barre mise en avant.
 3. **Barre** : `color/data/series-1-subtle`, ou `color/data/series-1` si elle est mise en avant ; coins hauts `radius/s`.
@@ -41,6 +43,8 @@ ecarts: []
 
 ## En situation
 Revenus des six derniers mois dans une carte du tableau de bord Pet sitter, le mois en cours mis en avant.
+
+![En situation](/figma/graphique-barres-en-situation.png)
 
 ## Quand l'utiliser
 - ✅ Comparer plusieurs valeurs d'une même grandeur : revenus par mois, gardes par service.
@@ -50,8 +54,15 @@ Revenus des six derniers mois dans une carte du tableau de bord Pet sitter, le m
 - ❌ Une seule valeur → un chiffre clé dans une [Card](../card/card.md).
 
 ## À faire / À éviter
-- ✅ **Une seule barre mise en avant.** Deux barres fortes, et l'œil ne sait plus où regarder.
+- ✅ **Une seule barre mise en avant** : la période en cours, ou la valeur à retenir.
+
+  ![À faire](/figma/graphique-barres-a-faire.png)
+
 - ✅ **La valeur écrite au-dessus de chaque barre.** La hauteur seule ne donne qu'un ordre de grandeur.
+- ❌ **Plusieurs barres mises en avant.** Deux barres fortes, et l'œil ne sait plus où regarder.
+
+  ![À éviter](/figma/graphique-barres-a-eviter.png)
+
 - ❌ **Une couleur par barre.** Une même série garde la même couleur ; seule la mise en avant change.
 - ❌ **Une barre redimensionnée à la main.** La hauteur passe par la propriété `Hauteur`, sinon les proportions deviennent fausses.
 

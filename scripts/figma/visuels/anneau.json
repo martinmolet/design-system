@@ -1,0 +1,332 @@
+{
+  "page": "Anneau",
+  "slug": "anneau",
+  "titre": "Anneau",
+  "intro": "Montre comment un total se répartit, en 2 à 4 parts.",
+  "apercu": {
+    "key": "ebcc50ebc7e8a8c9a3b11ce3cc3556ee9fa1ce10",
+    "props": {
+      "Total": "486 €",
+      "Libellé": "Ce mois-ci",
+      "Afficher légende": true
+    },
+    "children": {
+      "Visuel > Segment 1": {
+        "arc": [
+          0,
+          161
+        ]
+      },
+      "Visuel > Segment 2": {
+        "arc": [
+          163,
+          277
+        ]
+      },
+      "Visuel > Segment 3": {
+        "arc": [
+          279,
+          358
+        ]
+      },
+      "Visuel > Segment 4": {
+        "visible": false
+      },
+      "Légende > _Anneau/Entrée#0": {
+        "props": {
+          "Série": "1",
+          "Label": "Promenades",
+          "Valeur": "220 €"
+        }
+      },
+      "Légende > _Anneau/Entrée#1": {
+        "props": {
+          "Série": "2",
+          "Label": "Visites à domicile",
+          "Valeur": "156 €"
+        }
+      },
+      "Légende > _Anneau/Entrée#2": {
+        "props": {
+          "Série": "3",
+          "Label": "Gardes de nuit",
+          "Valeur": "110 €"
+        }
+      },
+      "Légende > _Anneau/Entrée#3": {
+        "retirer": true
+      }
+    }
+  },
+  "anatomieVisuels": [
+    {
+      "key": "ebcc50ebc7e8a8c9a3b11ce3cc3556ee9fa1ce10",
+      "props": {
+        "Total": "486 €",
+        "Libellé": "Ce mois-ci",
+        "Afficher légende": true
+      },
+      "children": {
+        "Visuel > Segment 1": {
+          "arc": [
+            0,
+            161
+          ]
+        },
+        "Visuel > Segment 2": {
+          "arc": [
+            163,
+            277
+          ]
+        },
+        "Visuel > Segment 3": {
+          "arc": [
+            279,
+            358
+          ]
+        },
+        "Visuel > Segment 4": {
+          "visible": false
+        },
+        "Légende > _Anneau/Entrée#0": {
+          "props": {
+            "Série": "1",
+            "Label": "Promenades",
+            "Valeur": "220 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#1": {
+          "props": {
+            "Série": "2",
+            "Label": "Visites à domicile",
+            "Valeur": "156 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#2": {
+          "props": {
+            "Série": "3",
+            "Label": "Gardes de nuit",
+            "Valeur": "110 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#3": {
+          "retirer": true
+        }
+      }
+    }
+  ],
+  "anatomie": [
+    {
+      "cible": "Visuel > Segment 1",
+      "cote": "right",
+      "fx": 0.98,
+      "fy": 0.5,
+      "texte": "Visuel : 4 segments au plus, couleurs color/data/*."
+    },
+    {
+      "cible": "Visuel > Centre",
+      "cote": "top",
+      "fx": 0.5,
+      "fy": 0,
+      "texte": "Centre : Total et Libellé."
+    },
+    {
+      "cible": "Légende",
+      "cote": "left",
+      "fx": 0,
+      "fy": 0.5,
+      "texte": "Légende : slot, instances de _Anneau/Entrée."
+    }
+  ],
+  "aFaire": {
+    "titre": "légende affichée, avec les valeurs",
+    "texte": "C’est elle qui donne les chiffres ; parts dans l’ordre décroissant.",
+    "visuel": {
+      "key": "ebcc50ebc7e8a8c9a3b11ce3cc3556ee9fa1ce10",
+      "props": {
+        "Total": "486 €",
+        "Libellé": "Ce mois-ci",
+        "Afficher légende": true
+      },
+      "children": {
+        "Visuel > Segment 1": {
+          "arc": [
+            0,
+            161
+          ]
+        },
+        "Visuel > Segment 2": {
+          "arc": [
+            163,
+            277
+          ]
+        },
+        "Visuel > Segment 3": {
+          "arc": [
+            279,
+            358
+          ]
+        },
+        "Visuel > Segment 4": {
+          "visible": false
+        },
+        "Légende > _Anneau/Entrée#0": {
+          "props": {
+            "Série": "1",
+            "Label": "Promenades",
+            "Valeur": "220 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#1": {
+          "props": {
+            "Série": "2",
+            "Label": "Visites à domicile",
+            "Valeur": "156 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#2": {
+          "props": {
+            "Série": "3",
+            "Label": "Gardes de nuit",
+            "Valeur": "110 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#3": {
+          "retirer": true
+        }
+      }
+    }
+  },
+  "aEviter": {
+    "titre": "masquer la légende",
+    "texte": "Le centre n’explique pas à lui seul chaque part.",
+    "visuel": {
+      "key": "ebcc50ebc7e8a8c9a3b11ce3cc3556ee9fa1ce10",
+      "props": {
+        "Total": "486 €",
+        "Libellé": "Ce mois-ci",
+        "Afficher légende": false
+      },
+      "children": {
+        "Visuel > Segment 1": {
+          "arc": [
+            0,
+            161
+          ]
+        },
+        "Visuel > Segment 2": {
+          "arc": [
+            163,
+            277
+          ]
+        },
+        "Visuel > Segment 3": {
+          "arc": [
+            279,
+            358
+          ]
+        },
+        "Visuel > Segment 4": {
+          "visible": false
+        },
+        "Légende > _Anneau/Entrée#0": {
+          "props": {
+            "Série": "1",
+            "Label": "Promenades",
+            "Valeur": "220 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#1": {
+          "props": {
+            "Série": "2",
+            "Label": "Visites à domicile",
+            "Valeur": "156 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#2": {
+          "props": {
+            "Série": "3",
+            "Label": "Gardes de nuit",
+            "Valeur": "110 €"
+          }
+        },
+        "Légende > _Anneau/Entrée#3": {
+          "retirer": true
+        }
+      }
+    }
+  },
+  "situation": {
+    "texte": "Revenus du mois par service dans le tableau de bord Pet sitter.",
+    "modes": {
+      "Thème": "Pet sitter"
+    },
+    "visuel": {
+      "key": "a6258363df945ba48d5ce41fd384a2a038816d7b",
+      "set": true,
+      "largeur": "contenu",
+      "slots": {
+        "Contenu": {
+          "vider": true,
+          "items": [
+            {
+              "key": "ebcc50ebc7e8a8c9a3b11ce3cc3556ee9fa1ce10",
+              "props": {
+                "Total": "486 €",
+                "Libellé": "Ce mois-ci",
+                "Afficher légende": true
+              },
+              "children": {
+                "Visuel > Segment 1": {
+                  "arc": [
+                    0,
+                    161
+                  ]
+                },
+                "Visuel > Segment 2": {
+                  "arc": [
+                    163,
+                    277
+                  ]
+                },
+                "Visuel > Segment 3": {
+                  "arc": [
+                    279,
+                    358
+                  ]
+                },
+                "Visuel > Segment 4": {
+                  "visible": false
+                },
+                "Légende > _Anneau/Entrée#0": {
+                  "props": {
+                    "Série": "1",
+                    "Label": "Promenades",
+                    "Valeur": "220 €"
+                  }
+                },
+                "Légende > _Anneau/Entrée#1": {
+                  "props": {
+                    "Série": "2",
+                    "Label": "Visites à domicile",
+                    "Valeur": "156 €"
+                  }
+                },
+                "Légende > _Anneau/Entrée#2": {
+                  "props": {
+                    "Série": "3",
+                    "Label": "Gardes de nuit",
+                    "Valeur": "110 €"
+                  }
+                },
+                "Légende > _Anneau/Entrée#3": {
+                  "retirer": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
