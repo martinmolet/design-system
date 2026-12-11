@@ -20,7 +20,7 @@ Déjà essayé : <composants du DS envisagés et pourquoi ils ne suffisent pas>
 Maquette : <lien Figma de l'écran où le besoin apparaît>
 ```
 
-5. **Un composant local seulement après validation** de la demande, en attendant que le DS couvre le besoin : règles de `Rules/06` § 4 (préfixe `Local/`, tokens, auto-layout, états, testé dans les modes). Jamais un composant détaché ni un token remplacé par sa valeur (`Rules/00`).
+5. **Un composant local** : libre pour explorer, mais il ne part en développement qu'après validation de la demande (`Rules/00`, principe 1). Il suit alors les règles de `Rules/06` § 4 (préfixe `Local/`, tokens, auto-layout, états, testé dans les modes). Jamais un composant détaché ni un token remplacé par sa valeur (`Rules/00`).
 
 ## Forme de la réponse
-La décision en une phrase (existant, combinaison, ou demande d'évolution puis composant local si elle est validée), puis le seul élément utile : la propriété à régler, la combinaison, ou la demande prête à envoyer.
+La décision en une phrase (existant, combinaison, ou demande d'évolution ; un composant local pour explorer, en développement seulement après validation), puis le seul élément utile : la propriété à régler, la combinaison, ou la demande prête à envoyer.

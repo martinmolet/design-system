@@ -75,6 +75,6 @@ Les scopes des variables limitent les choix dans l'interface de Figma, mais pas 
 ## Checklist
 - [ ] L'écran est une instance de `Template/Page`, sans frame autour, modes réglés sur l'instance.
 - [ ] Seul le format demandé est livré.
-- [ ] Uniquement des composants du DS (ou `Local/` signalés) et des tokens.
+- [ ] Uniquement des composants du DS (ou `Local/` validés) et des tokens.
 - [ ] Plus aucun « Label », « Titre » ou Placeholder ; un seul Button `Primary`.
 - [ ] Rien n'a été modifié dans la Lib.

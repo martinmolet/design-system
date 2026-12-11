@@ -45,7 +45,7 @@ Truffe compte une quarantaine de personnes réparties en équipes produit, chacu
 
 ## Comment on travaille ensemble
 - **Qui modifie quoi.** Seul le gestionnaire du DS, Martin Molet, modifie la Lib, les tokens, les fiches et les règles. Les autres équipes les utilisent tels quels ([détail](/Rules/)).
-- **Il manque quelque chose ?** Une demande d'évolution au gestionnaire du DS : le besoin, le contexte, une maquette. Une fois la demande validée, un composant `Local/` est possible en attendant ([règle](/Rules/06-construction-ecrans)).
+- **Il manque quelque chose ?** Une demande d'évolution au gestionnaire du DS : le besoin, le contexte, une maquette. On peut explorer librement, mais rien ne part en développement sans validation ; une fois la demande validée, un composant `Local/` est possible en attendant ([règle](/Rules/06-construction-ecrans)).
 - **Statuts.** Chaque composant est `draft`, `beta`, `stable` ou `deprecated`. Un composant `deprecated` ne s'utilise plus.
 - **Versions.** Chaque changement est noté dans les [nouveautés](/CHANGELOG), avec sa date. Une version regroupe plusieurs changements.
 

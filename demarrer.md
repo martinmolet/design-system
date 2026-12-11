@@ -44,12 +44,12 @@ Tous les composants : [vue d'ensemble](/components/).
 Si aucun composant ne répond à votre besoin :
 1. Vérifiez le tableau ci-dessus : un composant existant fait peut-être l'affaire.
 2. Sinon, faites une **demande d'évolution** au gestionnaire du DS, Martin Molet : le besoin, le contexte, une maquette.
-3. Une fois la demande validée, et en attendant que le DS la couvre, un composant local est possible s'il est préfixé `Local/` et prêt à rejoindre le DS (tokens, auto-layout, desktop et mobile). Détails dans la [règle de construction](/Rules/06-construction-ecrans).
+3. Pour explorer, frames et composants faits main sont permis. Mais rien ne part en développement sans validation : une fois la demande validée, et en attendant que le DS la couvre, le composant local est préfixé `Local/` et prêt à rejoindre le DS (tokens, auto-layout, desktop et mobile). Détails dans la [règle de construction](/Rules/06-construction-ecrans).
 
 ## Checklist avant de partager
 - [ ] L'écran part de Template/Page.
 - [ ] Les modes sont réglés sur l'instance du template.
-- [ ] Uniquement des composants du DS (ou `Local/` signalés).
+- [ ] Uniquement des composants du DS (ou `Local/` validés).
 - [ ] Aucune couleur ni valeur en dur.
 - [ ] Plus aucune valeur neutre.
 - [ ] Un seul Primary.

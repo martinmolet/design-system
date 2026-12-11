@@ -46,7 +46,7 @@ Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand 
 | **Iconographie** | `foundations/iconographie.md` | Tailles · icon/size-* 16-21 / Couleurs · color/icon/* 23-24 / Catalogue 26-29 |
 | **Thèmes & modes** | `foundations/themes.md` | Une seule collection de couleurs à utiliser 22-23 / Construction 25-38 / Règle 40-41 |
 | **Typographie** | `foundations/typographie.md` | Familles 14-19 / Échelle 21-24 / Valeurs en texte (agents IA, lecture sur GitHub) 26-42 / Tokens de taille et d'interligne 44-49 / À faire / À éviter 51-53 |
-| **Principes** | `Rules/00-principes.md` | fichier court : lire en entier (8 lignes) |
+| **Principes** | `Rules/00-principes.md` | fichier court : lire en entier (10 lignes) |
 | **Tokens** | `Rules/01-tokens.md` | fichier court : lire en entier (14 lignes) |
 | **Nommage** | `Rules/02-nommage.md` | fichier court : lire en entier (16 lignes) |
 | **Composants** | `Rules/03-composants.md` | fichier court : lire en entier (11 lignes) |

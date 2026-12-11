@@ -50,13 +50,13 @@ L'IA, ou la personne qui relit, demande d'abord son utilité (quel besoin, quel 
 | Montrer la répartition d'un total | [Anneau](../components/anneau/anneau.md) |
 | Suivre un objectif | [Progression](../components/progression/progression.md) |
 
-Si rien ne convient, le besoin devient une demande d'évolution (besoin, contexte, maquette) adressée au gestionnaire du DS, Martin Molet. Un composant local n'est possible qu'après sa validation (section 4).
+Si rien ne convient, le besoin devient une demande d'évolution (besoin, contexte, maquette) adressée au gestionnaire du DS, Martin Molet, dès que le besoin apparaît. Un composant local peut servir à explorer, mais ne part en développement qu'après validation (section 4).
 
 ## 4. Composant local, en attendant le DS
-Il ne se crée qu'après validation de la demande d'évolution par le gestionnaire du DS : la validation évite de dessiner un composant que le DS couvre déjà ou prévoit autrement. Il est construit pour pouvoir rejoindre le DS sans être refait : mêmes exigences que l'écran (sections 2 et 3), testé aussi en Light / Dark et Client / Pet sitter, états prévus (Default, Hover, Focus, Disabled, et Error pour une saisie), propriétés nommées comme dans le DS (`Type`, `Size`, `State`, `Label`…) avec des valeurs par défaut neutres. Son nom commence par `Local/` et la demande d'évolution validée l'accompagne.
+En exploration, il est libre ([principe 1](00-principes.md)). Pour partir en développement, il faut la validation de la demande d'évolution par le gestionnaire du DS : elle évite de coder un composant que le DS couvre déjà ou traiterait autrement. Il est alors construit pour pouvoir rejoindre le DS sans être refait : mêmes exigences que l'écran (sections 2 et 3), testé aussi en Light / Dark et Client / Pet sitter, états prévus (Default, Hover, Focus, Disabled, et Error pour une saisie), propriétés nommées comme dans le DS (`Type`, `Size`, `State`, `Label`…) avec des valeurs par défaut neutres. Son nom commence par `Local/` et la demande d'évolution validée l'accompagne.
 
 ## Avant de partager un écran
 - [ ] C'est une instance de `Template/Page`, modes réglés sur l'instance.
 - [ ] Seuls les écrans demandés sont livrés, et ils passeraient dans l'autre format par un simple changement de mode.
-- [ ] Composants du DS (ou `Local/` signalés) et tokens uniquement.
+- [ ] Composants du DS (ou `Local/` validés) et tokens uniquement ; rien d'exploratoire ne part en développement.
 - [ ] Plus aucun « Label », « Titre » ou Placeholder ; un seul Button `Primary`.
