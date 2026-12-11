@@ -1,6 +1,7 @@
 # Composants
 
 - Chercher un composant existant dans `components/README.md` avant d'en créer un.
+- Une instance se règle par ses propriétés et ne se détache jamais ([principe 1](00-principes.md)).
 - Tout nouveau composant part de `components/_template/` et renseigne `figma.node` et `zeroheight.page`.
 - Toutes les fiches ont la même structure, dans le même ordre, pour qu'on trouve l'information au même endroit partout : Aperçu, Anatomie, En situation, Quand l'utiliser, À faire / À éviter, Propriétés, Accessibilité, puis un bloc replié « Spécifications » (tokens détaillés, contrastes, exemple de code). Une section sans contenu reste présente avec « À compléter. ».
 - Les propriétés et variantes reprennent celles du composant Figma, à l'identique, pour que design et code parlent la même langue.

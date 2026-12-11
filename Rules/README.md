@@ -3,7 +3,7 @@
 Règles lues par les agents IA avant toute génération, et par les personnes qui construisent avec le DS. Chaque règle est écrite une seule fois, avec sa raison et un exemple ✅ / ❌. Les fichiers se lisent dans l'ordre numérique.
 
 ## Qui modifie quoi
-Seul le gestionnaire du DS modifie le fichier Figma « Lib », `Rules/`, `tokens/`, `components/` et `patterns/` : ce sont les références partagées par toute l'équipe et par les agents IA. Les autres personnes utilisent ce qui existe ; si un besoin n'est pas couvert, elles formulent une demande d'évolution (besoin, contexte, maquette). Un agent IA qui travaille pour un product designer ne modifie donc rien dans le DS et propose cette demande.
+Seul le gestionnaire du DS, Martin Molet, modifie le fichier Figma « Lib », `Rules/`, `tokens/`, `components/` et `patterns/` : ce sont les références partagées par toute l'équipe et par les agents IA. Les autres personnes utilisent ce qui existe ; si un besoin n'est pas couvert, elles formulent une demande d'évolution (besoin, contexte, maquette) auprès de lui, et attendent sa validation avant de créer quoi que ce soit. Un agent IA qui travaille pour un product designer ne modifie donc rien dans le DS et propose cette demande.
 
 | Fichier | Sujet |
 |---|---|

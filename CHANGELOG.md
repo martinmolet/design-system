@@ -18,6 +18,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 - 2026-12-07 · Lien vers la documentation dans la description de chaque composant Figma (58 composants et icônes).
 
 ### Modifié
+- 2026-12-11 · Principe 1 « Tout reste connecté au design system » : on ne détache jamais une instance (template, composant, icône) ni un token. Un composant `Local/` ne se crée qu’après validation de la demande d’évolution par le gestionnaire du DS, Martin Molet, désormais nommé dans la doc.
 - 2026-12-11 · Skills utilisables hors du dépôt : sans terminal, `truffe-question` et `truffe-component-lookup` renvoient à `INDEX-IA.md` sur GitHub ; `truffe-core` ne contient plus la maintenance du DS (réservée au gestionnaire) ; `truffe-figma-builder` dit où trouver `figma-use`.
 - 2026-12-08 · Couleurs réorganisées : `Primitives` → `Light & Dark Mode` (une ligne par univers, sans scope) → `Thème` (Client / Pet sitter), seule collection de couleurs utilisée. Les noms `color/*` ne changent pas ; les modes Clair / Sombre s'appellent Light / Dark ; `brand/*` et `accent/*` disparaissent.
 - 2026-12-08 · Icônes vectorisées : l'épaisseur du trait grandit avec la taille de l'icône (S, M, L), comme en code. La couleur se règle sur le remplissage du calque `Tracé` ; `color/icon/*` n'est plus proposé pour les contours.
@@ -43,6 +44,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 - 2026-12-07 · Règle : anticiper l'autre format (desktop ou mobile) sans le livrer.
 
 ### Modifié
+- 2026-12-11 · Principe 1 « Tout reste connecté au design system » : on ne détache jamais une instance (template, composant, icône) ni un token. Un composant `Local/` ne se crée qu’après validation de la demande d’évolution par le gestionnaire du DS, Martin Molet, désormais nommé dans la doc.
 - 2026-12-08 · Couleurs réorganisées : `Primitives` → `Light & Dark Mode` (une ligne par univers, sans scope) → `Thème` (Client / Pet sitter), seule collection de couleurs utilisée. Les noms `color/*` ne changent pas ; les modes Clair / Sombre s'appellent Light / Dark ; `brand/*` et `accent/*` disparaissent.
 - 2026-12-05 · Grille desktop : marges de 80 à 108 px, conteneur de 1280 à 1224 px (colonnes de 80 px).
 - 2026-12-05 · Button : taille par défaut M, états Pressed et Focus (45 variantes), icône par défaut Placeholder.

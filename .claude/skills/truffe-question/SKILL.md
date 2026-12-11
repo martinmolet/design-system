@@ -14,7 +14,7 @@ But : la bonne réponse, sourcée, en lisant **une ou deux sections**, jamais to
 2. **Ouvrir `INDEX-IA.md`** (ou lancer `python3 scripts/ds_lookup.py find <mot>`). Il donne le fichier et les lignes de chaque section. Les « Autres noms » servent à trouver le bon composant (bouton → Button, jauge → Progression).
 3. **Lire seulement la section utile**, par ses lignes (ou `python3 scripts/ds_lookup.py section <composant> <section>`). Pour un composant, suivre `truffe-component-lookup` ; pour un token, `truffe-token`.
 4. **S'arrêter dès que la réponse est trouvée.** Ne pas ouvrir d'autres fiches « pour vérifier ».
-5. **Ne rien inventer.** Si l'information n'est ni dans la section ni dans l'index, le dire en une phrase et indiquer où elle manque. Ne pas déduire une valeur d'un autre composant.
+5. **Ne rien inventer.** Ne rien affirmer non plus sur ce qui est prévu ou en cours dans le DS (chantiers, priorités, chances qu'une demande soit acceptée) : le dépôt ne le dit pas. Si l'information n'est ni dans la section ni dans l'index, le dire en une phrase et indiquer où elle manque. Ne pas déduire une valeur d'un autre composant.
 
 | Sujet | Où chercher |
 |---|---|

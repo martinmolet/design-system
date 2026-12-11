@@ -46,10 +46,10 @@ Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand 
 | **Iconographie** | `foundations/iconographie.md` | Tailles · icon/size-* 16-21 / Couleurs · color/icon/* 23-24 / Catalogue 26-29 |
 | **Thèmes & modes** | `foundations/themes.md` | Une seule collection de couleurs à utiliser 22-23 / Construction 25-38 / Règle 40-41 |
 | **Typographie** | `foundations/typographie.md` | Familles 14-19 / Échelle 21-24 / Valeurs en texte (agents IA, lecture sur GitHub) 26-42 / Tokens de taille et d'interligne 44-49 / À faire / À éviter 51-53 |
-| **Principes** | `Rules/00-principes.md` | fichier court : lire en entier (6 lignes) |
-| **Tokens** | `Rules/01-tokens.md` | fichier court : lire en entier (13 lignes) |
+| **Principes** | `Rules/00-principes.md` | fichier court : lire en entier (8 lignes) |
+| **Tokens** | `Rules/01-tokens.md` | fichier court : lire en entier (14 lignes) |
 | **Nommage** | `Rules/02-nommage.md` | fichier court : lire en entier (16 lignes) |
-| **Composants** | `Rules/03-composants.md` | fichier court : lire en entier (10 lignes) |
+| **Composants** | `Rules/03-composants.md` | fichier court : lire en entier (11 lignes) |
 | **Accessibilité (WCAG 2.2 AA)** | `Rules/04-accessibilite.md` | fichier court : lire en entier (8 lignes) |
 | **Contenu & microcopie** | `Rules/05-contenu.md` | fichier court : lire en entier (6 lignes) |
 | **Construction d'écrans (product designers)** | `Rules/06-construction-ecrans.md` | 1. Partir du template 5-11 / 2. Anticiper l'autre format sans le livrer 13-25 / 3. Composants du DS et tokens 27-53 / · Si un product designer crée un composant à la main 30-53 / 4. Composant local, en attendant le DS 55-56 / Avant de partager un écran 58-62 |

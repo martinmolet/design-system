@@ -43,8 +43,8 @@ Tous les composants : [vue d'ensemble](/components/).
 ## 4. Il me manque quelque chose
 Si aucun composant ne répond à votre besoin :
 1. Vérifiez le tableau ci-dessus : un composant existant fait peut-être l'affaire.
-2. Sinon, faites une **demande d'évolution** au gestionnaire du DS : le besoin, le contexte, une maquette.
-3. En attendant, un composant local est possible s'il est préfixé `Local/` et prêt à rejoindre le DS (tokens, auto-layout, desktop et mobile). Détails dans la [règle de construction](/Rules/06-construction-ecrans).
+2. Sinon, faites une **demande d'évolution** au gestionnaire du DS, Martin Molet : le besoin, le contexte, une maquette.
+3. Une fois la demande validée, et en attendant que le DS la couvre, un composant local est possible s'il est préfixé `Local/` et prêt à rejoindre le DS (tokens, auto-layout, desktop et mobile). Détails dans la [règle de construction](/Rules/06-construction-ecrans).
 
 ## Checklist avant de partager
 - [ ] L'écran part de Template/Page.

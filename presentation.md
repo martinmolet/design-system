@@ -34,7 +34,7 @@ Truffe compte une quarantaine de personnes réparties en équipes produit, chacu
 
 | Équipe | Ce qu'elle fait | Ce qu'elle utilise | Pourquoi |
 |---|---|---|---|
-| **Design system** (gestionnaire du DS, développeur front) | Maintient la Lib Figma, les tokens, les règles et cette documentation. Traite les demandes d'évolution. | Tout | Garantir une base commune, fiable pour les équipes et pour l'IA. |
+| **Design system** (gestionnaire du DS : Martin Molet ; développeur front) | Maintient la Lib Figma, les tokens, les règles et cette documentation. Traite les demandes d'évolution. | Tout | Garantir une base commune, fiable pour les équipes et pour l'IA. |
 | **Squad Recherche & réservation** · espace Client | Accueil, recherche, fiche pet sitter, choix des dates, réservation. | Field, Chip, Card, Calendar, Note, Button | Les parcours les plus visités : ils doivent être rapides à faire évoluer et identiques sur web et mobile. |
 | **Squad Pet sitter** · espace Pet sitter | Tableau de bord, demandes, disponibilités, profil, revenus. | Tabs, Calendar, Légende, Switch, Ligne de détail, Badge, Graphique en barres, Anneau, Progression | Mêmes composants que le Client, en couleurs Pet sitter : rien à redessiner. |
 | **Squad Confiance & paiement** | Avis, vérification d'identité, paiement, récapitulatifs. | Note, Badge, Callout, Ligne de détail | Les messages d'erreur, d'alerte et de confirmation doivent être les mêmes partout. |
@@ -44,8 +44,8 @@ Truffe compte une quarantaine de personnes réparties en équipes produit, chacu
 | **Qualité & accessibilité** | Recette des écrans. | Checklists, contrastes des fiches | Vérifier vite, avec des critères écrits. |
 
 ## Comment on travaille ensemble
-- **Qui modifie quoi.** Seul le gestionnaire du DS modifie la Lib, les tokens, les fiches et les règles. Les autres équipes les utilisent tels quels ([détail](/Rules/)).
-- **Il manque quelque chose ?** Une demande d'évolution au gestionnaire du DS : le besoin, le contexte, une maquette. En attendant, un composant `Local/` est possible ([règle](/Rules/06-construction-ecrans)).
+- **Qui modifie quoi.** Seul le gestionnaire du DS, Martin Molet, modifie la Lib, les tokens, les fiches et les règles. Les autres équipes les utilisent tels quels ([détail](/Rules/)).
+- **Il manque quelque chose ?** Une demande d'évolution au gestionnaire du DS : le besoin, le contexte, une maquette. Une fois la demande validée, un composant `Local/` est possible en attendant ([règle](/Rules/06-construction-ecrans)).
 - **Statuts.** Chaque composant est `draft`, `beta`, `stable` ou `deprecated`. Un composant `deprecated` ne s'utilise plus.
 - **Versions.** Chaque changement est noté dans les [nouveautés](/CHANGELOG), avec sa date. Une version regroupe plusieurs changements.
 
