@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 IMAGES = json.loads((ROOT / ".vitepress" / "figma-images.json").read_text(encoding="utf-8"))["images"]
 # Composants sans planche d'anatomie, avec la raison. Toute entrée ici est une décision du gestionnaire du DS.
 SANS_ANATOMIE = {
-    "icon": "à décider : les icônes sont décrites en texte (tracé, taille, couleur), sans planche VisuelsLib",
+    "icon": "pas d’natomie pour les icônes (décision de Martin Molet, 2026-12-11)",
 }
 
 errors = []
