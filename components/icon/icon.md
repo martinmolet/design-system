@@ -1,5 +1,6 @@
 ---
 name: Icon
+aliases: [icône, pictogramme, Lucide]
 type: component
 level: atome
 status: beta

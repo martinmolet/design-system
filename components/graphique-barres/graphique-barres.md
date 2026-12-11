@@ -1,5 +1,6 @@
 ---
 name: Graphique en barres
+aliases: [bar chart, histogramme, graphique, data viz, dataviz]
 type: component
 level: molécule
 status: beta

@@ -1,5 +1,6 @@
 ---
 name: Chip
+aliases: [filtre, puce, option, sélection]
 type: component
 level: atome
 status: beta

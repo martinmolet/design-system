@@ -1,5 +1,6 @@
 ---
 name: Field
+aliases: [champ, input, saisie, formulaire, select, liste déroulante, textarea]
 type: component
 level: molécule
 status: beta

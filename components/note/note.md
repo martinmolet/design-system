@@ -1,5 +1,6 @@
 ---
 name: Note
+aliases: [avis, étoiles, notation, rating]
 type: component
 level: atome
 status: beta

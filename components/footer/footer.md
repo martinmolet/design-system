@@ -1,5 +1,6 @@
 ---
 name: Footer
+aliases: [pied de page]
 type: component
 level: organisme
 status: beta

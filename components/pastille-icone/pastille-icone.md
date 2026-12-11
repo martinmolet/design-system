@@ -1,5 +1,6 @@
 ---
 name: Pastille icône
+aliases: [pastille, icône colorée, illustration de service]
 type: component
 level: atome
 status: beta

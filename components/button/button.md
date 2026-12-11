@@ -1,5 +1,6 @@
 ---
 name: Button
+aliases: [bouton, CTA, action, lien bouton]
 type: component
 level: atome
 status: beta

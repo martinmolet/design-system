@@ -1,5 +1,6 @@
 ---
 name: Badge
+aliases: [statut, étiquette, tag, compteur]
 type: component
 level: atome
 status: beta

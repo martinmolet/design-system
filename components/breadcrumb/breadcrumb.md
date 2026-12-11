@@ -1,5 +1,6 @@
 ---
 name: Breadcrumb
+aliases: [fil d'Ariane, chemin, arborescence]
 type: component
 level: molécule
 status: beta

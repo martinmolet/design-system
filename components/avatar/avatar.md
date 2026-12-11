@@ -1,5 +1,6 @@
 ---
 name: Avatar
+aliases: [photo de profil, initiales, portrait]
 type: component
 level: atome
 status: beta

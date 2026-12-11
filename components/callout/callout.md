@@ -1,5 +1,6 @@
 ---
 name: Callout
+aliases: [encart, alerte, message, info, astuce, bannière]
 type: component
 level: molécule
 status: beta

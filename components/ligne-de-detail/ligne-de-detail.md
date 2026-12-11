@@ -1,5 +1,6 @@
 ---
 name: Ligne de détail
+aliases: [récapitulatif, prix, total, libellé valeur]
 type: component
 level: molécule
 status: beta

@@ -1,5 +1,6 @@
 ---
 name: Calendar
+aliases: [calendrier, dates, disponibilités, date picker]
 type: component
 level: organisme
 status: beta

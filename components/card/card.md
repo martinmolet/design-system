@@ -1,5 +1,6 @@
 ---
 name: Card
+aliases: [carte, conteneur, bloc, tuile]
 type: component
 level: molécule
 status: beta

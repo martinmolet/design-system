@@ -1,5 +1,6 @@
 ---
 name: Header
+aliases: [en-tête, navigation, barre du haut, menu]
 type: component
 level: organisme
 status: beta

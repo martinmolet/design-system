@@ -1,5 +1,6 @@
 ---
 name: Tabs
+aliases: [onglets, sélecteur segmenté, segmented control]
 type: component
 level: molécule
 status: beta

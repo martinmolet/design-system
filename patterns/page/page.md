@@ -1,5 +1,6 @@
 ---
 name: Template/Page
+aliases: [template, gabarit, page, écran, layout]
 type: pattern
 status: beta
 depuis: 0.1.0

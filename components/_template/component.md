@@ -1,5 +1,6 @@
 ---
 name: ComponentName            # identique au composant Figma
+aliases: []   # autres noms possibles (français, anglais) : servent à INDEX.md
 type: component
 level: atome                   # atome | molécule | organisme
 status: draft                  # draft | beta | stable | deprecated

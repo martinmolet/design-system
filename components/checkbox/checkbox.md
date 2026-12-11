@@ -1,5 +1,6 @@
 ---
 name: Checkbox
+aliases: [case à cocher, choix multiple]
 type: component
 level: atome
 status: beta

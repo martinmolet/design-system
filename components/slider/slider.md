@@ -1,5 +1,6 @@
 ---
 name: Slider
+aliases: [curseur, plage, range, min max]
 type: component
 level: atome
 status: beta

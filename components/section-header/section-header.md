@@ -1,5 +1,6 @@
 ---
 name: Section header
+aliases: [titre de section, en-tête de section]
 type: component
 level: molécule
 status: beta

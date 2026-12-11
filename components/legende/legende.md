@@ -1,5 +1,6 @@
 ---
 name: Légende
+aliases: [légende, code couleur]
 type: component
 level: atome
 status: beta

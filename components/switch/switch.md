@@ -1,5 +1,6 @@
 ---
 name: Switch
+aliases: [interrupteur, toggle, on off]
 type: component
 level: atome
 status: beta

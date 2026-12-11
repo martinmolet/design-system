@@ -1,5 +1,6 @@
 ---
 name: Anneau
+aliases: [donut, camembert, répartition, graphique circulaire]
 type: component
 level: molécule
 status: beta
