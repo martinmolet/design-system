@@ -5,7 +5,7 @@ description: Construire un écran ou un parcours avec le design system Truffe, d
 
 # Construire un écran avec Truffe
 
-Les règles sont dans `Rules/06-construction-ecrans.md` : les lire avant de produire (lignes dans `INDEX.md`). Cette skill donne l'ordre des étapes, pas les règles.
+Les règles sont dans `Rules/06-construction-ecrans.md` : les lire avant de produire (lignes dans `INDEX-IA.md`). Cette skill donne l'ordre des étapes, pas les règles.
 
 ## Étapes
 1. **La demande.** Il faut : l'écran, le Thème (Client ou Pet sitter), le support (Desktop ou Mobile), l'apparence (Light ou Dark), le contenu. S'il en manque, demander en une question ; ne pas inventer de contenu métier.

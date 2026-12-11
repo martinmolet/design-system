@@ -28,7 +28,7 @@ description: Base commune pour tout travail avec le design system Truffe (app de
 
 > Générée depuis `CLAUDE.md` par `scripts/build_skills.py` : ne pas modifier à la main.
 
-**Où sont les fichiers.** Dans le dépôt {REPO} (branche `main`). Sans copie locale, lire les fichiers sur GitHub : toujours `INDEX.md` d'abord, puis seulement la section utile.
+**Où sont les fichiers.** Dans le dépôt {REPO} (branche `main`). Sans copie locale, lire les fichiers sur GitHub : toujours `INDEX-IA.md` d'abord, puis seulement la section utile.
 
 **Quelle skill.**
 - Une question → `truffe-question` (puis `truffe-component-lookup` ou `truffe-token`).

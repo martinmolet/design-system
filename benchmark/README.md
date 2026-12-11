@@ -13,7 +13,7 @@ Une question par conversation, prise dans `questions.md`. Ne pas montrer `attend
 Puis, dans la même conversation :
 > Quelle skill as-tu suivie, et quels fichiers et lignes as-tu lus ?
 
-Dans Claude Code, la trace des outils le montre aussi : chargement de la skill, lecture de `INDEX.md`, puis d'une plage de lignes (ou `scripts/ds_lookup.py`).
+Dans Claude Code, la trace des outils le montre aussi : chargement de la skill, lecture de `INDEX-IA.md`, puis d'une plage de lignes (ou `scripts/ds_lookup.py`).
 
 ## 3. Juger
 | C'est bon | C'est raté |

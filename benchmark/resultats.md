@@ -1,7 +1,7 @@
 # Résultats · benchmark du 2026-12-11
 
 20 questions (`questions.md`), posées à des agents sans historique, en deux lots de 10, dans trois configurations :
-- **A · skills ciblées** : CLAUDE.md, `INDEX.md`, skills `truffe-*`, `scripts/ds_lookup.py`.
+- **A · skills ciblées** : CLAUDE.md, `INDEX-IA.md`, skills `truffe-*`, `scripts/ds_lookup.py`.
 - **B · sans skill** : exploration libre (README, Rules, fiches, tokens), sans index ni skill.
 - **C · tout lire d'abord** : tous les `Rules/` et `foundations/`, puis les fiches complètes des composants concernés.
 

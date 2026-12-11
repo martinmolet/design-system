@@ -9,7 +9,7 @@ Personne ne modifie la Lib sauf le gestionnaire du DS (`Rules/README.md`). On ne
 
 ## Décider, dans cet ordre
 1. **Demander le besoin** en une question, si ce n'est pas clair : quelle information ou quelle action, dans quel écran.
-2. **Un composant existe ?** Tableau « Besoin exprimé → Composant du DS » de `Rules/06` (section « Si un product designer crée un composant à la main ») (et les « Autres noms » de `INDEX.md`). Si oui : le nommer, avec la propriété ou la variante qui répond.
+2. **Un composant existe ?** Tableau « Besoin exprimé → Composant du DS » de `Rules/06` (section « Si un product designer crée un composant à la main ») (et les « Autres noms » de `INDEX-IA.md`). Si oui : le nommer, avec la propriété ou la variante qui répond.
 3. **Une combinaison suffit ?** Par exemple une `Card` dont le slot `Contenu` reçoit des composants existants. Si oui : la décrire.
 4. **Sinon, un composant local** en attendant : règles de `Rules/06` § 4 (préfixe `Local/`, tokens, auto-layout, états, testé dans les modes).
 5. **Et une demande d'évolution**, à envoyer au gestionnaire du DS, rédigée ainsi :

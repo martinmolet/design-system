@@ -13,7 +13,7 @@ Lancer `python3 scripts/ds_lookup.py token <nom>` (ex. `color/action/primary`, `
 Sans terminal : chercher le nom dans `tokens/theme/client.json`, suivre l'alias dans `tokens/light-dark/light.json` (ligne `…/client`), puis dans `tokens/primitives/primitives.json`. Ne pas lire les fichiers en entier : rechercher la clé.
 
 ## Quel token pour quel usage
-- Couleurs : `Rules/01-tokens.md` (section « Règle ») et le tableau « Collection Thème » de `foundations/couleur.md`, par ses lignes dans `INDEX.md`.
+- Couleurs : `Rules/01-tokens.md` (section « Règle ») et le tableau « Collection Thème » de `foundations/couleur.md`, par ses lignes dans `INDEX-IA.md`.
 - Dimensions : `foundations/espacement.md`, section utile.
 - Pour un composant donné : sa section **Spécifications › Tokens** (voir `truffe-component-lookup`).
 

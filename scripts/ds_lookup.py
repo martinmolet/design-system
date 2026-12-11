@@ -38,7 +38,7 @@ def cmd_find(query):
     q = norm(query)
     hits = [(p, fm, text) for p, fm, names, text in fiches() if any(q in norm(n) or norm(n) in q for n in names)]
     if not hits:
-        print(f"Aucune fiche pour « {query} ». Voir INDEX.md ; si le besoin n'est pas couvert, le dire.")
+        print(f"Aucune fiche pour « {query} ». Voir INDEX-IA.md ; si le besoin n'est pas couvert, le dire.")
         return
     for p, fm, text in hits:
         print(f"{fm.get('name')} · {p.relative_to(ROOT)}")

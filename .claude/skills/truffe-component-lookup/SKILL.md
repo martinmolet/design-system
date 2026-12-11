@@ -5,11 +5,11 @@ description: Trouver dans la fiche d'un composant du DS Truffe la seule section 
 
 # Question sur un composant
 
-Toutes les fiches ont les mêmes sections, dans le même ordre. On lit **la section qui correspond à la question**, par ses lignes données dans `INDEX.md` (ou `python3 scripts/ds_lookup.py section <composant> <section>`).
+Toutes les fiches ont les mêmes sections, dans le même ordre. On lit **la section qui correspond à la question**, par ses lignes données dans `INDEX-IA.md` (ou `python3 scripts/ds_lookup.py section <composant> <section>`).
 
 | La question porte sur… | Section à lire |
 |---|---|
-| Ce que c'est, à quoi il sert | La ligne « Rôle » de `INDEX.md` suffit |
+| Ce que c'est, à quoi il sert | La ligne « Rôle » de `INDEX-IA.md` suffit |
 | Variantes, tailles, valeurs possibles, valeur par défaut | **Propriétés** |
 | Sous-composant (`_Nom/…`) | **Propriétés** › Sous-composant |
 | Quand l'utiliser ou prendre un autre composant | **Quand l'utiliser** |
@@ -26,4 +26,4 @@ Toutes les fiches ont les mêmes sections, dans le même ordre. On lit **la sect
 - Une section, parfois deux. Jamais la fiche entière, jamais une autre fiche pour comparer, sauf si la question compare deux composants.
 - Citer les propriétés et valeurs **telles qu'écrites** (`Type=Primary`, `Size=M`), sans les traduire.
 - Si la section contient « À compléter. », répondre que l'information n'est pas encore documentée.
-- Le composant n'existe pas dans `INDEX.md` : le dire, proposer le composant le plus proche (tableau de `Rules/06`) et une demande d'évolution. Ne pas en décrire un imaginaire.
+- Le composant n'existe pas dans `INDEX-IA.md` : le dire, proposer le composant le plus proche (tableau de `Rules/06`) et une demande d'évolution. Ne pas en décrire un imaginaire.

@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
-"""Génère INDEX.md : la carte du dépôt pour les agents IA.
+"""Génère INDEX-IA.md : la carte du dépôt pour les agents IA.
 
 Pour chaque fiche (composants, pattern, fondations, règles) : nom, autres noms,
-chemin, et la plage de lignes de chaque section. Un agent lit INDEX.md, puis
+chemin, et la plage de lignes de chaque section. Un agent lit INDEX-IA.md, puis
 seulement les lignes de la section utile, au lieu de toute la documentation.
 
 Usage :
-  python3 scripts/build_index.py          # écrit INDEX.md
-  python3 scripts/build_index.py --check  # échoue si INDEX.md n'est pas à jour (CI)
+  python3 scripts/build_index.py          # écrit INDEX-IA.md
+  python3 scripts/build_index.py --check  # échoue si INDEX-IA.md n'est pas à jour (CI)
 """
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "INDEX.md"
+OUT = ROOT / "INDEX-IA.md"
 
 
 def frontmatter(text):
@@ -138,8 +138,8 @@ if __name__ == "__main__":
     content = build()
     if "--check" in sys.argv:
         if not OUT.exists() or OUT.read_text(encoding="utf-8") != content:
-            sys.exit("INDEX.md n'est pas à jour : lancer python3 scripts/build_index.py")
-        print("INDEX.md à jour")
+            sys.exit("INDEX-IA.md n'est pas à jour : lancer python3 scripts/build_index.py")
+        print("INDEX-IA.md à jour")
     else:
         OUT.write_text(content, encoding="utf-8")
-        print(f"INDEX.md écrit ({content.count(chr(10))} lignes)")
+        print(f"INDEX-IA.md écrit ({content.count(chr(10))} lignes)")
