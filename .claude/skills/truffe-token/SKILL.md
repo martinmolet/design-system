@@ -1,5 +1,5 @@
 ---
-name: ds-token
+name: truffe-token
 description: Donner la valeur exacte d'un token du DS Truffe dans chaque mode, ou le bon token pour un usage, sans parcourir les fichiers JSON. À utiliser pour toute question de couleur, d'espacement, de taille, de rayon ou de typo.
 ---
 
@@ -15,7 +15,7 @@ Sans terminal : chercher le nom dans `tokens/theme/client.json`, suivre l'alias 
 ## Quel token pour quel usage
 - Couleurs : `Rules/01-tokens.md` (section « Règle ») et le tableau « Collection Thème » de `foundations/couleur.md`, par ses lignes dans `INDEX.md`.
 - Dimensions : `foundations/espacement.md`, section utile.
-- Pour un composant donné : sa section **Spécifications › Tokens** (voir `ds-composant`).
+- Pour un composant donné : sa section **Spécifications › Tokens** (voir `truffe-component-lookup`).
 
 ## Règles
 - Ne proposer que des tokens de **Thème** (couleurs) et de **Responsive** (dimensions). Jamais une primitive (`color/violet/600`), un token de `Light & Dark Mode` (`…/client`) ni une valeur brute.

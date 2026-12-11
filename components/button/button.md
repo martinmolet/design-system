@@ -117,6 +117,8 @@ Actions d’une carte de demande côté Pet sitter.
 | M | `control/height-m` (44 / 48 mobile) | `space/l` | `space/xs` | `icon/size-s` | `Body/Bold` |
 | L | `control/height-l` (56) | `space/xl` | `space/xs` | `icon/size-m` | `Body/Bold` |
 
+Rayon : `radius/full` pour toutes les tailles.
+
 ### Tokens par type
 | Type | Fond | Contour | Texte | Icône |
 |---|---|---|---|---|

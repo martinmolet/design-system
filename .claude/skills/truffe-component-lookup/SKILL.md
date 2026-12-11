@@ -1,5 +1,5 @@
 ---
-name: ds-composant
+name: truffe-component-lookup
 description: Trouver dans la fiche d'un composant du DS Truffe la seule section qui répond (propriétés, usage, tokens, accessibilité, construction dans Figma). À utiliser pour toute question sur un composant précis.
 ---
 
@@ -15,7 +15,8 @@ Toutes les fiches ont les mêmes sections, dans le même ordre. On lit **la sect
 | Quand l'utiliser ou prendre un autre composant | **Quand l'utiliser** |
 | Bonne ou mauvaise pratique | **À faire / À éviter** |
 | De quoi il est fait (calques, styles de texte) | **Anatomie** |
-| Couleurs, espacements, rayons, hauteurs | **Spécifications** › Tokens (puis `ds-token` pour une valeur) |
+| Ce qui change entre desktop et mobile | **Anatomie** et **Propriétés** (et Spécifications › Principe d'automatisation s'il existe) |
+| Couleurs, espacements, rayons, hauteurs | **Spécifications** › Tokens (puis `truffe-token` pour une valeur) |
 | États (hover, focus, disabled) | **Spécifications** › États |
 | Contraste, clavier, lecteur d'écran, cible tactile | **Accessibilité** (+ Spécifications › Contrastes s'il y en a) |
 | Le poser dans un écran, le régler (IA ou humain) | **Propriétés**, puis Spécifications › Règles pour la génération par IA |

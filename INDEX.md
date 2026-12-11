@@ -2,7 +2,7 @@
 
 Généré par `python3 scripts/build_index.py` : ne pas modifier à la main.
 Chaque section est donnée avec ses lignes (`début-fin`) : lire **seulement** ces lignes du fichier.
-Méthode de recherche : `.claude/skills/ds-question/SKILL.md`.
+Méthode de recherche : `.claude/skills/truffe-question/SKILL.md`.
 
 ## Composants et pattern
 Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand l'utiliser, À faire / À éviter, Propriétés, Accessibilité, puis les Spécifications (tokens, contrastes, états, règles IA).
@@ -13,7 +13,7 @@ Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand 
 | **Avatar** | photo de profil, initiales, portrait | Représente une personne ou un animal par ses initiales ou une icône. | `components/avatar/avatar.md` | Aperçu 38-39 / Anatomie 41-45 / En situation 47-50 / Quand l'utiliser 52-54 / À faire / À éviter 56-63 / Propriétés 65-73 / Accessibilité 75-76 |
 | **Badge** | statut, étiquette, tag, compteur | Étiquette non cliquable : statut, caractéristique ou compteur. | `components/badge/badge.md` | Aperçu 38-39 / Anatomie 41-45 / En situation 47-50 / Quand l'utiliser 52-55 / À faire / À éviter 57-64 / Propriétés 66-76 / Accessibilité 78-79 |
 | **Breadcrumb** | fil d'Ariane, chemin, arborescence | Fil d'Ariane : situe la page dans l'arborescence. | `components/breadcrumb/breadcrumb.md` | Aperçu 32-33 / Anatomie 35-38 / En situation 40-43 / Quand l'utiliser 45-47 / À faire / À éviter 49-56 / Propriétés 58-70 / · Sous-composant _Breadcrumb/Niveau 63-70 / Accessibilité 72-73 |
-| **Button** | bouton, CTA, action, lien bouton | Déclenche une action. Un seul Primary par écran. | `components/button/button.md` | Aperçu 59-62 / Anatomie 64-69 / En situation 71-74 / Quand l'utiliser 76-83 / À faire / À éviter 85-92 / Propriétés 94-104 / Accessibilité 106-110 / Spécifications 112-190 / · Tokens par taille 113-118 / · Tokens par type 120-125 / · Disabled 127-134 / · Valeurs résolues 136-153 / · Contrastes (WCAG 2.2) 155-170 / · États 172-175 / · Règles pour la génération par IA 177-184 / · Exemple 186-190 |
+| **Button** | bouton, CTA, action, lien bouton | Déclenche une action. Un seul Primary par écran. | `components/button/button.md` | Aperçu 59-62 / Anatomie 64-69 / En situation 71-74 / Quand l'utiliser 76-83 / À faire / À éviter 85-92 / Propriétés 94-104 / Accessibilité 106-110 / Spécifications 112-192 / · Tokens par taille 113-120 / · Tokens par type 122-127 / · Disabled 129-136 / · Valeurs résolues 138-155 / · Contrastes (WCAG 2.2) 157-172 / · États 174-177 / · Règles pour la génération par IA 179-186 / · Exemple 188-192 |
 | **Calendar** | calendrier, dates, disponibilités, date picker | Calendrier mensuel avec états de jours. | `components/calendar/calendar.md` | Aperçu 41-42 / Anatomie 44-49 / En situation 51-54 / Quand l'utiliser 56-58 / À faire / À éviter 60-67 / Propriétés 69-82 / · Sous-composant _Calendar/Jour 74-82 / Accessibilité 84-85 |
 | **Callout** | encart, alerte, message, info, astuce, bannière | Encart de message ou d'astuce dans la page. | `components/callout/callout.md` | Aperçu 40-41 / Anatomie 43-47 / En situation 49-52 / Quand l'utiliser 54-56 / À faire / À éviter 58-65 / Propriétés 67-78 / Accessibilité 80-81 |
 | **Card** | carte, conteneur, bloc, tuile | Conteneur générique, contenu libre par slot natif. | `components/card/card.md` | Aperçu 35-36 / Anatomie 38-43 / En situation 45-48 / Quand l'utiliser 50-51 / À faire / À éviter 53-60 / Propriétés 62-70 / Accessibilité 72-73 |
@@ -43,7 +43,7 @@ Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand 
 | **Élévation** | `foundations/elevation.md` | fichier court : lire en entier (25 lignes) |
 | **Espacement, rayons & bordures** | `foundations/espacement.md` | Espacements · space/* 14-17 / Rayons · radius/* 19-21 / Bordures · border/* 23-25 / Contrôles · control/* 27-30 / Tailles propres à un composant 32-35 / À faire / À éviter 37-39 |
 | **Grille & layout** | `foundations/grille.md` | Grille 16-21 / · Style de grille Figma · Grille/Colonnes 20-21 / Valeurs en texte (agents IA, lecture sur GitHub) 23-38 / Largeurs de contenu 40-43 / Valeurs en texte 45-59 / Règles d'usage 61-64 / Variables de device 66-73 |
-| **Iconographie** | `foundations/iconographie.md` | Tailles · icon/size-* 16-19 / Couleurs · color/icon/* 21-22 / Catalogue 24-27 |
+| **Iconographie** | `foundations/iconographie.md` | Tailles · icon/size-* 16-21 / Couleurs · color/icon/* 23-24 / Catalogue 26-29 |
 | **Thèmes & modes** | `foundations/themes.md` | Une seule collection de couleurs à utiliser 22-23 / Construction 25-38 / Règle 40-41 |
 | **Typographie** | `foundations/typographie.md` | Familles 14-19 / Échelle 21-24 / Valeurs en texte (agents IA, lecture sur GitHub) 26-42 / Tokens de taille et d'interligne 44-49 / À faire / À éviter 51-53 |
 | **Principes** | `Rules/00-principes.md` | fichier court : lire en entier (6 lignes) |

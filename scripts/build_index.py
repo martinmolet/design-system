@@ -110,7 +110,7 @@ def build():
         "",
         "Généré par `python3 scripts/build_index.py` : ne pas modifier à la main.",
         "Chaque section est donnée avec ses lignes (`début-fin`) : lire **seulement** ces lignes du fichier.",
-        "Méthode de recherche : `.claude/skills/ds-question/SKILL.md`.",
+        "Méthode de recherche : `.claude/skills/truffe-question/SKILL.md`.",
         "",
         "## Composants et pattern",
         "Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand l'utiliser, "

@@ -16,6 +16,8 @@ Bibliothèque **Lucide**, trait de 2 px dessiné sur 24 px puis vectorisé : l'�
 ## Tailles · `icon/size-*`
 <IconGrid sizes />
 
+`icon/size-s` : 16 px (20 px en mobile) · `icon/size-m` : 24 px · `icon/size-l` : 32 px.
+
 <ResponsiveTokens prefix="icon" visual="square" />
 
 ## Couleurs · `color/icon/*`

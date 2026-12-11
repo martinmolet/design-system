@@ -7,7 +7,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 ## [Non publié]
 
 ### Ajouté
-- 2026-12-11 · Recherche rapide pour les agents IA : `INDEX.md` (chaque fiche, ses autres noms et les lignes de chaque section), skills `ds-question`, `ds-composant`, `ds-token`, et `scripts/ds_lookup.py`. Les fiches ont un champ `aliases`.
+- 2026-12-11 · Benchmark de 20 questions (`benchmark/`) et guide pour tester son LLM avec le DS.
+- 2026-12-11 · Recherche rapide pour les agents IA : `INDEX.md` (chaque fiche, ses autres noms et les lignes de chaque section), skills `truffe-core`, `truffe-question`, `truffe-component-lookup`, `truffe-token`, `truffe-screen-builder`, `truffe-figma-builder`, `truffe-audit`, `truffe-component-evolution` (emballables en ZIP par `scripts/build_skills.py --zip`), et `scripts/ds_lookup.py`. Les fiches ont un champ `aliases`.
 - 2026-12-08 · Schéma du lien entre Primitives, Light & Dark Mode et Thème dans Couleur et Thèmes & modes.
 - 2026-12-08 · Tokens `color/data/*` pour les graphiques : 3 séries, une teinte atténuée de la série 1, piste et repères. La série 1 suit l'Espace.
 - 2026-12-08 · Composants Graphique en barres, Anneau et Progression (variables `anneau/size`, `progression/height`, `progression/gauge-size`).

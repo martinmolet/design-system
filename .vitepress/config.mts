@@ -37,7 +37,7 @@ export default defineConfig({
   lastUpdated: true,
   ignoreDeadLinks: true,
   // Fichiers destinés aux agents IA ou techniques : pas de page publique.
-  srcExclude: ['CLAUDE.md', 'AGENTS.md', 'INDEX.md', '.claude/**', 'tokens/**', 'scripts/**', 'node_modules/**', '**/_template/**'],
+  srcExclude: ['CLAUDE.md', 'AGENTS.md', 'INDEX.md', '.claude/**', 'benchmark/**', 'dist/**', 'tokens/**', 'scripts/**', 'node_modules/**', '**/_template/**'],
   rewrites: {
     'README.md': 'a-propos.md',
     'components/README.md': 'components/index.md',

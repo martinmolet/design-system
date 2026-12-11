@@ -27,7 +27,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: INDEX.md à jour
-        run: python3 scripts/build_index.py --check
+        run: python3 scripts/build_index.py --check && python3 scripts/build_skills.py --check
       - name: Images des composants depuis Figma
         run: node scripts/fetch_figma_images.mjs
         env:

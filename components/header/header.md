@@ -47,7 +47,7 @@ related: [Icon, _Header/Lien]
 ecarts:
   - "Pas d'état Hover ni Focus sur `_Header/Lien` (absents des maquettes). À ajouter pour respecter Rules/04 (focus visible)."
   - "Padding vertical : `space/m` (16 / 12). Les maquettes mobiles utilisaient 8 px ; la barre mobile est donc un peu plus haute."
-  - "Badge Pro manuel : il dépend de l'espace (Pet sitter) mais reste une propriété. Il pourrait être automatisé par une variable booléenne dans la collection Thème, ce qui demande d'assouplir Rules/01 (seules Sémantique et Responsive sont autorisées)."
+  - "Badge Pro manuel : il dépend de l'espace (Pet sitter) mais reste une propriété. Il pourrait être automatisé par une variable booléenne dans la collection Thème, ce qui demande d'assouplir Rules/01 (seules les couleurs de Thème et les dimensions de Responsive sont autorisées)."
   - "Avatar provisoire : cercle + Icône/Utilisateur en attendant un composant Avatar."
 ---
 
