@@ -5,7 +5,7 @@ description: Trouver dans la fiche d'un composant du DS Truffe la seule section 
 
 # Question sur un composant
 
-Toutes les fiches ont les mêmes sections, dans le même ordre. On lit **la section qui correspond à la question**, par ses lignes données dans `INDEX-IA.md` (ou `python3 scripts/ds_lookup.py section <composant> <section>`).
+Toutes les fiches ont les mêmes sections, dans le même ordre. On lit **la section qui correspond à la question**, par ses lignes données dans `INDEX-IA.md` (ou `python3 scripts/ds_lookup.py section <composant> <section>` avec une copie du dépôt et un terminal ; sinon, lire `INDEX-IA.md` sur GitHub : https://github.com/martinmolet/design-system/blob/main/INDEX-IA.md).
 
 | La question porte sur… | Section à lire |
 |---|---|

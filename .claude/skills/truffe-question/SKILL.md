@@ -7,6 +7,8 @@ description: Répondre à une question sur le design system Truffe (composant, t
 
 But : la bonne réponse, sourcée, en lisant **une ou deux sections**, jamais toute la doc.
 
+**Où lire.** Avec une copie du dépôt et un terminal, `python3 scripts/ds_lookup.py` fait la recherche. Sinon (Claude.ai, agent Figma), lire `INDEX-IA.md` sur GitHub (https://github.com/martinmolet/design-system/blob/main/INDEX-IA.md), puis la section utile par ses lignes.
+
 ## Méthode
 1. **Repérer le sujet** de la question : un composant, un token, une règle, une fondation, un écran à construire.
 2. **Ouvrir `INDEX-IA.md`** (ou lancer `python3 scripts/ds_lookup.py find <mot>`). Il donne le fichier et les lignes de chaque section. Les « Autres noms » servent à trouver le bon composant (bouton → Button, jauge → Progression).
@@ -17,7 +19,7 @@ But : la bonne réponse, sourcée, en lisant **une ou deux sections**, jamais to
 | Sujet | Où chercher |
 |---|---|
 | Un composant | `INDEX-IA.md` → la section de sa fiche (`truffe-component-lookup`) |
-| Un token, une couleur, une taille | `python3 scripts/ds_lookup.py token <nom>` (`truffe-token`) |
+| Un token, une couleur, une taille | `truffe-token` (`ds_lookup.py token <nom>`, sinon les fichiers de `tokens/`) |
 | Une règle (« a-t-on le droit de… ») | `INDEX-IA.md` → la section de `Rules/0x-….md` |
 | Construire un écran | `Rules/06-construction-ecrans.md`, section utile ; méthode LLM : `demarrer-llm.md` |
 | Quel composant pour un besoin | Tableau « Besoin exprimé → Composant du DS » de `Rules/06-construction-ecrans.md` (section « Si un product designer crée un composant à la main ») |

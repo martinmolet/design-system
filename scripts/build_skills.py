@@ -19,6 +19,8 @@ REPO = "https://github.com/martinmolet/design-system"
 
 def core():
     body = (ROOT / "CLAUDE.md").read_text(encoding="utf-8").split("\n", 1)[1].lstrip()
+    # La maintenance du dépôt ne concerne que le gestionnaire du DS : on ne la donne pas aux autres.
+    body = body.split("## Maintenance du DS", 1)[0].rstrip() + "\n"
     return f"""---
 name: truffe-core
 description: Base commune pour tout travail avec le design system Truffe (app de pet sitting, espaces Client et Pet sitter) : sources, ordre de priorité, règles d'or et skills à utiliser. À charger dès qu'une question ou une tâche concerne Truffe, surtout hors du dépôt (Claude.ai, agent Figma).

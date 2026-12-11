@@ -5,7 +5,7 @@ description: Poser un écran Truffe dans Figma avec le MCP Figma, en vraies inst
 
 # Construire dans Figma avec la Lib Truffe
 
-Suivre aussi la skill Figma `figma-use` pour l'API. Celle-ci n'ajoute que ce qui est propre à Truffe.
+Pour l'API Figma, charger d'abord la skill `figma-use` : celle du plugin Figma si elle est installée, sinon celle que sert le MCP Figma (`get_figma_skill`, ou la ressource `skill://figma/figma-use/SKILL.md`). Sans aucune des deux, le dire et s'arrêter plutôt qu'écrire dans Figma à l'aveugle. Cette skill-ci n'ajoute que ce qui est propre à Truffe.
 
 ## Repères
 - Lib : fichier `BmWPsJmZW8QbQfTTrdgGy2`, **jamais modifiée** (`Rules/README.md`). Le fichier de travail doit avoir la librairie « Lib » activée.
