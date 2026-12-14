@@ -5,6 +5,8 @@ type: component
 level: atome
 status: beta
 depuis: 0.1.0
+version: "1.1"
+historique: []
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=55-157"
   spec: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=58-498"   # bloc Figma Specs

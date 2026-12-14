@@ -5,6 +5,8 @@ type: component
 level: molécule
 status: beta
 depuis: non publié
+version: "1.1"
+historique: []
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=113-365"
   componentKey: "ebcc50ebc7e8a8c9a3b11ce3cc3556ee9fa1ce10"

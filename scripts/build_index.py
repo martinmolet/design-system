@@ -28,6 +28,18 @@ def frontmatter(text):
     return fm
 
 
+def historique(text):
+    """Mises à jour listées dans le frontmatter : - { version: "1.2", date: …, type: correctif, note: "…" }."""
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    out = []
+    for line in (m.group(1).splitlines() if m else []):
+        v = re.search(r'version:\s*"?([\d.]+)"?', line) if line.lstrip().startswith("- {") else None
+        if v:
+            ty = re.search(r"type:\s*([\wéè]+)", line)
+            out.append(f"{v.group(1)} · {ty.group(1) if ty else '?'}")
+    return out
+
+
 def sections(lines):
     """Titres ## et ### hors blocs de code, avec leur plage de lignes (1 = première ligne du fichier)."""
     heads, in_code = [], False
@@ -85,7 +97,7 @@ def rel(p):
 
 
 def build():
-    rows_comp, rows_other = [], []
+    rows_comp, rows_other, rows_ver = [], [], []
     files = sorted((ROOT / "components").glob("*/*.md")) + [ROOT / "patterns/page/page.md"]
     for p in files:
         if "_template" in p.parts:
@@ -94,6 +106,9 @@ def build():
         lines = text.splitlines()
         fm = frontmatter(text)
         aliases = fm.get("aliases", "").strip("[]")
+        if fm.get("version"):
+            h = historique(text)
+            rows_ver.append(f"| {fm.get('name', p.stem)} | {fm['version'].strip(chr(34))} | {', '.join(h) if h else '—'} |")
         rows_comp.append(
             f"| **{fm.get('name', p.stem)}** | {aliases} | {summary(text)} | `{rel(p)}` | {fmt_sections(sections(lines))} |"
         )
@@ -119,6 +134,14 @@ def build():
         "| Composant | Autres noms | Rôle | Fichier | Sections (lignes) |",
         "|---|---|---|---|---|",
         *rows_comp,
+        "",
+        "## Versions des composants",
+        "Version actuelle de chaque composant (identique à la fin de sa description dans Figma) et mises à jour "
+        "depuis 1.1, avec leur type : correctif, évolution ou rupture. Sert à `ds-compliant` pour mesurer le retard d'un fichier.",
+        "",
+        "| Composant | Version | Mises à jour (version · type) |",
+        "|---|---|---|",
+        *rows_ver,
         "",
         "## Fondations et règles",
         "",

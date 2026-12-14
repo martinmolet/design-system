@@ -5,6 +5,8 @@ type: component
 level: atome                   # atome | molécule | organisme
 status: draft                  # draft | beta | stable | deprecated
 depuis: 0.1.0                  # version du DS où le composant est apparu ; son historique est dans CHANGELOG.md
+version: "1.1"                 # version actuelle du composant, identique à la fin de sa description dans Figma
+historique: []                 # mises à jour depuis 1.1 : - { version: "1.2", date: AAAA-MM-JJ, type: correctif | évolution | rupture, note: "…" }
 figma:
   node: ""                     # https://www.figma.com/design/<fileKey>/…?node-id=…
   componentKey: ""

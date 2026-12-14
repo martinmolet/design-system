@@ -1,6 +1,6 @@
 ---
 name: truffe-audit
-description: Vérifier qu'un écran (Figma ou prototype) respecte le design system Truffe et ne rendre que les anomalies, chacune avec sa règle et sa correction. À utiliser quand on demande de relire, contrôler ou valider un écran, et avant de livrer un écran construit.
+description: Relire un écran que l'IA vient de construire (Figma ou prototype) avant de le livrer, et ne rendre que les anomalies. Pour un product designer qui vérifie son propre écran ou parcours, utiliser ds-compliant.
 ---
 
 # Auditer un écran

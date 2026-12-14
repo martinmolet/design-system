@@ -5,6 +5,8 @@ type: component
 level: atome
 status: beta
 depuis: non publié
+version: "1.1"
+historique: []
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=113-560"
   componentKey: "9e1a01ec989c87d1bd9e479f6a8bb20a45776cbc"

@@ -22,7 +22,7 @@ La source de vérité est le fichier Figma « Lib » (`ds.config.json → figma.
 Lire `Rules/` dans l'ordre numérique, en commençant par `Rules/README.md` (qui peut modifier quoi), puis `foundations/themes.md` : tout écran combine un mode Thème, Light & Dark Mode et Responsive ; les couleurs ne viennent que de la collection Thème. Les règles de tokens, de composants et de construction d'écrans sont dans `Rules/` et ne sont pas répétées ici.
 
 ## Skills
-Les skills de `.claude/skills/` disent où chercher et dans quel ordre, sans répéter les règles : `truffe-question` (une question), `truffe-component-lookup`, `truffe-token`, `truffe-screen-builder` et `truffe-figma-builder` (construire un écran), `truffe-audit` (relire un écran), `truffe-component-evolution` (un composant manque).
+Les skills de `.claude/skills/` disent où chercher et dans quel ordre, sans répéter les règles : `truffe-question` (une question), `truffe-component-lookup`, `truffe-token`, `truffe-screen-builder` et `truffe-figma-builder` (construire un écran), `truffe-audit` (relire un écran), `truffe-component-evolution` (un composant manque), `ds-compliant` (un product designer vérifie son écran ou son parcours).
 
 ## Répondre à une question sur le DS
 Pour une simple question, inutile de lire tout `Rules/`. Suivre `.claude/skills/truffe-question/SKILL.md` : partir de `INDEX-IA.md`, qui donne le fichier et les lignes de chaque section, et ne lire que la section utile. Avec une copie du dépôt et un terminal, `python3 scripts/ds_lookup.py` fait la recherche (`find`, `section`, `token`) ; sinon, lire `INDEX-IA.md` sur GitHub.

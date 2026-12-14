@@ -4,6 +4,8 @@ aliases: [template, gabarit, page, écran, layout]
 type: pattern
 status: beta
 depuis: 0.1.0
+version: "1.1"
+historique: []
 components: [Header, Footer]
 figma:
   node: "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=51-310"
