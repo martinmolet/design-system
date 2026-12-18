@@ -13,9 +13,8 @@ Fichier source de vérité : [Lib](https://www.figma.com/design/BmWPsJmZW8QbQfTT
 | Grille | 154:696 | Grille et largeurs `layout/content/*`, Desktop et Mobile | `foundations/grille.md` |
 | Élévation | 154:269 | Styles `Elevation/1` à `4` | `foundations/elevation.md` |
 | Une page par composant (Avatar → Tabs) | voir `ds.config.json` | en-tête, variantes, bloc Specs | `components/<nom>/` |
-| PATTERNS | 49:1337 | `Template/Page` (avec le style de grille `Grille/Colonnes`) | `patterns/page/` |
-| Écrans · Client | 5:3 | Maquettes de l'espace Client | — |
-| Écrans · Pet sitter | 5:4 | Maquettes de l'espace Pet sitter | — |
+| PATTERNS | 144:444 | Blocs réutilisables déjà utilisés dans des écrans : `Recherche`, `Pet sitters recommandés` | — |
+| TEMPLATES | 49:1337 | `Template/Page` et `Template/Recherche`, remplis de composants et de patterns (style de grille `Grille/Colonnes`) | `patterns/page/` |
 
 Les visuels de documentation sont dans un fichier à part, [VisuelsLib](https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib), construit avec les instances de la Lib publiée.
 

@@ -36,9 +36,8 @@
       "Slider": "55:156",
       "Switch": "55:43",
       "Tabs": "56:260",
-      "PATTERNS": "49:1337",
-      "Écrans · Client": "5:3",
-      "Écrans · Pet sitter": "5:4"
+      "PATTERNS": "144:444",
+      "TEMPLATES": "49:1337"
     },
     "variableCollections": {
       "Primitives": [

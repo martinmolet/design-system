@@ -6,6 +6,9 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 
 ## [Non publié]
 
+### Modifié
+- 2026-12-18 · Lib Figma : page PATTERNS (blocs réutilisables : Recherche, Pet sitters recommandés) et page TEMPLATES (Template/Page, Template/Recherche) ; les pages d'écrans ont été retirées. Page Welcome corrigée.
+
 ## [0.2.0] - 2026-12-18
 
 ### Ajouté
