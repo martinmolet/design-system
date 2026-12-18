@@ -590,6 +590,18 @@
     "progression-en-situation": {
       "file": "visuels",
       "id": "37:464"
+    },
+    "header-desktop-mobile": {
+      "file": "visuels",
+      "id": "48:376"
+    },
+    "footer-desktop-mobile": {
+      "file": "visuels",
+      "id": "48:510"
+    },
+    "page-desktop-mobile": {
+      "file": "visuels",
+      "id": "48:725"
     }
   },
   "files": {

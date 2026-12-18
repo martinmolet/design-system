@@ -53,6 +53,10 @@ ecarts:
 ## Aperçu
 ![Footer](/figma/footer.png)
 
+Le même composant en desktop et en mobile : le mode Responsive de l'écran suffit, colonnes, liens et stores se réorganisent seuls.
+
+![Footer en desktop et en mobile](/figma/footer-desktop-mobile.png)
+
 ## Anatomie
 ![Anatomie annotée : Footer](/figma/footer-anatomie.png)
 

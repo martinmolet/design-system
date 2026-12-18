@@ -61,6 +61,10 @@ ecarts:
 ## Aperçu
 ![Header](/figma/header.png)
 
+Le même composant en desktop et en mobile : le mode Responsive de l'écran suffit, le menu et le contenu changent seuls (variables `device/*`).
+
+![Header en desktop et en mobile](/figma/header-desktop-mobile.png)
+
 ## Anatomie
 ![Anatomie annotée : Header](/figma/header-anatomie.png)
 

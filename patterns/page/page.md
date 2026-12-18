@@ -24,6 +24,10 @@ ecarts: []
 ## Aperçu
 ![Template/Page](/figma/page.png)
 
+Un seul template pour les deux formats : le mode Responsive est réglé sur l'instance, et tout ce qu'elle contient suit.
+
+![Template/Page en desktop et en mobile](/figma/page-desktop-mobile.png)
+
 ## Anatomie
 ![Anatomie annotée : Template/Page](/figma/page-anatomie.png)
 
