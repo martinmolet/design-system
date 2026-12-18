@@ -3,7 +3,7 @@ name: Tabs
 aliases: [onglets, sélecteur segmenté, segmented control]
 type: component
 level: molécule
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

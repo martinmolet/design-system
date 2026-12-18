@@ -3,7 +3,7 @@ name: Anneau
 aliases: [donut, camembert, répartition, graphique circulaire]
 type: component
 level: molécule
-status: beta
+status: stable
 depuis: non publié
 version: "1.1"
 historique: []

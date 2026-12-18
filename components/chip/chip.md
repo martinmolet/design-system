@@ -3,7 +3,7 @@ name: Chip
 aliases: [filtre, puce, option, sélection]
 type: component
 level: atome
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

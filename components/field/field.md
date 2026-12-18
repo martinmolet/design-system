@@ -3,7 +3,7 @@ name: Field
 aliases: [champ, input, saisie, formulaire, select, liste déroulante, textarea]
 type: component
 level: molécule
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

@@ -3,7 +3,7 @@ name: Progression
 aliases: [jauge, barre de progression, objectif, avancement, progress]
 type: component
 level: atome
-status: beta
+status: stable
 depuis: non publié
 version: "1.1"
 historique: []

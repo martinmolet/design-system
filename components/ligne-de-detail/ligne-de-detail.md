@@ -3,7 +3,7 @@ name: Ligne de détail
 aliases: [récapitulatif, prix, total, libellé valeur]
 type: component
 level: molécule
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

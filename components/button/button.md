@@ -3,7 +3,7 @@ name: Button
 aliases: [bouton, CTA, action, lien bouton]
 type: component
 level: atome
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

@@ -3,7 +3,7 @@ name: Footer
 aliases: [pied de page]
 type: component
 level: organisme
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

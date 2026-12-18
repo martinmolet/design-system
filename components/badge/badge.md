@@ -3,7 +3,7 @@ name: Badge
 aliases: [statut, étiquette, tag, compteur]
 type: component
 level: atome
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

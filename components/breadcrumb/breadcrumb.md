@@ -3,7 +3,7 @@ name: Breadcrumb
 aliases: [fil d'Ariane, chemin, arborescence]
 type: component
 level: molécule
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

@@ -3,7 +3,7 @@ name: Pastille icône
 aliases: [pastille, icône colorée, illustration de service]
 type: component
 level: atome
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []

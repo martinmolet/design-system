@@ -3,7 +3,7 @@ name: Calendar
 aliases: [calendrier, dates, disponibilités, date picker]
 type: component
 level: organisme
-status: beta
+status: stable
 depuis: 0.1.0
 version: "1.1"
 historique: []
