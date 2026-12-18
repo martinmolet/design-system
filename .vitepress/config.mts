@@ -41,6 +41,7 @@ export default defineConfig({
   rewrites: {
     'README.md': 'a-propos.md',
     'components/README.md': 'components/index.md',
+    'templates/README.md': 'templates/index.md',
     'patterns/README.md': 'patterns/index.md',
     'Rules/README.md': 'Rules/index.md',
   },
@@ -49,6 +50,7 @@ export default defineConfig({
       { text: 'Démarrer', link: '/presentation' },
       { text: 'Fondations', link: '/foundations/themes' },
       { text: 'Composants', link: '/components/' },
+      { text: 'Templates', link: '/templates/' },
       { text: 'Patterns', link: '/patterns/' },
       { text: 'Nouveautés', link: '/CHANGELOG' },
       { text: 'Figma', link: 'https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib' },
@@ -62,6 +64,7 @@ export default defineConfig({
       ] },
       { text: 'Fondations', collapsed: false, items: items('foundations') },
       { text: 'Composants', collapsed: false, items: [{ text: "Vue d'ensemble", link: '/components/' }, ...items('components')] },
+      { text: 'Templates', collapsed: false, items: [{ text: "Vue d'ensemble", link: '/templates/' }, ...items('templates')] },
       { text: 'Patterns', collapsed: false, items: [{ text: "Vue d'ensemble", link: '/patterns/' }, ...items('patterns')] },
       { text: 'Règles (référence IA)', collapsed: true, items: [{ text: 'Index', link: '/Rules/' }, ...items('Rules')] },
       { text: 'Intégrations', collapsed: true, items: items('integrations') },

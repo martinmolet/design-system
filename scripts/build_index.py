@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Génère INDEX-IA.md : la carte du dépôt pour les agents IA.
 
-Pour chaque fiche (composants, pattern, fondations, règles) : nom, autres noms,
+Pour chaque fiche (composants, template, fondations, règles) : nom, autres noms,
 chemin, et la plage de lignes de chaque section. Un agent lit INDEX-IA.md, puis
 seulement les lignes de la section utile, au lieu de toute la documentation.
 
@@ -98,7 +98,7 @@ def rel(p):
 
 def build():
     rows_comp, rows_other, rows_ver = [], [], []
-    files = sorted((ROOT / "components").glob("*/*.md")) + [ROOT / "patterns/page/page.md"]
+    files = sorted((ROOT / "components").glob("*/*.md")) + [ROOT / "templates/page/page.md"]
     for p in files:
         if "_template" in p.parts:
             continue
@@ -127,7 +127,7 @@ def build():
         "Chaque section est donnée avec ses lignes (`début-fin`) : lire **seulement** ces lignes du fichier.",
         "Méthode de recherche : `.claude/skills/truffe-question/SKILL.md`.",
         "",
-        "## Composants et pattern",
+        "## Composants et template",
         "Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand l'utiliser, "
         "À faire / À éviter, Propriétés, Accessibilité, puis les Spécifications (tokens, contrastes, états, règles IA).",
         "",

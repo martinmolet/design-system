@@ -9,7 +9,7 @@ Pour l'API Figma, charger d'abord la skill `figma-use` : celle du plugin Figma s
 
 ## Repères
 - Lib : fichier `BmWPsJmZW8QbQfTTrdgGy2`, **jamais modifiée** (`Rules/README.md`). Le fichier de travail doit avoir la librairie « Lib » activée.
-- Clé d'un composant : `figma.componentKey` dans le frontmatter de sa fiche (lignes 1 à 15). Template : `patterns/page/page.md`.
+- Clé d'un composant : `figma.componentKey` dans le frontmatter de sa fiche (lignes 1 à 15). Template : `templates/page/page.md`.
 - Collections à régler sur l'écran : `Thème` (Client / Pet sitter), `Light & Dark Mode` (Light / Dark), `Responsive` (Desktop / Mobile).
 
 ## Étapes

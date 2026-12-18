@@ -20,7 +20,7 @@ hero:
 features:
   - title: Partir du template
     details: Chaque écran commence par Template/Page. On ne remplit que le slot « Contenu ».
-    link: /patterns/page/page
+    link: /templates/page/page
   - title: Composants génériques
     details: 24 composants liés aux tokens, avec slots natifs et valeurs neutres à remplacer.
     link: /components/

@@ -18,7 +18,7 @@ Inspiré du DS AVENIR : **les largeurs de composants sont exprimées en nombre d
 <GridPreview />
 
 ### Style de grille Figma · `Grille/Colonnes`
-Style de grille de la Lib, **dynamique** : nombre de colonnes, marges et gouttières sont liés à `layout/columns`, `layout/margin` et `layout/gutter`. Un écran en mode **Desktop** affiche 12 colonnes (marges 108, gouttière 24) ; en mode **Mobile**, 4 colonnes (16, 16). Il est appliqué à [`Template/Page`](../patterns/page/page.md) : afficher les grilles (Ctrl/Cmd + G) pour aligner les blocs. Il s'applique aussi à n'importe quelle frame d'écran. Exporté dans `tokens/styles/grids.json`.
+Style de grille de la Lib, **dynamique** : nombre de colonnes, marges et gouttières sont liés à `layout/columns`, `layout/margin` et `layout/gutter`. Un écran en mode **Desktop** affiche 12 colonnes (marges 108, gouttière 24) ; en mode **Mobile**, 4 colonnes (16, 16). Il est appliqué à [`Template/Page`](../templates/page/page.md) : afficher les grilles (Ctrl/Cmd + G) pour aligner les blocs. Il s'applique aussi à n'importe quelle frame d'écran. Exporté dans `tokens/styles/grids.json`.
 
 ::: details Valeurs en texte (agents IA, lecture sur GitHub)
 | Token | Desktop | Mobile |

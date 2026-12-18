@@ -7,9 +7,11 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 ## [Non publié]
 
 ### Ajouté
+- 2026-12-18 · Dossier `patterns/` pour les vrais patterns (blocs réutilisables : Recherche, Pet sitters recommandés), fiches à rédiger.
 - 2026-12-18 · Desktop et mobile côte à côte : planches dans la Lib sous Header, Footer, les templates et les patterns ; visuel dans les fiches Header, Footer et Template/Page.
 
 ### Modifié
+- 2026-12-18 · Vocabulaire aligné sur la Lib : `Template/Page` est un template, plus un pattern. Sa fiche passe de `patterns/page/` à `templates/page/` (nouvelle adresse sur le site : `/templates/page/page`), avec une section Templates dans la navigation.
 - 2026-12-18 · Lib Figma : page PATTERNS (blocs réutilisables : Recherche, Pet sitters recommandés) et page TEMPLATES (Template/Page, Template/Recherche) ; les pages d'écrans ont été retirées. Page Welcome corrigée.
 
 ## [0.2.0] - 2026-12-18

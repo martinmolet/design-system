@@ -68,7 +68,7 @@ Le même composant en desktop et en mobile : le mode Responsive de l'écran suff
 À compléter.
 
 ## Quand l'utiliser
-- ✅ En bas de chaque écran, Client comme Pet sitter. Il est déjà dans [Template/Page](../../patterns/page/page.md) : pas besoin de le poser à la main.
+- ✅ En bas de chaque écran, Client comme Pet sitter. Il est déjà dans [Template/Page](../../templates/page/page.md) : pas besoin de le poser à la main.
 
 ## À faire / À éviter
 À compléter.

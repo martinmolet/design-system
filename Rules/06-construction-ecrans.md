@@ -3,7 +3,7 @@
 Pour toute personne, ou toute IA, qui construit un écran ou un parcours avec le DS. On utilise la Lib sans la modifier (voir [qui modifie quoi](README.md)).
 
 ## 1. Partir du template
-Chaque écran est une instance de `Template/Page` (page Figma « PATTERNS », voir [la fiche](../patterns/page/page.md)) posée directement sur le canevas : l'instance est l'écran, sans frame autour. Header, Footer, marges et grille y sont déjà réglés : on ne remplit que le slot « Contenu », et Header et Footer se règlent par leurs propriétés exposées.
+Chaque écran est une instance de `Template/Page` (page Figma « TEMPLATES », voir [la fiche](../templates/page/page.md)) posée directement sur le canevas : l'instance est l'écran, sans frame autour. Header, Footer, marges et grille y sont déjà réglés : on ne remplit que le slot « Contenu », et Header et Footer se règlent par leurs propriétés exposées.
 
 Les modes Responsive (Desktop / Mobile), Light & Dark Mode (Light / Dark) et Thème (Client / Pet sitter) se choisissent sur cette instance ; tout ce qu'elle contient reste en mode Auto et suit. Une frame autour n'apporte rien et double l'endroit où régler les modes.
 

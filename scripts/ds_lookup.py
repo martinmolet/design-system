@@ -24,7 +24,7 @@ def norm(s):
 
 
 def fiches():
-    files = sorted((ROOT / "components").glob("*/*.md")) + [ROOT / "patterns/page/page.md"]
+    files = sorted((ROOT / "components").glob("*/*.md")) + [ROOT / "templates/page/page.md"]
     for p in files:
         if "_template" in p.parts:
             continue

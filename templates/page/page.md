@@ -1,7 +1,7 @@
 ---
 name: Template/Page
 aliases: [template, gabarit, page, écran, layout]
-type: pattern
+type: template
 status: beta
 depuis: 0.1.0
 version: "1.1"

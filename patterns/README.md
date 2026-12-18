@@ -1,9 +1,10 @@
 # Patterns
 
-Assemblages récurrents de composants répondant à un besoin utilisateur (formulaire, état vide, navigation…).
-Un fichier par pattern, créé à partir de `_template/pattern.md`.
+Un pattern est un bloc réutilisable, fait de composants et déjà utilisé dans des écrans. On le pose dans un [template](../templates/README.md) pour construire une page.
+Page Figma « PATTERNS ».
 
 ## Index
 | Pattern | Statut | Figma |
 |---|---|---|
-| [Template/Page](page/page.md) | beta | [51:310](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=51-310) |
+| Recherche | fiche à rédiger | [142:442](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=142-442) |
+| Pet sitters recommandés | fiche à rédiger | [142:443](https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib?node-id=142-443) |

@@ -18,7 +18,8 @@ DS/
 ├── tokens/                ← variables et styles Figma exportés (W3C DTCG), un fichier par mode
 ├── foundations/           ← thèmes, couleur, typo, espacement, élévation, icônes, grille
 ├── components/            ← une fiche par composant (+ _template)
-├── patterns/              ← assemblages de composants (+ _template)
+├── templates/             ← structures de page (Template/Page…), remplies de composants et de patterns
+├── patterns/              ← blocs réutilisables faits de composants (Recherche…)
 ├── integrations/          ← synchronisation Figma & zeroheight
 ├── .vitepress/            ← site de documentation (GitHub Pages)
 ├── scripts/               ← génération des tokens
@@ -28,7 +29,7 @@ DS/
 ## Le système en bref
 - **3 axes** : Thème (Client / Pet sitter) × Light & Dark Mode (Light / Dark) × Responsive (Desktop / Mobile). Toutes les couleurs s'appliquent depuis la seule collection `Thème`. Voir `foundations/themes.md`.
 - **Polices** : Rubik (titres), Nunito Sans (texte), IBM Plex Mono (overline, code).
-- **24 composants** (dont Button : 45 variantes ; Icon : 29 icônes Lucide) et le pattern `Template/Page`, avec le style de grille `Grille/Colonnes`.
+- **24 composants** (dont Button : 45 variantes ; Icon : 29 icônes Lucide) et le template `Template/Page`, avec le style de grille `Grille/Colonnes`.
 - **Visuels** de documentation dans le fichier Figma [VisuelsLib](https://www.figma.com/design/QERs82hmX20XmHnvA3FxeP/VisuelsLib).
 
 ## Flux de synchronisation

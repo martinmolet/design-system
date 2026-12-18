@@ -78,7 +78,7 @@ Le même composant en desktop et en mobile : le mode Responsive de l'écran suff
 À compléter.
 
 ## Quand l'utiliser
-- ✅ En haut de chaque écran, Client comme Pet sitter. Il est déjà dans [Template/Page](../../patterns/page/page.md) : pas besoin de le poser à la main.
+- ✅ En haut de chaque écran, Client comme Pet sitter. Il est déjà dans [Template/Page](../../templates/page/page.md) : pas besoin de le poser à la main.
 - ❌ Dans une modale ou un panneau latéral → en-tête de la modale (à venir).
 - ❌ Pour une barre d'onglets en bas de l'écran mobile → composant dédié (à venir).
 

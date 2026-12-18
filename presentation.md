@@ -20,7 +20,8 @@ Truffe est une application de pet sitting. Elle a deux espaces : les **Clients**
 |---|---|
 | **Fondations** | Couleur, typographie, espacement, élévation, iconographie, grille. 4 collections de variables : Primitives, Light & Dark Mode, Thème (la seule collection de couleurs utilisée), Responsive. |
 | **Composants** | 24 composants, dont Button (45 variantes) et 29 icônes Lucide. |
-| **Patterns** | `Template/Page` : Header, contenu et Footer, point de départ de tout écran. |
+| **Patterns** | Blocs réutilisables faits de composants et déjà utilisés dans des écrans : Recherche, Pet sitters recommandés. |
+| **Templates** | `Template/Page` et `Template/Recherche` : Header, contenu et Footer, point de départ de tout écran, remplis de composants et de patterns. |
 | **Contextes** | 8 combinaisons par écran : Client ou Pet sitter × Light ou Dark × Desktop ou Mobile. |
 | **Règles** | Principes, tokens, nommage, composants, accessibilité, contenu, construction d'écrans. |
 

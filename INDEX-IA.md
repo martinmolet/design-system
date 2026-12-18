@@ -4,7 +4,7 @@ Généré par `python3 scripts/build_index.py` : ne pas modifier à la main.
 Chaque section est donnée avec ses lignes (`début-fin`) : lire **seulement** ces lignes du fichier.
 Méthode de recherche : `.claude/skills/truffe-question/SKILL.md`.
 
-## Composants et pattern
+## Composants et template
 Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand l'utiliser, À faire / À éviter, Propriétés, Accessibilité, puis les Spécifications (tokens, contrastes, états, règles IA).
 
 | Composant | Autres noms | Rôle | Fichier | Sections (lignes) |
@@ -33,7 +33,7 @@ Sections communes à toutes les fiches : Aperçu, Anatomie, En situation, Quand 
 | **Slider** | curseur, plage, range, min max | Curseur de plage à deux poignées (min et max). | `components/slider/slider.md` | Aperçu 40-41 / Anatomie 43-48 / En situation 50-53 / Quand l'utiliser 55-57 / À faire / À éviter 59-66 / Propriétés 68-77 / Accessibilité 79-80 |
 | **Switch** | interrupteur, toggle, on off | Interrupteur on/off à effet immédiat. | `components/switch/switch.md` | Aperçu 46-47 / Anatomie 49-53 / En situation 55-58 / Quand l'utiliser 60-62 / À faire / À éviter 64-71 / Propriétés 73-84 / Accessibilité 86-88 |
 | **Tabs** | onglets, sélecteur segmenté, segmented control | Onglets ou sélecteur segmenté, contenu par slot natif. | `components/tabs/tabs.md` | Aperçu 39-40 / Anatomie 42-46 / En situation 48-51 / Quand l'utiliser 53-55 / À faire / À éviter 57-64 / Propriétés 66-79 / · Sous-composant _Tabs/Onglet 71-79 / Accessibilité 81-82 |
-| **Template/Page** | template, gabarit, page, écran, layout | Le point de départ de tout écran : Header en haut, slot natif « Contenu » vide au milieu, Footer en bas. Un seul template pour desktop et mobile, pour ne plus replacer Header, Footer et marges à chaque écran. | `patterns/page/page.md` | Aperçu 24-29 / Anatomie 31-40 / En situation 42-43 / Quand l'utiliser 45-46 / À faire / À éviter 48-52 / Propriétés 54-64 / · Utilisation 60-64 / Accessibilité 66-67 / Spécifications 69-72 / · Composants utilisés 70-72 |
+| **Template/Page** | template, gabarit, page, écran, layout | Le point de départ de tout écran : Header en haut, slot natif « Contenu » vide au milieu, Footer en bas. Un seul template pour desktop et mobile, pour ne plus replacer Header, Footer et marges à chaque écran. | `templates/page/page.md` | Aperçu 24-29 / Anatomie 31-40 / En situation 42-43 / Quand l'utiliser 45-46 / À faire / À éviter 48-52 / Propriétés 54-64 / · Utilisation 60-64 / Accessibilité 66-67 / Spécifications 69-72 / · Composants utilisés 70-72 |
 
 ## Versions des composants
 Version actuelle de chaque composant (identique à la fin de sa description dans Figma) et mises à jour depuis 1.1, avec leur type : correctif, évolution ou rupture. Sert à `ds-compliant` pour mesurer le retard d'un fichier.
