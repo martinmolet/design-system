@@ -9,8 +9,8 @@ Styleguide « Truffe » : https://zeroheight.com/5030118b7/ (id 148435, voir `ds
 | `Rules/` | Règles |
 | `foundations/` | Fondations |
 | `components/` | Composants |
-| `templates/` | Templates |
 | `patterns/` | Patterns |
+| `templates/` | Templates |
 
 Chaque fiche publiée renseigne l'URL de sa page dans `zeroheight.page`.
 

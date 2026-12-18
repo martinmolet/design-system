@@ -13,13 +13,13 @@ Les skills de `.claude/skills/` disent où chercher et dans quel ordre, sans ré
 Pour une simple question, inutile de lire tout `Rules/`. Suivre `.claude/skills/truffe-question/SKILL.md` : partir de `INDEX-IA.md`, qui donne le fichier et les lignes de chaque section, et ne lire que la section utile. Avec une copie du dépôt et un terminal, `python3 scripts/ds_lookup.py` fait la recherche (`find`, `section`, `token`) ; sinon, lire `INDEX-IA.md` sur GitHub.
 
 ## Sources
-- Ordre de priorité : `Rules/`, puis Figma « Lib », puis `tokens/`, puis `components/`, `templates/` et `patterns/`, puis zeroheight (https://zeroheight.com/5030118b7/, lisible via le MCP zeroheight).
+- Ordre de priorité : `Rules/`, puis Figma « Lib », puis `tokens/`, puis `components/`, `patterns/` et `templates/`, puis zeroheight (https://zeroheight.com/5030118b7/, lisible via le MCP zeroheight).
 - Noms de tokens et de propriétés identiques à Figma ; documentation en français.
 - En cas de doute sur une valeur ou une propriété, vérifier dans Figma via le MCP Figma (`get_variable_defs`, `get_design_context` sur le `figma.node` du frontmatter).
 - Si Figma et une fiche divergent, Figma a raison.
 
 ## Ce qu'un agent ne modifie pas
-Un agent qui travaille pour un product designer ne détache rien (ni instance, ni token : principe 1 de `Rules/00-principes.md`) et ne modifie ni la Lib, ni `Rules/`, `tokens/`, `components/`, `templates/` ou `patterns/` (voir « Qui modifie quoi » dans `Rules/README.md`). S'il relève un manque ou un écart, il propose une demande d'évolution à Martin Molet, gestionnaire du DS (`truffe-component-evolution`), Un composant local peut servir à explorer, mais rien ne part en développement sans la validation de Martin Molet. Il n'affirme rien sur ce qui serait prévu ou en cours dans le DS.
+Un agent qui travaille pour un product designer ne détache rien (ni instance, ni token : principe 1 de `Rules/00-principes.md`) et ne modifie ni la Lib, ni `Rules/`, `tokens/`, `components/`, `patterns/` ou `templates/` (voir « Qui modifie quoi » dans `Rules/README.md`). S'il relève un manque ou un écart, il propose une demande d'évolution à Martin Molet, gestionnaire du DS (`truffe-component-evolution`), Un composant local peut servir à explorer, mais rien ne part en développement sans la validation de Martin Molet. Il n'affirme rien sur ce qui serait prévu ou en cours dans le DS.
 
 ## Maintenance du DS (gestionnaire du DS seulement)
 Cette section ne sert qu'à qui maintient le dépôt ; elle n'est pas reprise dans la skill `truffe-core`.

@@ -18,8 +18,8 @@ DS/
 ├── tokens/                ← variables et styles Figma exportés (W3C DTCG), un fichier par mode
 ├── foundations/           ← thèmes, couleur, typo, espacement, élévation, icônes, grille
 ├── components/            ← une fiche par composant (+ _template)
-├── templates/             ← structures de page (Template/Page…), remplies de composants et de patterns
 ├── patterns/              ← blocs réutilisables faits de composants (Recherche…)
+├── templates/             ← structures de page (Template/Page…), remplies de composants et de patterns
 ├── integrations/          ← synchronisation Figma & zeroheight
 ├── .vitepress/            ← site de documentation (GitHub Pages)
 ├── scripts/               ← génération des tokens
