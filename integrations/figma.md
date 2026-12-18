@@ -5,8 +5,13 @@ Fichier source de vérité : [Lib](https://www.figma.com/design/BmWPsJmZW8QbQfTT
 ## Pages
 | Page | Node | Contenu | Doc |
 |---|---|---|---|
-| Welcome | 49:2057 | (vide, à définir) | — |
+| Welcome | 49:2057 | Bannière et « Comment fonctionne ce fichier » : contenu, variables, connexions, construction, règles d'or | `presentation.md` |
 | Icônes | 0:1 | 29 icônes Lucide (dont `Icône/Placeholder`) | `components/icon/` |
+| Couleurs | 153:167 | Tokens de Thème dans les 4 combinaisons de modes, primitives | `foundations/couleur.md` |
+| Typographie | 154:167 | Familles et styles de texte, Desktop et Mobile | `foundations/typographie.md` |
+| Espacements | 154:298 | Espacements, rayons, bordures, contrôles, tailles | `foundations/espacement.md` |
+| Grille | 154:696 | Grille et largeurs `layout/content/*`, Desktop et Mobile | `foundations/grille.md` |
+| Élévation | 154:269 | Styles `Elevation/1` à `4` | `foundations/elevation.md` |
 | Une page par composant (Avatar → Tabs) | voir `ds.config.json` | en-tête, variantes, bloc Specs | `components/<nom>/` |
 | PATTERNS | 49:1337 | `Template/Page` (avec le style de grille `Grille/Colonnes`) | `patterns/page/` |
 | Écrans · Client | 5:3 | Maquettes de l'espace Client | — |

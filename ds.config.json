@@ -1,6 +1,6 @@
 {
   "name": "Truffe · Design system",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "figma": {
     "libraryFileKey": "BmWPsJmZW8QbQfTTrdgGy2",
     "libraryUrl": "https://www.figma.com/design/BmWPsJmZW8QbQfTTrdgGy2/Lib",
@@ -8,6 +8,11 @@
     "pages": {
       "Welcome": "49:2057",
       "Icônes": "0:1",
+      "Couleurs": "153:167",
+      "Typographie": "154:167",
+      "Espacements": "154:298",
+      "Grille": "154:696",
+      "Élévation": "154:269",
       "Anneau": "113:170",
       "Avatar": "54:8",
       "Badge": "54:34",
@@ -52,7 +57,7 @@
         "Mobile"
       ]
     },
-    "lastSync": "2026-12-08",
+    "lastSync": "2026-12-18",
     "codeConnect": false,
     "styles": {
       "Grille/Colonnes": "e2900737ad31bbcdbe3ca7ea72c001f47b373f58"

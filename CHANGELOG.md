@@ -6,7 +6,10 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versions [S
 
 ## [Non publié]
 
+## [0.2.0] - 2026-12-18
+
 ### Ajouté
+- 2026-12-18 · Page Welcome de la Lib : « Comment fonctionne ce fichier » (contenu du fichier, variables en trois couches, connexions avec GitHub, le site, VisuelsLib, zeroheight et les agents IA, construction, règles d'or).
 - 2026-12-18 · Pages Fondations dans la Lib Figma (Couleurs, Typographie, Espacements, Grille, Élévation), miroir de la documentation : tokens dans leurs modes, styles de texte, échelles et grille, liés aux variables et aux styles.
 - 2026-12-18 · Chaque variable de couleur (Thème) et de taille (Responsive) a une description dans Figma : où la poser, avec des exemples tirés de la Lib. Les variables encore inutilisées le disent. Textes dans `scripts/figma/descriptions-variables.json`.
 - 2026-12-14 · Skill `ds-compliant` : un product designer vérifie qu'un écran ou un parcours respecte le DS (composants à jour, tokens, règles) et obtient un verdict avec les corrections. Les composants portent désormais une version (1.1), dans Figma et dans leur fiche.
